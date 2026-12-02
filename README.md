@@ -44,9 +44,16 @@ Chạy từ mã nguồn (cần Python 3 và video):
 
 Ghi chú kỹ thuật chi tiết: xem [CLAUDE.md](CLAUDE.md) và [app/HUONG_DAN.txt](app/HUONG_DAN.txt).
 
-## ⚖️ Lưu ý
+## ⚖️ Giấy phép
 
-- Video thuộc bộ "English Conversation" của chủ sở hữu bản quyền gốc.
+- **Mã nguồn**: [MIT](LICENSE) — tự do dùng, sửa, phân phối, chỉ cần giữ ghi công.
+- **Nội dung học tập, logo, tài liệu**: [CC BY-NC 4.0](LICENSE-CONTENT.md) — được chia sẻ và phỏng theo, phải ghi công Linh Anh Digital, không dùng cho mục đích thương mại.
+- **Video**: thuộc bộ "English Conversation" của chủ sở hữu bản quyền gốc, không nằm trong giấy phép của repo.
+
+Chi tiết từng phần: [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
+
+## 📌 Lưu ý
+
 - Lời thoại do AI (Whisper) nhận dạng; bản dịch, ngữ pháp, trắc nghiệm, từ vựng do AI biên soạn — có thể còn sai sót.
 
 ---
