@@ -1,7 +1,7 @@
 # Bài đăng giới thiệu LA English
 
 Kèm ảnh: `anh-bia-LA-English.png` (1200×630, đúng tỉ lệ ảnh chia sẻ Facebook/Zalo).
-Trước khi đăng: thay **[LINK TẢI]** bằng đường link file cài đặt (ví dụ Google Drive, chế độ "Bất kỳ ai có đường liên kết").
+Trước khi đăng: thay **https://github.com/ngank491/LA-English/releases/download/v1.5.0/LA-English-Setup-1.5.0.exe** bằng đường link file cài đặt (ví dụ Google Drive, chế độ "Bất kỳ ai có đường liên kết").
 
 ---
 
@@ -30,7 +30,7 @@ Bạn học tiếng Anh nhiều năm mà vẫn “ngại nói”? Nghe người 
 
 💻 **Dùng trên máy tính Windows** – cài đặt vài phút, không cần mạng khi học (trừ chấm phát âm).
 
-👉 **Tải bộ cài:** [LINK TẢI]
+👉 **Tải bộ cài:** https://github.com/ngank491/LA-English/releases/download/v1.5.0/LA-English-Setup-1.5.0.exe
 
 ⏱ **Gợi ý học hiệu quả (20–30 phút/ngày):**
 1️⃣ Xem cả bài có phụ đề + đọc phần Ngữ pháp
@@ -57,7 +57,7 @@ Bạn học tiếng Anh nhiều năm mà vẫn “ngại nói”? Nghe người 
 ✅ Flashcard 988 từ vựng, theo dõi tiến độ
 
 💻 Cài trên máy tính Windows, dùng rất đơn giản.
-👉 Tải về: [LINK TẢI]
+👉 Tải về: https://github.com/ngank491/LA-English/releases/download/v1.5.0/LA-English-Setup-1.5.0.exe
 
 Phát triển bởi **Linh Anh Digital** – linhanhdigital.com – Zalo 0328 083 886
 
@@ -67,7 +67,7 @@ Phát triển bởi **Linh Anh Digital** – linhanhdigital.com – Zalo 0328 08
 
 **🔧 CÀI ĐẶT LA ENGLISH TRÊN WINDOWS**
 
-1. Tải file **LA-English-Setup-1.5.0.exe** (khoảng 1 GB) từ link: [LINK TẢI]
+1. Tải file **LA-English-Setup-1.5.0.exe** (khoảng 1 GB) từ link: https://github.com/ngank491/LA-English/releases/download/v1.5.0/LA-English-Setup-1.5.0.exe
 2. Nhấp đúp vào file vừa tải.
    ⚠️ Nếu Windows hiện màn hình xanh **“Windows đã bảo vệ PC của bạn”**: bấm **“Thông tin bổ sung”** → **“Vẫn chạy”**.
    (Thông báo này xuất hiện vì phần mềm mới phát hành, chưa đăng ký chữ ký số với Microsoft.)
