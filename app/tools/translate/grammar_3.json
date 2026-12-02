@@ -1,0 +1,1469 @@
+{
+  "031": {
+    "topic": "Đặt bàn nhà hàng qua điện thoại",
+    "level": "Sơ cấp",
+    "summary": "Albert gọi điện đặt bàn cho 4 người vào thứ Sáu. Bài giúp bạn học cách đặt chỗ, trả lời về số người, giờ giấc và chọn khu hút thuốc hay không.",
+    "points": [
+      {
+        "title": "Nói điều mình muốn lịch sự với I'd like to",
+        "formula": "I'd like to + V (nguyên mẫu) …",
+        "explain": "I'd like là dạng rút gọn của I would like, lịch sự hơn I want. Sau to dùng động từ nguyên mẫu. Rất hay dùng khi đặt chỗ, gọi món, nhờ dịch vụ.",
+        "examples": [
+          {
+            "line": 6,
+            "en": "Hello. I'd like to make a reservation, please."
+          },
+          {
+            "line": 5,
+            "en": "I'll call and make a reservation now."
+          }
+        ],
+        "extra": [
+          {
+            "en": "I'd like to book a room for two nights.",
+            "vi": "Tôi muốn đặt một phòng trong hai đêm."
+          }
+        ]
+      },
+      {
+        "title": "Câu hỏi Wh- với How many và What time",
+        "formula": "How many + danh từ số nhiều + …? / What time + would you like …?",
+        "explain": "How many hỏi số lượng đếm được, theo sau là danh từ số nhiều. What time hỏi giờ. Cả hai đứng đầu câu, phần còn lại là cấu trúc câu hỏi thông thường.",
+        "examples": [
+          {
+            "line": 9,
+            "en": "Friday, yes sir. How many people in your party?"
+          },
+          {
+            "line": 11,
+            "en": "Very good for you sir. What time would you like the reservation for?"
+          }
+        ],
+        "extra": [
+          {
+            "en": "How many tickets do you need?",
+            "vi": "Bạn cần bao nhiêu vé?"
+          }
+        ]
+      },
+      {
+        "title": "Would you prefer để đưa lựa chọn, I'm afraid để báo tin xấu",
+        "formula": "Would you prefer A or B? / I'm afraid + S + V",
+        "explain": "Would you prefer … hỏi lựa chọn giữa hai thứ một cách lịch sự. Người đáp chỉ cần nói thứ mình chọn: Non-smoking, please. Câu I'm afraid … dùng để báo tin không tốt một cách nhẹ nhàng.",
+        "examples": [
+          {
+            "line": 26,
+            "en": "Would you prefer smoking or non-smoking?"
+          },
+          {
+            "line": 25,
+            "en": "I am afraid I do not have anything available for 7pm sir."
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I'd like to make a reservation, please.",
+        "vi": "Tôi muốn đặt chỗ.",
+        "use": "Mở đầu cuộc gọi đặt bàn."
+      },
+      {
+        "en": "How many people in your party?",
+        "vi": "Nhóm của bạn có bao nhiêu người?",
+        "use": "Hỏi số người đi ăn."
+      },
+      {
+        "en": "What time would you like the reservation for?",
+        "vi": "Bạn muốn đặt chỗ lúc mấy giờ?",
+        "use": "Hỏi giờ đặt bàn."
+      },
+      {
+        "en": "I'm afraid I do not have anything available.",
+        "vi": "Tôi e là không còn chỗ trống.",
+        "use": "Từ chối nhẹ nhàng."
+      },
+      {
+        "en": "Would you prefer smoking or non-smoking?",
+        "vi": "Bạn muốn khu hút thuốc hay không?",
+        "use": "Hỏi lựa chọn khu vực ngồi."
+      }
+    ],
+    "mistakes": [
+      "Không nói “I want make a reservation”. Đúng là “I'd like to make a reservation” (có to).",
+      "Nói giờ bằng at: “at 7 p.m.”, không nói “in 7 p.m.”."
+    ]
+  },
+  "032": {
+    "topic": "Ở nhà hàng – so sánh nhất và lời khen",
+    "level": "Sơ cấp",
+    "summary": "Nhóm bạn ăn tối ở nhà hàng và tặng quà cho nhau. Bài dạy cách khen, cảm ơn, mời ai làm trước và nói về quà.",
+    "points": [
+      {
+        "title": "So sánh nhất kèm present perfect",
+        "formula": "the + tính từ-est + danh từ + (that) + S + have/has ever + V3",
+        "explain": "Với tính từ ngắn thêm the …-est (nice → the nicest). Ever + have + V3 (been) nhấn mạnh trải nghiệm trong cả đời. Dùng để khen hết mức.",
+        "examples": [
+          {
+            "line": 4,
+            "en": "This is the nicest restaurant I have ever been to in my life."
+          }
+        ],
+        "extra": [
+          {
+            "en": "This is the best movie I have ever seen.",
+            "vi": "Đây là bộ phim hay nhất tôi từng xem."
+          }
+        ]
+      },
+      {
+        "title": "Mời và đáp lại lịch sự với Would you like to",
+        "formula": "Would you like to + V …? / I don't mind if I do.",
+        "explain": "Would you like to + V là lời mời lịch sự. Trả lời I don't mind if I do nghĩa là Vâng, tôi sẵn lòng. You shouldn't have là câu xã giao khi được tặng quà.",
+        "examples": [
+          {
+            "line": 13,
+            "en": "Bob, would you like to go first?"
+          },
+          {
+            "line": 14,
+            "en": "Yes, Al. I don't mind if I do."
+          },
+          {
+            "line": 8,
+            "en": "Oh, you shouldn't have."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Too + tính từ và will để dự đoán",
+        "formula": "S + be + too + adj / S + will + V",
+        "explain": "Too đứng trước tính từ nghĩa là quá mức (flowers are too boring). Will + V nói điều chắc chắn sẽ xảy ra (chocolate will make you fat). Present simple dùng cho điều đang đúng như I hear the food is delicious.",
+        "examples": [
+          {
+            "line": 9,
+            "en": "Well, we decided flowers are too boring and chocolate will make you fat."
+          },
+          {
+            "line": 3,
+            "en": "I hear the food is delicious."
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Thank you for inviting us.",
+        "vi": "Cảm ơn bạn đã mời chúng tôi.",
+        "use": "Cảm ơn chủ tiệc."
+      },
+      {
+        "en": "Oh, you shouldn't have.",
+        "vi": "Ồ, bạn không cần phải làm vậy đâu.",
+        "use": "Nhận quà một cách khiêm tốn."
+      },
+      {
+        "en": "Would you like to go first?",
+        "vi": "Bạn muốn đi trước không?",
+        "use": "Mời ai làm trước."
+      },
+      {
+        "en": "Do you like your gifts?",
+        "vi": "Bạn có thích quà không?",
+        "use": "Hỏi cảm nhận."
+      },
+      {
+        "en": "This is a nice restaurant.",
+        "vi": "Đây là một nhà hàng đẹp.",
+        "use": "Khen địa điểm."
+      }
+    ],
+    "mistakes": [
+      "Không nói “the most nice”. Tính từ ngắn dùng -est: “the nicest”.",
+      "Sau Would you like dùng to + V, không dùng V-ing: “Would you like to go?”."
+    ]
+  },
+  "033": {
+    "topic": "Nâng ly chúc mừng – will, Let's và present perfect",
+    "level": "Sơ cấp",
+    "summary": "Bữa tối kết thúc bằng lời cảm ơn và nâng ly chúc tình bạn. Bài giúp bạn nói về kế hoạch, cảm ơn và chúc tụng.",
+    "points": [
+      {
+        "title": "Let's và May + V để đề nghị, chúc",
+        "formula": "Let's + V / May + S + V",
+        "explain": "Let's + V nguyên mẫu để rủ cùng làm gì. May + S + V là lời chúc trang trọng (May it last forever). Hay dùng trong nâng ly, phát biểu.",
+        "examples": [
+          {
+            "line": 19,
+            "en": "Let's make a toast to everybody liking everybody else and a beautiful friendship."
+          },
+          {
+            "line": 20,
+            "en": "May it last forever."
+          }
+        ],
+        "extra": [
+          {
+            "en": "Let's go home.",
+            "vi": "Mình về nhà thôi."
+          }
+        ]
+      },
+      {
+        "title": "Will để quyết định, hứa hẹn",
+        "formula": "S + will + V (viết tắt 'll)",
+        "explain": "Will dùng khi quyết định ngay lúc nói (I'll think of one soon) hoặc nói kế hoạch tương lai (Michelle and I will get gifts for you). Have to + V nghĩa là phải.",
+        "examples": [
+          {
+            "line": 7,
+            "en": "No, not yet, but I'll think of one soon."
+          },
+          {
+            "line": 15,
+            "en": "Next time, Michelle and I will get gifts for you."
+          },
+          {
+            "line": 14,
+            "en": "This was such a nice dinner. We'll have to do it again."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Present perfect và such a",
+        "formula": "S + have/has + V3; such a + (adj) + danh từ",
+        "explain": "I've had nghĩa là đã trải qua và còn ảnh hưởng hiện tại. Such a nice time nhấn mạnh mức độ, such đứng trước a + tính từ + danh từ. Câu hỏi phủ định Isn't life funny? dùng để mong người nghe đồng tình.",
+        "examples": [
+          {
+            "line": 17,
+            "en": "I've had such a nice time this evening."
+          },
+          {
+            "line": 8,
+            "en": "Isn't life funny?"
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Let's make a toast.",
+        "vi": "Nâng ly nào.",
+        "use": "Mở đầu lời chúc."
+      },
+      {
+        "en": "I have to thank you all for a wonderful time.",
+        "vi": "Tôi phải cảm ơn tất cả vì buổi tối tuyệt vời.",
+        "use": "Cảm ơn cuối buổi."
+      },
+      {
+        "en": "I can't wait to feed it.",
+        "vi": "Tôi nóng lòng được cho nó ăn.",
+        "use": "Nói sự mong chờ."
+      },
+      {
+        "en": "Not yet, but I'll think of one soon.",
+        "vi": "Chưa, nhưng tôi sẽ sớm nghĩ ra.",
+        "use": "Trả lời chưa làm."
+      },
+      {
+        "en": "Cheers.",
+        "vi": "Cạn ly.",
+        "use": "Khi nâng ly."
+      }
+    ],
+    "mistakes": [
+      "Không nói “I will to think”. Sau will dùng V nguyên mẫu, không có to.",
+      "Không nói “such nice dinner”. Với danh từ đếm được số ít cần a: “such a nice dinner”."
+    ]
+  },
+  "034": {
+    "topic": "Đặt tour và vé máy bay – đề nghị và so sánh",
+    "level": "Sơ cấp",
+    "summary": "Martin đến đại lý du lịch để sắp xếp chuyến đi Úc: chọn khách sạn, đặt vé máy bay và phòng. Bài dạy cách đề nghị giúp đỡ, hỏi và so sánh.",
+    "points": [
+      {
+        "title": "Would you like me to / Shall I … để đề nghị giúp",
+        "formula": "Would you like me to + V? / Shall I + V?",
+        "explain": "Hai mẫu dùng khi muốn làm gì giúp người khác. Would you like me to + V là lịch sự; Shall I + V dùng với tôi (I) và thân mật hơn một chút. Người nghe trả lời Yes, please.",
+        "examples": [
+          {
+            "line": 9,
+            "en": "Would you like me to make the booking now, sir?"
+          },
+          {
+            "line": 36,
+            "en": "So shall I try to book your flight for the next day?"
+          }
+        ],
+        "extra": [
+          {
+            "en": "Shall I open the window?",
+            "vi": "Tôi mở cửa sổ nhé?"
+          }
+        ]
+      },
+      {
+        "title": "Hỏi xin và hỏi khả năng: Can I, Will I be able to",
+        "formula": "Can I + V? / When will I be able to + V?",
+        "explain": "Can I + V xin phép hoặc xin điều gì. Will I be able to + V hỏi khả năng trong tương lai. Is there … that I can take? dùng there is để hỏi có hay không.",
+        "examples": [
+          {
+            "line": 71,
+            "en": "That's great. Can I pay by credit card?"
+          },
+          {
+            "line": 75,
+            "en": "When will I be able to collect my ticket?"
+          },
+          {
+            "line": 48,
+            "en": "Is there a direct flight that I can take?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "So sánh hơn",
+        "formula": "S + be + adj-er / more + adj + than …",
+        "explain": "Tính từ ngắn thêm -er (longer), tính từ dài dùng more. Than nối với điều được so sánh. Sau đó That sounds better dùng để đánh giá lựa chọn.",
+        "examples": [
+          {
+            "line": 52,
+            "en": "That sounds better, but it's a little longer than I thought."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Present simple nói lịch trình",
+        "formula": "S + V(s) + giờ/ngày",
+        "explain": "Present simple diễn tả lịch trình cố định như chuyến bay: That flight departs at 7 o'clock. Ngày tháng thường dùng on, giờ dùng at.",
+        "examples": [
+          {
+            "line": 5,
+            "en": "Just one week. My last day at work is the 26th of July, and I go back on the 5th of August."
+          },
+          {
+            "line": 50,
+            "en": "That flight departs at 7 o'clock on Saturday morning"
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Would you like me to make the booking now?",
+        "vi": "Bạn có muốn tôi đặt chỗ ngay không?",
+        "use": "Nhân viên đề nghị đặt giúp."
+      },
+      {
+        "en": "Is there a direct flight that I can take?",
+        "vi": "Có chuyến bay thẳng nào tôi đi được không?",
+        "use": "Hỏi chuyến bay thẳng."
+      },
+      {
+        "en": "Can I pay by credit card?",
+        "vi": "Tôi trả bằng thẻ tín dụng được không?",
+        "use": "Hỏi cách thanh toán."
+      },
+      {
+        "en": "When will I be able to collect my ticket?",
+        "vi": "Khi nào tôi lấy được vé?",
+        "use": "Hỏi thời gian nhận vé."
+      },
+      {
+        "en": "Don't forget the time difference.",
+        "vi": "Đừng quên chênh lệch múi giờ.",
+        "use": "Nhắc nhở."
+      }
+    ],
+    "mistakes": [
+      "Không nói “Can I to pay”. Sau can dùng V nguyên mẫu: “Can I pay”.",
+      "Nói “more longer” là sai. Phải là “longer” hoặc “much longer”."
+    ]
+  },
+  "035": {
+    "topic": "Ở sân bay và trên máy bay – câu bị động và lời đề nghị",
+    "level": "Sơ cấp",
+    "summary": "Martin làm thủ tục, lên máy bay, mua hàng miễn thuế và qua kiểm soát hộ chiếu. Bài dạy các câu lịch sự và câu bị động trong dịch vụ.",
+    "points": [
+      {
+        "title": "Câu bị động nói về dịch vụ",
+        "formula": "S + be + V3 (+ by …)",
+        "explain": "Bị động dùng khi quan tâm sự việc hơn người làm. Will dinner be served? hay credit cards are accepted là cách nói thông dụng trong dịch vụ. Be + V3, với thì tương lai thì will be + V3.",
+        "examples": [
+          {
+            "line": 40,
+            "en": "When will dinner be served?"
+          },
+          {
+            "line": 56,
+            "en": "Yes. All major credit cards are accepted, but purchases must not exceed 500 US dollars."
+          }
+        ],
+        "extra": [
+          {
+            "en": "Breakfast is served at seven.",
+            "vi": "Bữa sáng được phục vụ lúc bảy giờ."
+          }
+        ]
+      },
+      {
+        "title": "Yêu cầu và mời lịch sự: Can I … / Would you like …",
+        "formula": "Can I + V …? / Would you like + danh từ/to V …?",
+        "explain": "Can I see your passport? là cách xin xem giấy tờ. Would you like a window or aisle seat? là mời chọn. Do you have anything to declare? hỏi có gì cần khai báo.",
+        "examples": [
+          {
+            "line": 2,
+            "en": "Good morning, sir. Can I see your ticket and passport?"
+          },
+          {
+            "line": 11,
+            "en": "Would you like a window or aisle seat?"
+          },
+          {
+            "line": 75,
+            "en": "Do you have anything to declare?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Quá khứ đơn kể việc đã xảy ra",
+        "formula": "S + V2/V-ed; Did + S + V?",
+        "explain": "Past simple nói việc đã hoàn tất, thường có mốc thời gian (a few years ago). Câu hỏi dùng Did + V nguyên mẫu, câu trả lời dùng V2 (came, packed). Câu phủ định couldn't + V.",
+        "examples": [
+          {
+            "line": 6,
+            "en": "Just one suitcase. Did you pack your bags yourself?"
+          },
+          {
+            "line": 78,
+            "en": "No, I came here on business a few years ago, but I couldn't stay long."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Kế hoạch: be planning on / be going to",
+        "formula": "S + be + planning on V-ing / going to + V",
+        "explain": "Cả hai nói kế hoạch đã định. Sau planning on dùng V-ing, sau going to dùng V nguyên mẫu.",
+        "examples": [
+          {
+            "line": 82,
+            "en": "Well, I've only got a week, so I'm planning on staying in Sydney."
+          },
+          {
+            "line": 84,
+            "en": "Maybe next time. This time, I'm going to try to see all the tourist areas of Sydney."
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Can I see your ticket and passport?",
+        "vi": "Cho tôi xem vé và hộ chiếu được không?",
+        "use": "Nhân viên làm thủ tục."
+      },
+      {
+        "en": "Would you like a window or aisle seat?",
+        "vi": "Bạn muốn ghế cửa sổ hay lối đi?",
+        "use": "Chọn chỗ ngồi."
+      },
+      {
+        "en": "When will dinner be served?",
+        "vi": "Khi nào phục vụ bữa tối?",
+        "use": "Hỏi giờ ăn."
+      },
+      {
+        "en": "Do you have anything to declare?",
+        "vi": "Bạn có gì cần khai báo không?",
+        "use": "Ở hải quan."
+      },
+      {
+        "en": "Can I pay by credit card?",
+        "vi": "Tôi trả bằng thẻ được không?",
+        "use": "Mua hàng miễn thuế."
+      }
+    ],
+    "mistakes": [
+      "Không nói “When will dinner served?”. Bị động tương lai: “will be served”.",
+      "Sau Did dùng động từ nguyên mẫu: “Did you pack”, không nói “Did you packed”."
+    ]
+  },
+  "036": {
+    "topic": "Nhờ giúp đỡ – hành lý thất lạc và hỏi đường",
+    "level": "Sơ cấp",
+    "summary": "Martin mất hành lý, được báo hành lý đang ở hải quan, rồi hỏi đường đến trung tâm thành phố. Bài giúp bạn mô tả sự việc và hỏi đường.",
+    "points": [
+      {
+        "title": "Present perfect continuous nói việc kéo dài đến bây giờ",
+        "formula": "S + have/has been + V-ing",
+        "explain": "Dùng khi việc bắt đầu trong quá khứ và vẫn còn liên quan hiện tại: I've been waiting … for my suitcase. Just arrived với have + V3 là việc vừa xảy ra.",
+        "examples": [
+          {
+            "line": 2,
+            "en": "Excuse me. I've just arrived here, and I've been waiting at the baggage carousel for my suitcase."
+          }
+        ],
+        "extra": [
+          {
+            "en": "I've been waiting for an hour.",
+            "vi": "Tôi đã đợi cả tiếng rồi."
+          }
+        ]
+      },
+      {
+        "title": "Bị động hiện tại tiếp diễn và must have + V3",
+        "formula": "be being + V3 / must have + V3",
+        "explain": "Your bag is being held nghĩa là hành lý đang bị giữ lại. Must have been broken là suy đoán chắc chắn về quá khứ (chắc hẳn đã bị vỡ).",
+        "examples": [
+          {
+            "line": 14,
+            "en": "Sir, your bag is being held by customs. You can pick it up there."
+          },
+          {
+            "line": 40,
+            "en": "Oh, I forgot about those. They must have been broken during the flight."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "I'm afraid + have to, và hỏi mô tả",
+        "formula": "I'm afraid I'll have to + V / What + do/does + S + look like?",
+        "explain": "I'm afraid dùng để nói điều không dễ chịu một cách nhẹ nhàng. What does your bag look like? hỏi hình dáng của vật.",
+        "examples": [
+          {
+            "line": 36,
+            "en": "I'm afraid I'll have to ask you to open it for me."
+          },
+          {
+            "line": 8,
+            "en": "What does your bag look like? Can you give me a description?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Chỉ đường bằng câu mệnh lệnh",
+        "formula": "V nguyên mẫu + địa điểm / hướng",
+        "explain": "Dùng động từ nguyên mẫu để chỉ đường: follow, take a left, go through. Where do I catch the bus? hỏi nơi bắt xe buýt.",
+        "examples": [
+          {
+            "line": 17,
+            "en": "Just follow this corridor on your left."
+          },
+          {
+            "line": 53,
+            "en": "Excuse me. I'm trying to get to the city center. Where do I catch the bus?"
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I think it's lost.",
+        "vi": "Tôi nghĩ nó bị thất lạc.",
+        "use": "Báo mất đồ."
+      },
+      {
+        "en": "What does your bag look like?",
+        "vi": "Túi của bạn trông thế nào?",
+        "use": "Hỏi mô tả."
+      },
+      {
+        "en": "Is there a problem?",
+        "vi": "Có vấn đề gì không?",
+        "use": "Hỏi khi gặp sự việc bất ngờ."
+      },
+      {
+        "en": "Where do I catch the bus?",
+        "vi": "Tôi bắt xe buýt ở đâu?",
+        "use": "Hỏi đường."
+      },
+      {
+        "en": "Just follow this corridor on your left.",
+        "vi": "Cứ đi theo hành lang này ở bên trái.",
+        "use": "Chỉ đường."
+      }
+    ],
+    "mistakes": [
+      "Không nói “I wait here since one hour”. Dùng “I've been waiting here for an hour”.",
+      "Không nói “How does your bag look like?”. Đúng là “What does your bag look like?”."
+    ]
+  },
+  "037": {
+    "topic": "Ở khách sạn – There is/are và câu bị động",
+    "level": "Sơ cấp",
+    "summary": "Martin nhận phòng khách sạn và hỏi về khu vực xung quanh. Bài dạy cách hỏi có gì gần đây và nghe thông tin dịch vụ.",
+    "points": [
+      {
+        "title": "There is / There are và câu hỏi",
+        "formula": "There is + danh từ số ít / There are + danh từ số nhiều; Is there …? Are there …?",
+        "explain": "There is/are giới thiệu sự tồn tại của vật, nơi chốn. Số ít dùng is, số nhiều dùng are. Dùng any trong câu hỏi và câu phủ định, many với danh từ đếm được số nhiều.",
+        "examples": [
+          {
+            "line": 21,
+            "en": "Is there anything interesting to see nearby?"
+          },
+          {
+            "line": 23,
+            "en": "There are many cafes and restaurants nearby."
+          },
+          {
+            "line": 24,
+            "en": "Are there any shops in the area?"
+          }
+        ],
+        "extra": [
+          {
+            "en": "Is there a bank near here?",
+            "vi": "Gần đây có ngân hàng không?"
+          }
+        ]
+      },
+      {
+        "title": "Câu bị động nói về dịch vụ khách sạn",
+        "formula": "S + be + V3",
+        "explain": "Our restaurant is located on the third floor, Breakfast is served between six and ten. Bị động giúp tập trung vào dịch vụ, không cần nói ai phục vụ.",
+        "examples": [
+          {
+            "line": 10,
+            "en": "Our restaurant is located on the third floor. Dinner is served from seven."
+          },
+          {
+            "line": 12,
+            "en": "Breakfast is served between six and ten."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Câu hỏi đuôi",
+        "formula": "Mệnh đề khẳng định, trợ động từ phủ định + đại từ?",
+        "explain": "Câu hỏi đuôi xác nhận điều đã biết. Mệnh đề khẳng định thì đuôi phủ định: the harbor is nearby, isn't it? Đáp Yes/That's right.",
+        "examples": [
+          {
+            "line": 30,
+            "en": "And the harbor is nearby too, isn't it?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Hỏi nơi chốn với Where can I",
+        "formula": "Where can I + V …?",
+        "explain": "Hỏi nơi có thể làm việc gì. Where can I get something to eat? Lịch sự hơn có thể thêm please với Can you please … ?",
+        "examples": [
+          {
+            "line": 9,
+            "en": "Thanks. Where can I get something to eat?"
+          },
+          {
+            "line": 7,
+            "en": "Can you please sign your name in the registration book?"
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I'd like to check in, please.",
+        "vi": "Tôi muốn nhận phòng.",
+        "use": "Khi đến khách sạn."
+      },
+      {
+        "en": "Where can I get something to eat?",
+        "vi": "Tôi có thể ăn gì ở đâu?",
+        "use": "Hỏi chỗ ăn."
+      },
+      {
+        "en": "What time is breakfast served?",
+        "vi": "Bữa sáng phục vụ lúc mấy giờ?",
+        "use": "Hỏi giờ ăn sáng."
+      },
+      {
+        "en": "Is there anything interesting to see nearby?",
+        "vi": "Gần đây có gì thú vị để xem không?",
+        "use": "Hỏi điểm tham quan."
+      },
+      {
+        "en": "It's a short walk away.",
+        "vi": "Chỉ đi bộ một đoạn ngắn.",
+        "use": "Nói khoảng cách."
+      }
+    ],
+    "mistakes": [
+      "Không nói “Have any shops in the area?”. Đúng là “Are there any shops in the area?”.",
+      "There are + danh từ số nhiều, đừng nói “There is many cafes”."
+    ]
+  },
+  "038": {
+    "topic": "Gọi món và thanh toán tại nhà hàng",
+    "level": "Sơ cấp",
+    "summary": "Martin ăn tối một mình: gọi rượu, món chính, tráng miệng và thanh toán. Bài dạy các mẫu câu gọi món và trả tiền.",
+    "points": [
+      {
+        "title": "Gọi món: I'll have / Could I have",
+        "formula": "I'll have + món / Could I have + món, please?",
+        "explain": "I'll have dùng khi quyết định gọi món ngay lúc nói. Could I have … là cách xin lịch sự hơn. Có thể thêm please ở cuối.",
+        "examples": [
+          {
+            "line": 10,
+            "en": "Okay. I'll have a bottle of the house red, please."
+          },
+          {
+            "line": 48,
+            "en": "Could I have the bill, please?"
+          }
+        ],
+        "extra": [
+          {
+            "en": "I'll have the soup, please.",
+            "vi": "Cho tôi món súp."
+          }
+        ]
+      },
+      {
+        "title": "Would you like … và I'd rather",
+        "formula": "Would you like (to) …? / I'd rather + V",
+        "explain": "Would you like some dessert? là câu mời chuẩn của phục vụ. I'd rather + V nguyên mẫu nghĩa là tôi thích hơn. Would you like to pay now, or shall I charge it to your room? đưa hai lựa chọn.",
+        "examples": [
+          {
+            "line": 33,
+            "en": "Would you like some dessert?"
+          },
+          {
+            "line": 51,
+            "en": "I'd rather pay now, please."
+          },
+          {
+            "line": 50,
+            "en": "Would you like to pay now, or shall I charge it to your room?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "How would you like it cooked?",
+        "formula": "How would you like + it + V3?",
+        "explain": "Hỏi cách chế biến món ăn. Cooked là V3 đóng vai trò bổ nghĩa. Trả lời bằng mức độ: medium rare.",
+        "examples": [
+          {
+            "line": 23,
+            "en": "I'll have the t-bone steak please. How would you like it cooked?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Present perfect phủ định",
+        "formula": "S + haven't/hasn't + V3 + in a long time",
+        "explain": "I haven't had a jacket potato in a long time nói đã lâu không làm việc gì. Có thể dùng for hoặc in a long time.",
+        "examples": [
+          {
+            "line": 26,
+            "en": "Jacket potato please. I haven't had a jacket potato in a long time."
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Can I see the wine list, please?",
+        "vi": "Cho tôi xem danh sách rượu.",
+        "use": "Xin xem thực đơn rượu."
+      },
+      {
+        "en": "Are you ready for me to take your order?",
+        "vi": "Bạn đã sẵn sàng gọi món chưa?",
+        "use": "Phục vụ hỏi gọi món."
+      },
+      {
+        "en": "Is everything okay, sir?",
+        "vi": "Mọi thứ ổn chứ ạ?",
+        "use": "Phục vụ hỏi thăm."
+      },
+      {
+        "en": "Could I have the bill, please?",
+        "vi": "Cho tôi xin hóa đơn.",
+        "use": "Yêu cầu thanh toán."
+      },
+      {
+        "en": "Is service included?",
+        "vi": "Đã tính phí phục vụ chưa?",
+        "use": "Hỏi phí dịch vụ."
+      }
+    ],
+    "mistakes": [
+      "Không nói “I want the bill”. Lịch sự hơn: “Could I have the bill, please?”.",
+      "Sau I'd rather dùng V nguyên mẫu, không có to: “I'd rather pay now”."
+    ]
+  },
+  "039": {
+    "topic": "Dịch vụ khách sạn – gọi món, đổi tiền, gửi bưu thiếp",
+    "level": "Sơ cấp",
+    "summary": "Martin gọi bữa sáng qua dịch vụ phòng, đổi tiền và hỏi cách gửi bưu thiếp. Bài dạy cách nhờ dịch vụ và hỏi thông tin.",
+    "points": [
+      {
+        "title": "Câu bị động ở tương lai",
+        "formula": "S + will be + V3",
+        "explain": "It will be sent to you in 15 minutes, The bill will be charged to your room. Dùng khi nói điều sẽ được làm cho khách, không cần nêu người làm.",
+        "examples": [
+          {
+            "line": 13,
+            "en": "Sure, it will be sent to you in 15 minutes."
+          },
+          {
+            "line": 14,
+            "en": "The bill will be charged to your room."
+          }
+        ],
+        "extra": [
+          {
+            "en": "Your order will be delivered soon.",
+            "vi": "Đơn của bạn sẽ sớm được giao."
+          }
+        ]
+      },
+      {
+        "title": "I'd like to + V và some / any",
+        "formula": "I'd like to + V; some + danh từ (câu khẳng định, lời mời) / any (câu hỏi, phủ định)",
+        "explain": "I'd like to order some breakfast. Some dùng trong lời đề nghị, lời mời như Can I have some orange juice. Would you like anything else? dùng anything trong câu hỏi.",
+        "examples": [
+          {
+            "line": 3,
+            "en": "Good morning. I'd like to order some breakfast, please."
+          },
+          {
+            "line": 8,
+            "en": "Would you like anything else, sir?"
+          },
+          {
+            "line": 12,
+            "en": "Yes, can I have a cup of coffee and some orange juice please?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Hỏi bằng What + danh từ",
+        "formula": "What + danh từ + do/would + S + V?",
+        "explain": "What cereals do you have? hỏi lựa chọn trong một nhóm. What currency would you like to change? hỏi loại tiền.",
+        "examples": [
+          {
+            "line": 5,
+            "en": "What cereals do you have?"
+          },
+          {
+            "line": 28,
+            "en": "We do have a cashier service available here though. What currency would you like to change?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "let someone know + từ để hỏi + to V",
+        "formula": "let + O + know + wh- to V",
+        "explain": "She'll let you know what stamps to buy nghĩa là cô ấy sẽ cho bạn biết nên mua tem nào. Cấu trúc wh- + to V diễn tả cách/nên làm gì.",
+        "examples": [
+          {
+            "line": 42,
+            "en": "The shop assistant will have a chart. She'll let you know what stamps to buy."
+          },
+          {
+            "line": 41,
+            "en": "and you can buy your stamps there too. Okay, how will I know what stamps to buy?"
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I'd like to order some breakfast, please.",
+        "vi": "Tôi muốn gọi bữa sáng.",
+        "use": "Gọi dịch vụ phòng."
+      },
+      {
+        "en": "What cereals do you have?",
+        "vi": "Bạn có những loại ngũ cốc nào?",
+        "use": "Hỏi thực đơn."
+      },
+      {
+        "en": "I'd like to exchange some currency.",
+        "vi": "Tôi muốn đổi ít tiền.",
+        "use": "Đổi tiền."
+      },
+      {
+        "en": "Where can I buy postcards and stamps?",
+        "vi": "Tôi mua bưu thiếp và tem ở đâu?",
+        "use": "Hỏi chỗ mua."
+      },
+      {
+        "en": "It will be sent to you in 15 minutes.",
+        "vi": "Sẽ gửi đến bạn trong 15 phút.",
+        "use": "Báo thời gian giao."
+      }
+    ],
+    "mistakes": [
+      "Không nói “It will send to you”. Vì vật được gửi nên dùng bị động: “It will be sent to you”.",
+      "Nói “in 15 minutes” để chỉ sau 15 phút, không nói “after 15 minutes” trong câu tương lai."
+    ]
+  },
+  "040": {
+    "topic": "Quầy hướng dẫn – nhờ tư vấn, câu bị động và should",
+    "level": "Sơ cấp",
+    "summary": "Martin nhờ nhân viên hướng dẫn chọn tour, đặt xe buýt đến khu bảo tồn koala và hỏi chỗ đi bộ gần khách sạn.",
+    "points": [
+      {
+        "title": "Nhờ giúp một cách lịch sự",
+        "formula": "I wonder if you can + V … / Would you like me to + V …?",
+        "explain": "I wonder if you can help me nhẹ nhàng hơn Can you help me? Would you like me to + V là lời nhân viên đề nghị làm giúp. Đáp: I will certainly try.",
+        "examples": [
+          {
+            "line": 2,
+            "en": "Hi. I wonder if you can help me."
+          },
+          {
+            "line": 30,
+            "en": "Would you like me to book a place for you?"
+          }
+        ],
+        "extra": [
+          {
+            "en": "I wonder if you can tell me the time.",
+            "vi": "Không biết bạn có thể cho tôi biết giờ không."
+          }
+        ]
+      },
+      {
+        "title": "Câu bị động hiện tại",
+        "formula": "S + am/is/are + V3",
+        "explain": "A lot of koalas are made homeless when the forest is burned down. Bị động dùng khi quan tâm tới đối tượng chịu tác động (koalas, forest).",
+        "examples": [
+          {
+            "line": 20,
+            "en": "A lot of koalas are made homeless when the forest is burned down. The sanctuary rehomes them."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Should để hỏi lời khuyên",
+        "formula": "Where should I + V?",
+        "explain": "Should hỏi hoặc đưa lời khuyên. Where should I start? hỏi nên bắt đầu ở đâu. What shows are on at the moment? hỏi chương trình đang diễn ra.",
+        "examples": [
+          {
+            "line": 40,
+            "en": "Where should I start?"
+          },
+          {
+            "line": 52,
+            "en": "What shows are on at the moment?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Phrasal verb pick up và remember + V-ing",
+        "formula": "pick + O + up; remember + V-ing",
+        "explain": "Will the bus pick me up? có nghĩa là xe có đón tôi không. Đại từ đứng giữa pick và up. Remember + V-ing là nhớ đã làm việc gì.",
+        "examples": [
+          {
+            "line": 32,
+            "en": "Will the bus pick me up from the hotel?"
+          },
+          {
+            "line": 19,
+            "en": "Yes. I remember reading about one in the newspaper not very long ago."
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "I wonder if you can help me.",
+        "vi": "Không biết bạn có thể giúp tôi không.",
+        "use": "Mở đầu nhờ giúp."
+      },
+      {
+        "en": "Where should I start?",
+        "vi": "Tôi nên bắt đầu từ đâu?",
+        "use": "Hỏi lời khuyên."
+      },
+      {
+        "en": "Will the bus pick me up from the hotel?",
+        "vi": "Xe buýt có đón tôi ở khách sạn không?",
+        "use": "Hỏi đưa đón."
+      },
+      {
+        "en": "Would you like me to book a place for you?",
+        "vi": "Bạn có muốn tôi đặt chỗ không?",
+        "use": "Đề nghị đặt chỗ."
+      },
+      {
+        "en": "It is yours to keep.",
+        "vi": "Cái này bạn cứ giữ.",
+        "use": "Tặng, cho."
+      }
+    ],
+    "mistakes": [
+      "Không nói “Will the bus pick up me?”. Với đại từ: “pick me up”.",
+      "Không nói “I remember to read about it”. Việc đã làm dùng “remember reading”."
+    ]
+  },
+  "041": {
+    "topic": "Mua quà lưu niệm và đặt vé biểu diễn",
+    "level": "Sơ cấp",
+    "summary": "Martin mua áo thun làm quà, đặt vé ballet và hỏi đường đến bảo tàng. Bài dạy hỏi giá, hỏi lựa chọn và hỏi đường.",
+    "points": [
+      {
+        "title": "Hỏi giá và lựa chọn bằng How much / What + danh từ",
+        "formula": "How much + be + danh từ? / What sizes/designs/colors do you want?",
+        "explain": "How much hỏi giá tiền. What + danh từ số nhiều hỏi lựa chọn. Câu hỏi dùng do you want hoặc would you like.",
+        "examples": [
+          {
+            "line": 2,
+            "en": "How much are these t-shirts?"
+          },
+          {
+            "line": 7,
+            "en": "What sizes do you want?"
+          },
+          {
+            "line": 12,
+            "en": "What colors would you like?"
+          }
+        ],
+        "extra": [
+          {
+            "en": "How much is this bag?",
+            "vi": "Cái túi này giá bao nhiêu?"
+          }
+        ]
+      },
+      {
+        "title": "Câu hỏi lịch sự: Can you tell me …?",
+        "formula": "Can you tell me + cụm danh từ / wh- + S + V?",
+        "explain": "Sau Can you tell me dùng trật tự câu khẳng định, không đảo trợ động từ. Do you have any seats available? hỏi còn chỗ không.",
+        "examples": [
+          {
+            "line": 26,
+            "en": "That sounds good. Can you tell me the show times?"
+          },
+          {
+            "line": 48,
+            "en": "Can you tell me the way to the Art Museum?"
+          },
+          {
+            "line": 28,
+            "en": "Do you have any seats available for an evening this week?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Giới từ chỉ thời gian: at, on, in",
+        "formula": "at + giờ; on + thứ/ngày; in + buổi, tháng",
+        "explain": "We have evening performances at 7 và on weekends. Dùng at với giờ cụ thể, on với ngày trong tuần và cuối tuần.",
+        "examples": [
+          {
+            "line": 27,
+            "en": "Yes. Let's see, we have evening performances at 7 during the week and on weekends we have a matinee that begins at 4."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Hope và as … as possible",
+        "formula": "I hope + S + V / as + adv/adj + as possible",
+        "explain": "I hope I don't get lost, sau hope dùng hiện tại cho điều mong muốn. As close to the front as possible nghĩa là gần nhất có thể.",
+        "examples": [
+          {
+            "line": 49,
+            "en": "I hope I don't get lost."
+          },
+          {
+            "line": 35,
+            "en": "and I'll see if I can get you as close to the front as possible."
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "How much are these t-shirts?",
+        "vi": "Những cái áo thun này bao nhiêu tiền?",
+        "use": "Hỏi giá."
+      },
+      {
+        "en": "What sizes do you want?",
+        "vi": "Bạn muốn cỡ nào?",
+        "use": "Hỏi cỡ áo."
+      },
+      {
+        "en": "Can you tell me the show times?",
+        "vi": "Bạn cho tôi biết giờ chiếu được không?",
+        "use": "Hỏi giờ diễn."
+      },
+      {
+        "en": "Can you tell me the way to the Art Museum?",
+        "vi": "Bạn chỉ giúp đường đến Bảo tàng Nghệ thuật được không?",
+        "use": "Hỏi đường."
+      },
+      {
+        "en": "I hope I don't get lost.",
+        "vi": "Tôi hy vọng mình không bị lạc.",
+        "use": "Nói mong muốn."
+      }
+    ],
+    "mistakes": [
+      "Không nói “Can you tell me where is the museum?”. Đúng là “where the museum is”.",
+      "Giờ dùng at, ngày dùng on: “on Tuesday”, “at 7”."
+    ]
+  },
+  "042": {
+    "topic": "Giới thiệu bản thân trong phỏng vấn xin việc",
+    "level": "Trung cấp",
+    "summary": "Nhiều ứng viên tự giới thiệu: tên, tuổi, học vấn, kinh nghiệm và tính cách. Bài dạy cách nói về bản thân khi phỏng vấn.",
+    "points": [
+      {
+        "title": "Tả bản thân và sở thích: I'm + adj, enjoy/like + V-ing",
+        "formula": "I'm + tính từ / enjoy, like, love + V-ing / hope + to V",
+        "explain": "Tính từ tả tính cách đi sau I'm (hard-working, serious). Enjoy luôn đi với V-ing, hope đi với to V. Like và love dùng được cả V-ing và to V.",
+        "examples": [
+          {
+            "line": 3,
+            "en": "I'm hard-working, eager to learn."
+          },
+          {
+            "line": 4,
+            "en": "I enjoy working with other people, and I love challenges."
+          },
+          {
+            "line": 10,
+            "en": "I like being with people and helping people."
+          }
+        ],
+        "extra": [
+          {
+            "en": "I enjoy learning new things.",
+            "vi": "Tôi thích học những điều mới."
+          }
+        ]
+      },
+      {
+        "title": "Present perfect với for và past simple với ago",
+        "formula": "have lived … for + khoảng thời gian / moved … ago",
+        "explain": "I've lived in Seattle for eight years nói việc kéo dài đến nay. I moved … over 10 years ago là việc đã xong ở quá khứ nên dùng past simple. Graduated, worked cũng là past simple.",
+        "examples": [
+          {
+            "line": 16,
+            "en": "I'm originally from Boston, but I've lived in Seattle for eight years now."
+          },
+          {
+            "line": 25,
+            "en": "No, I'm originally from San Francisco. I moved to Los Angeles over 10 years ago as a student."
+          },
+          {
+            "line": 20,
+            "en": "I graduated from the University of Washington in June,"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Câu hỏi lịch sự trong phỏng vấn",
+        "formula": "Could you + V …? / May I ask + wh- + S + V?",
+        "explain": "Could you tell me … lịch sự hơn Tell me. May I ask how old you are? dùng trật tự câu khẳng định sau how old.",
+        "examples": [
+          {
+            "line": 6,
+            "en": "Could you tell me something about yourself?"
+          },
+          {
+            "line": 17,
+            "en": "May I ask how old you are?"
+          },
+          {
+            "line": 19,
+            "en": "Have you finished your studies?"
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Could you tell me something about yourself?",
+        "vi": "Bạn có thể giới thiệu về bản thân không?",
+        "use": "Câu mở đầu của người phỏng vấn."
+      },
+      {
+        "en": "How would you describe your personality?",
+        "vi": "Bạn mô tả tính cách mình thế nào?",
+        "use": "Hỏi về tính cách."
+      },
+      {
+        "en": "I enjoy working with other people.",
+        "vi": "Tôi thích làm việc với người khác.",
+        "use": "Nói sở thích làm việc."
+      },
+      {
+        "en": "I graduated from the University of Washington in June.",
+        "vi": "Tôi tốt nghiệp Đại học Washington vào tháng Sáu.",
+        "use": "Nói về học vấn."
+      },
+      {
+        "en": "I hope to find a full-time job.",
+        "vi": "Tôi hy vọng tìm được việc toàn thời gian.",
+        "use": "Nói mục tiêu."
+      }
+    ],
+    "mistakes": [
+      "Không nói “I enjoy to work”. Sau enjoy dùng V-ing: “I enjoy working”.",
+      "Không nói “I live here since 8 years”. Đúng: “I've lived here for eight years”."
+    ]
+  },
+  "043": {
+    "topic": "Bị lạc đường và trở về khách sạn",
+    "level": "Sơ cấp",
+    "summary": "Martin bị lạc, hỏi người qua đường rồi quyết định đi taxi. Về khách sạn, anh kể lại một ngày đi chơi.",
+    "points": [
+      {
+        "title": "Nhờ giúp và nói tình trạng",
+        "formula": "I think I'm lost. / Can you help me? / I'm trying to + V",
+        "explain": "I think dùng để nói điều mình đoán, I'm lost nghĩa là tôi bị lạc. I'm trying to get back to my hotel là present continuous cho việc đang cố làm.",
+        "examples": [
+          {
+            "line": 3,
+            "en": "I think I'm lost. Can you help me?"
+          },
+          {
+            "line": 5,
+            "en": "Well, I'm trying to get back to my hotel. I'm staying at the Four Seasons. Do you know it?"
+          }
+        ],
+        "extra": [
+          {
+            "en": "I'm trying to find the station.",
+            "vi": "Tôi đang cố tìm nhà ga."
+          }
+        ]
+      },
+      {
+        "title": "Modal: have to, could, might",
+        "formula": "will have to + V / could + V / might + V",
+        "explain": "Have to chỉ sự bắt buộc, could đưa khả năng hoặc đề nghị, might diễn tả khả năng thấp. Maybe I better … là gợi ý nhẹ.",
+        "examples": [
+          {
+            "line": 8,
+            "en": "You'll have to walk back to the center of the city. I could direct you, but it's complicated."
+          },
+          {
+            "line": 9,
+            "en": "Maybe I better catch a taxi."
+          },
+          {
+            "line": 10,
+            "en": "I think that might be a good idea. You can get one at the end of the road."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Quá khứ đơn và did nhấn mạnh",
+        "formula": "S + V2 / S + did + V",
+        "explain": "Did you have a good day? hỏi về ngày đã qua; I went to … kể lại. I did get lost nhấn mạnh sự thật, did đứng trước V nguyên mẫu.",
+        "examples": [
+          {
+            "line": 20,
+            "en": "Did you have a good day?"
+          },
+          {
+            "line": 22,
+            "en": "I went to the Market, the Opera House, and the Art Museum."
+          },
+          {
+            "line": 23,
+            "en": "I did get lost on my way back though."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Be going to nói dự định",
+        "formula": "S + be going to + V",
+        "explain": "I'm going to go have some dinner dùng going to để nói dự định đã có.",
+        "examples": [
+          {
+            "line": 26,
+            "en": "I'm going to go have some dinner and go to my room."
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "Excuse me. I think I'm lost.",
+        "vi": "Xin lỗi, tôi nghĩ mình bị lạc.",
+        "use": "Nhờ người qua đường."
+      },
+      {
+        "en": "I'm trying to get back to my hotel.",
+        "vi": "Tôi đang cố quay về khách sạn.",
+        "use": "Nói mục đích."
+      },
+      {
+        "en": "Maybe I better catch a taxi.",
+        "vi": "Có lẽ tôi nên bắt taxi.",
+        "use": "Đưa ra quyết định."
+      },
+      {
+        "en": "Did you have a good day?",
+        "vi": "Bạn có một ngày vui chứ?",
+        "use": "Hỏi thăm."
+      },
+      {
+        "en": "I did get lost on my way back.",
+        "vi": "Tôi quả thật bị lạc trên đường về.",
+        "use": "Nhấn mạnh."
+      }
+    ],
+    "mistakes": [
+      "Không nói “Did you had a good day?”. Sau Did dùng nguyên mẫu: “Did you have”.",
+      "Nói “I'm lost” để nói bị lạc, không nói “I lost the way” kiểu dịch từng chữ."
+    ]
+  },
+  "044": {
+    "topic": "Chào hỏi và mời ngồi trong buổi phỏng vấn",
+    "level": "Sơ cấp",
+    "summary": "Các đoạn hội thoại ngắn khi ứng viên đến phỏng vấn: chào hỏi, mời ngồi, mời nước và yêu cầu điền đơn. Bài dạy các câu lịch sự trong môi trường công sở.",
+    "points": [
+      {
+        "title": "Câu mệnh lệnh lịch sự với please",
+        "formula": "(Please) + V nguyên mẫu",
+        "explain": "Dùng please để lời yêu cầu nhẹ nhàng: Please follow me, Please sit down. Take your time cũng là câu mệnh lệnh thân thiện.",
+        "examples": [
+          {
+            "line": 18,
+            "en": "Okay, thanks for waiting. Please follow me."
+          },
+          {
+            "line": 19,
+            "en": "Please, sit down."
+          },
+          {
+            "line": 33,
+            "en": "Take your time. Just let me know when you're finished."
+          }
+        ],
+        "extra": [
+          {
+            "en": "Please come in.",
+            "vi": "Mời vào."
+          }
+        ]
+      },
+      {
+        "title": "Would you like … / Could I … / May I …",
+        "formula": "Would you like + danh từ …? / Could I have you + V? / May I help you?",
+        "explain": "Would you like a glass of water? là lời mời. Could I have you fill out this form? nhờ ai làm giúp. May I help you? là câu hỏi chuẩn của nhân viên.",
+        "examples": [
+          {
+            "line": 12,
+            "en": "Would you like a glass of water or a cup of coffee before we begin?"
+          },
+          {
+            "line": 31,
+            "en": "Could I have you fill out this application form?"
+          },
+          {
+            "line": 26,
+            "en": "Yes, hello. May I help you?"
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Thanks for + V-ing",
+        "formula": "Thank(s) for + V-ing / danh từ",
+        "explain": "Sau giới từ for dùng V-ing: Thanks for being patient, Thank you for coming. Dùng để cảm ơn một hành động.",
+        "examples": [
+          {
+            "line": 10,
+            "en": "Thank you for coming."
+          },
+          {
+            "line": 22,
+            "en": "Thanks for being patient. Things are quite busy here right now."
+          }
+        ],
+        "extra": []
+      },
+      {
+        "title": "Chào hỏi: How are you doing?",
+        "formula": "How are you (doing) …? – I'm fine/doing fine, thank you.",
+        "explain": "Dùng để hỏi thăm lịch sự, trả lời I'm fine, thank you và hỏi lại And you?",
+        "examples": [
+          {
+            "line": 3,
+            "en": "Good morning, Ms. Anderson. How are you today?"
+          },
+          {
+            "line": 20,
+            "en": "How are you doing this morning?"
+          }
+        ],
+        "extra": []
+      }
+    ],
+    "phrases": [
+      {
+        "en": "How are you doing this morning?",
+        "vi": "Sáng nay bạn thế nào?",
+        "use": "Chào hỏi."
+      },
+      {
+        "en": "Please follow me.",
+        "vi": "Mời đi theo tôi.",
+        "use": "Dẫn đường."
+      },
+      {
+        "en": "Would you like a glass of water or a cup of coffee?",
+        "vi": "Bạn muốn nước hay cà phê?",
+        "use": "Mời đồ uống."
+      },
+      {
+        "en": "Thanks for being patient.",
+        "vi": "Cảm ơn bạn đã kiên nhẫn.",
+        "use": "Cảm ơn khi bắt chờ."
+      },
+      {
+        "en": "Just let me know when you're finished.",
+        "vi": "Xong thì cứ báo tôi.",
+        "use": "Nói với ứng viên."
+      }
+    ],
+    "mistakes": [
+      "Không nói “Thanks for wait”. Sau for dùng V-ing: “Thanks for waiting”.",
+      "Trả lời lời mời khi từ chối: “No, thank you. I'm fine.”, đừng chỉ nói “No”."
+    ]
+  }
+}

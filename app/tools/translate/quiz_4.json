@@ -1,0 +1,1584 @@
+{
+ "045": [
+  {
+   "type": "fill",
+   "q": "I ___ from Cornell University in 1994 with a B.A. in computer science.",
+   "options": [
+    "graduate",
+    "have graduated",
+    "graduated",
+    "was graduate"
+   ],
+   "answer": 2,
+   "explain": "“in 1994” là mốc thời gian đã qua nên dùng quá khứ đơn: graduated.",
+   "point": 1,
+   "line": 3
+  },
+  {
+   "type": "response",
+   "q": "Why did you choose computer science?",
+   "options": [
+    "Because I have always been interested in computers.",
+    "Because I am interesting in computers.",
+    "Because I was interest in computers.",
+    "Because I did interested in computers."
+   ],
+   "answer": 0,
+   "explain": "Dùng be interested in (tính từ -ed) để nói “quan tâm”. Các phương án khác sai dạng từ hoặc sai trợ động từ.",
+   "point": 3,
+   "line": 4
+  },
+  {
+   "type": "fill",
+   "q": "Have you ever ___ outside of the university?",
+   "options": [
+    "study",
+    "studied",
+    "studying",
+    "did study"
+   ],
+   "answer": 1,
+   "explain": "Have you ever + V3/V-ed: studied.",
+   "point": 2,
+   "line": 7
+  },
+  {
+   "type": "error",
+   "q": "I just graduate from Kansas State University two months ago.",
+   "options": [
+    "just",
+    "graduate",
+    "Kansas State University",
+    "two months ago"
+   ],
+   "answer": 1,
+   "explain": "“two months ago” là quá khứ đơn nên phải là graduated.",
+   "point": 1,
+   "line": 19
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Why you chose that university?",
+    "Why did you chose that university?",
+    "Why do you chose that university?",
+    "Why did you choose that university?"
+   ],
+   "answer": 3,
+   "explain": "Sau did dùng động từ nguyên mẫu: Why did you choose…?",
+   "point": 3,
+   "line": 13
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi đã tự học và từng học một khóa buổi tối.”?",
+   "options": [
+    "I've studied on my own, and I took an evening course.",
+    "I study on my own, and I will take an evening course.",
+    "I have study on my own, and I take an evening course.",
+    "I studied on my own, and I have taken an evening course yesterday."
+   ],
+   "answer": 0,
+   "explain": "Kinh nghiệm tính đến nay dùng hiện tại hoàn thành (I've studied), việc đã xong dùng quá khứ đơn (took).",
+   "point": 2,
+   "line": 8
+  },
+  {
+   "type": "fill",
+   "q": "I ___ a bachelor's degree in history from Houston University in 1990.",
+   "options": [
+    "receive",
+    "have received",
+    "was receive",
+    "received"
+   ],
+   "answer": 3,
+   "explain": "Có mốc năm 1990 nên dùng quá khứ đơn: received.",
+   "point": 1,
+   "line": 11
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Did you ever studied abroad?",
+    "Have you ever study abroad?",
+    "Have you ever studied abroad?",
+    "Are you ever studied abroad?"
+   ],
+   "answer": 2,
+   "explain": "Hiện tại hoàn thành: Have + S + ever + V3. Các câu còn lại sai trợ động từ hoặc dạng động từ.",
+   "point": 2
+  }
+ ],
+ "046": [
+  {
+   "type": "fill",
+   "q": "___ I studied at university, I worked as an intern at Avery Publishing.",
+   "options": [
+    "During",
+    "While",
+    "Because",
+    "Until"
+   ],
+   "answer": 1,
+   "explain": "While + mệnh đề (S + V). During phải đi với danh từ.",
+   "point": 3,
+   "line": 3
+  },
+  {
+   "type": "fill",
+   "q": "I ___ a secretary for ten years now.",
+   "options": [
+    "was",
+    "am",
+    "'ve been",
+    "will be"
+   ],
+   "answer": 2,
+   "explain": "Việc bắt đầu trong quá khứ và kéo dài đến nay dùng hiện tại hoàn thành: I've been… for ten years.",
+   "point": 2,
+   "line": 16
+  },
+  {
+   "type": "fill",
+   "q": "I was there ___ four years.",
+   "options": [
+    "since",
+    "during",
+    "in",
+    "for"
+   ],
+   "answer": 3,
+   "explain": "For + khoảng thời gian (for four years).",
+   "point": 1,
+   "line": 7
+  },
+  {
+   "type": "error",
+   "q": "I've been a secretary since ten years now.",
+   "options": [
+    "I've been",
+    "a secretary",
+    "since",
+    "now"
+   ],
+   "answer": 2,
+   "explain": "Since + mốc thời gian; với khoảng thời gian (ten years) phải dùng for.",
+   "point": 2,
+   "line": 16
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Sau khi tốt nghiệp, tôi làm toàn thời gian ở cùng nơi đó.”?",
+   "options": [
+    "After I graduated, I worked in the same place full time.",
+    "Before I graduated, I worked in the same place part time.",
+    "After I graduated, I changed to a different place full time.",
+    "When I worked there, I graduated from the same place."
+   ],
+   "answer": 0,
+   "explain": "After I graduated = sau khi tốt nghiệp; the same place = cùng nơi; full time = toàn thời gian.",
+   "point": 1,
+   "line": 5
+  },
+  {
+   "type": "response",
+   "q": "How long have you worked in sales and marketing?",
+   "options": [
+    "I worked in sales and marketing since three years.",
+    "I've been working in sales and marketing for three years.",
+    "I am working in sales and marketing three years ago.",
+    "I have worked in sales and marketing yesterday."
+   ],
+   "answer": 1,
+   "explain": "How long + hiện tại hoàn thành, trả lời bằng have been … for + khoảng thời gian.",
+   "point": 2,
+   "line": 34
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "I working with them for six years and left when I got married.",
+    "I worked with them for six years and left when I got married.",
+    "I have worked with them for six years in 1995 and left.",
+    "I work with them for six years and left when I got married."
+   ],
+   "answer": 1,
+   "explain": "Việc đã kết thúc dùng quá khứ đơn: worked, left, got.",
+   "point": 1,
+   "line": 18
+  },
+  {
+   "type": "fill",
+   "q": "While I ___ at University, I volunteered at my local hospital.",
+   "options": [
+    "was studying",
+    "am studying",
+    "will study",
+    "have studied"
+   ],
+   "answer": 0,
+   "explain": "Bối cảnh trong quá khứ nên dùng quá khứ (was studying).",
+   "point": 3,
+   "line": 39
+  }
+ ],
+ "047": [
+  {
+   "type": "fill",
+   "q": "I ___ type about 60 words a minute.",
+   "options": [
+    "can to",
+    "cans",
+    "can",
+    "am can"
+   ],
+   "answer": 2,
+   "explain": "Can + động từ nguyên mẫu không to, không chia ngôi.",
+   "point": 1,
+   "line": 3
+  },
+  {
+   "type": "fill",
+   "q": "I'm good ___ sales and networking.",
+   "options": [
+    "on",
+    "to",
+    "for",
+    "at"
+   ],
+   "answer": 3,
+   "explain": "Be good at + danh từ/V-ing.",
+   "point": 2,
+   "line": 15
+  },
+  {
+   "type": "fill",
+   "q": "I'm familiar ___ Microsoft Office.",
+   "options": [
+    "at",
+    "of",
+    "about",
+    "with"
+   ],
+   "answer": 3,
+   "explain": "Be familiar with + danh từ.",
+   "point": 2,
+   "line": 21
+  },
+  {
+   "type": "error",
+   "q": "I can speaking fluent Mandarin Chinese.",
+   "options": [
+    "I",
+    "can",
+    "speaking",
+    "fluent Mandarin Chinese"
+   ],
+   "answer": 2,
+   "explain": "Sau can dùng động từ nguyên mẫu: can speak.",
+   "point": 1
+  },
+  {
+   "type": "response",
+   "q": "Do you speak any other languages?",
+   "options": [
+    "I can speaking German and some Russian.",
+    "I can speak German and some Russian.",
+    "I can to speak German and some Russian.",
+    "Yes, I am speak German and some Russian."
+   ],
+   "answer": 1,
+   "explain": "Can + V nguyên mẫu. Các phương án khác thêm to, V-ing hoặc am sai.",
+   "point": 3,
+   "line": 22
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Do you have any computer skills?",
+    "Have you any computer skills do?",
+    "Do you has any computer skills?",
+    "Are you have any computer skills?"
+   ],
+   "answer": 0,
+   "explain": "Câu hỏi Do you have…? : Do + S + V nguyên mẫu.",
+   "point": 3,
+   "line": 20
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi có thể trả lời điện thoại và dùng máy tính.”?",
+   "options": [
+    "I can answering phone calls and use a computer.",
+    "I could answered phone calls and use computer.",
+    "I can answer phone calls and use a computer.",
+    "I can answer phone calls and I using a computer."
+   ],
+   "answer": 2,
+   "explain": "Can answer … and (can) use …: hai động từ nguyên mẫu.",
+   "point": 1,
+   "line": 36
+  },
+  {
+   "type": "fill",
+   "q": "I can speak German and ___ Russian.",
+   "options": [
+    "any",
+    "some",
+    "a",
+    "an"
+   ],
+   "answer": 1,
+   "explain": "Trong câu khẳng định dùng some trước danh từ không đếm được; any dùng trong phủ định/nghi vấn.",
+   "point": 3,
+   "line": 23
+  }
+ ],
+ "048": [
+  {
+   "type": "fill",
+   "q": "I would like ___ a full-time computer programmer.",
+   "options": [
+    "to be",
+    "be",
+    "being",
+    "to being"
+   ],
+   "answer": 0,
+   "explain": "Would like + to V: would like to be.",
+   "point": 1,
+   "line": 11
+  },
+  {
+   "type": "fill",
+   "q": "I'm flexible, but I prefer ___ the weekends off.",
+   "options": [
+    "have",
+    "has",
+    "had",
+    "to have"
+   ],
+   "answer": 3,
+   "explain": "Prefer + to V: prefer to have.",
+   "point": 2,
+   "line": 14
+  },
+  {
+   "type": "fill",
+   "q": "Would you be willing ___ one day during the weekend?",
+   "options": [
+    "working",
+    "work",
+    "to work",
+    "worked"
+   ],
+   "answer": 2,
+   "explain": "Be willing + to V.",
+   "point": 3,
+   "line": 15
+  },
+  {
+   "type": "error",
+   "q": "I'd like work in a challenging job in marketing.",
+   "options": [
+    "I'd",
+    "like work",
+    "a challenging job",
+    "in marketing"
+   ],
+   "answer": 1,
+   "explain": "Would like + to V nên phải là “like to work”.",
+   "point": 1,
+   "line": 32
+  },
+  {
+   "type": "response",
+   "q": "Would you be willing to work one day during the weekend?",
+   "options": [
+    "Yes, that would be fine.",
+    "Yes, I would willing.",
+    "Yes, I am willing work.",
+    "No, I wouldn't be willing to working."
+   ],
+   "answer": 0,
+   "explain": "Đáp lại lịch sự: Yes, that would be fine. Các câu khác sai cấu trúc be willing to + V.",
+   "point": 3,
+   "line": 15
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi thích làm việc nhóm hơn, nhưng cũng thích làm việc một mình.”?",
+   "options": [
+    "I prefer to work alone, but I also enjoy working with a team.",
+    "I prefer working with a team, but I also dislike working individually.",
+    "I prefer working with a team, but I also enjoy working individually.",
+    "I would rather a team, but I enjoy to working individual."
+   ],
+   "answer": 2,
+   "explain": "Phải giữ đúng nghĩa: thích nhóm hơn và cũng thích làm một mình.",
+   "point": 2,
+   "line": 12
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "My ideal job will being challenging but secure.",
+    "My ideal job would is challenging but secure.",
+    "My ideal job would to be challenging but secure.",
+    "My ideal job would be challenging but secure."
+   ],
+   "answer": 3,
+   "explain": "Would + V nguyên mẫu: would be.",
+   "point": 1,
+   "line": 30
+  },
+  {
+   "type": "fill",
+   "q": "What kind of hours ___ you prefer?",
+   "options": [
+    "are",
+    "would",
+    "have",
+    "to"
+   ],
+   "answer": 1,
+   "explain": "Câu hỏi lịch sự: What kind of hours would you prefer?",
+   "point": 2,
+   "line": 13
+  }
+ ],
+ "049": [
+  {
+   "type": "fill",
+   "q": "My ___ strength is persistence.",
+   "options": [
+    "great",
+    "greatest",
+    "greater",
+    "most great"
+   ],
+   "answer": 1,
+   "explain": "Greatest là so sánh nhất của great, đứng sau my.",
+   "point": 1,
+   "line": 3
+  },
+  {
+   "type": "fill",
+   "q": "You can depend ___ me to be on time.",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "to"
+   ],
+   "answer": 2,
+   "explain": "Depend đi với giới từ on: depend on me to V.",
+   "point": 3,
+   "line": 13
+  },
+  {
+   "type": "fill",
+   "q": "I've only ___ full time for two years now.",
+   "options": [
+    "worked",
+    "work",
+    "working",
+    "works"
+   ],
+   "answer": 0,
+   "explain": "I've only + V3: worked.",
+   "point": 4,
+   "line": 18
+  },
+  {
+   "type": "error",
+   "q": "I didn't gave up, though.",
+   "options": [
+    "I",
+    "didn't",
+    "gave up",
+    "though"
+   ],
+   "answer": 2,
+   "explain": "Sau didn't dùng động từ nguyên mẫu: didn't give up.",
+   "point": 2,
+   "line": 5
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "I have only worked here since two years.",
+    "I only have work here for two years.",
+    "I am only working here for two years ago.",
+    "I have only worked here for two years."
+   ],
+   "answer": 3,
+   "explain": "Hiện tại hoàn thành + for + khoảng thời gian; since cần mốc thời gian.",
+   "point": 4
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Bạn có thể tin tưởng tôi sẽ hoàn thành công việc đúng hạn.”?",
+   "options": [
+    "You can depend me to get my work finished on time.",
+    "You can depend on me to getting my work finished on time.",
+    "You can depend on I to get my work finish on time.",
+    "You can depend on me to get my work finished on time."
+   ],
+   "answer": 3,
+   "explain": "Depend on + me + to V; get + việc + V3.",
+   "point": 3,
+   "line": 14
+  },
+  {
+   "type": "response",
+   "q": "What is your greatest weakness?",
+   "options": [
+    "I think my greatest weakness is my computer skills.",
+    "I think my most great weakness is my computer skills.",
+    "I think my greatest weakness am my computer skills.",
+    "I think greatest weakness is my computer skills."
+   ],
+   "answer": 0,
+   "explain": "Dùng my greatest weakness is…; thiếu my hoặc sai dạng so sánh/động từ be thì sai.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "q": "I ___ stop working till we met the quota.",
+   "options": [
+    "won't",
+    "doesn't",
+    "wouldn't",
+    "isn't"
+   ],
+   "answer": 2,
+   "explain": "Câu kể chuyện quá khứ nên dùng wouldn't + V.",
+   "point": 2,
+   "line": 7
+  }
+ ],
+ "050": [
+  {
+   "type": "fill",
+   "q": "I also enjoy ___ foreign languages.",
+   "options": [
+    "to learn",
+    "learning",
+    "learn",
+    "learned"
+   ],
+   "answer": 1,
+   "explain": "Enjoy luôn đi với V-ing.",
+   "point": 1,
+   "line": 4
+  },
+  {
+   "type": "fill",
+   "q": "So far I ___ several classes on cooking.",
+   "options": [
+    "'ve taken",
+    "took",
+    "take",
+    "taking"
+   ],
+   "answer": 0,
+   "explain": "So far dùng với hiện tại hoàn thành: have taken.",
+   "point": 3,
+   "line": 17
+  },
+  {
+   "type": "error",
+   "q": "I enjoy to play basketball.",
+   "options": [
+    "I",
+    "enjoy",
+    "to play",
+    "basketball"
+   ],
+   "answer": 2,
+   "explain": "Enjoy + V-ing: enjoy playing.",
+   "point": 1,
+   "line": 15
+  },
+  {
+   "type": "fill",
+   "q": "Whenever I can, I ___ tennis with my friends.",
+   "options": [
+    "playing",
+    "plays",
+    "play",
+    "am play"
+   ],
+   "answer": 2,
+   "explain": "Chủ ngữ I, hiện tại đơn: play.",
+   "point": 2,
+   "line": 18
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "She usually go swimming on weekends.",
+    "She goes usually swimming on weekends.",
+    "She is usually goes swimming on weekends.",
+    "She usually goes swimming on weekends."
+   ],
+   "answer": 3,
+   "explain": "Trạng từ tần suất đứng trước động từ thường và động từ chia ngôi thứ ba: usually goes.",
+   "point": 2
+  },
+  {
+   "type": "response",
+   "q": "What foreign languages have you studied?",
+   "options": [
+    "I studied Chinese and Japanese since two years.",
+    "I've studied Chinese and Japanese.",
+    "I have study Chinese and Japanese.",
+    "I am studied Chinese and Japanese."
+   ],
+   "answer": 1,
+   "explain": "Have you studied…? trả lời bằng I've studied + V3.",
+   "point": 3,
+   "line": 5
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi thích đọc sách và nghe nhạc.”?",
+   "options": [
+    "I like to reading and listen to music.",
+    "I like read and to listening music.",
+    "I like to read and listen to music.",
+    "I like reads and listens to music."
+   ],
+   "answer": 2,
+   "explain": "Like + to V (to read and (to) listen).",
+   "point": 1,
+   "line": 10
+  },
+  {
+   "type": "fill",
+   "q": "In the past, I've ___ German as well.",
+   "options": [
+    "study",
+    "studied",
+    "studying",
+    "studies"
+   ],
+   "answer": 1,
+   "explain": "I've + V3: studied.",
+   "point": 3,
+   "line": 7
+  }
+ ],
+ "051": [
+  {
+   "type": "fill",
+   "q": "My company was downsizing, so I ___ laid off.",
+   "options": [
+    "was",
+    "did",
+    "has",
+    "were"
+   ],
+   "answer": 0,
+   "explain": "Bị động quá khứ: was + V3 (I was laid off).",
+   "point": 2,
+   "line": 3
+  },
+  {
+   "type": "fill",
+   "q": "Other people ___ been there for over ten years before I was laid off.",
+   "options": [
+    "have",
+    "are",
+    "will",
+    "had"
+   ],
+   "answer": 3,
+   "explain": "Việc xảy ra trước một mốc trong quá khứ dùng quá khứ hoàn thành: had been.",
+   "point": 3,
+   "line": 4
+  },
+  {
+   "type": "fill",
+   "q": "My company was downsizing ___ the economy.",
+   "options": [
+    "because of",
+    "because",
+    "so",
+    "although"
+   ],
+   "answer": 0,
+   "explain": "Because of + danh từ (the economy); because + mệnh đề.",
+   "point": 4,
+   "line": 3
+  },
+  {
+   "type": "error",
+   "q": "I couldn't move, because I had to resign.",
+   "options": [
+    "I couldn't",
+    "move",
+    "because",
+    "had to resign"
+   ],
+   "answer": 2,
+   "explain": "Kết quả dùng so: I couldn't move, so I had to resign.",
+   "point": 4,
+   "line": 17
+  },
+  {
+   "type": "response",
+   "q": "Why did you leave your previous job?",
+   "options": [
+    "The company downsizing, so I laid off.",
+    "I was laid off because of the company was downsizing.",
+    "The company was downsizing, so I was laid off.",
+    "I did leave because I laid off."
+   ],
+   "answer": 2,
+   "explain": "Trả lời bằng mệnh đề đủ và bị động: I was laid off. Because of phải đi với danh từ.",
+   "point": 1,
+   "line": 2
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Vì vậy tôi bị cho nghỉ việc đầu tiên.”?",
+   "options": [
+    "So I laid off first.",
+    "So I was laid off first.",
+    "So I laid off the others first.",
+    "So I am laid off at first."
+   ],
+   "answer": 1,
+   "explain": "Was laid off là bị động (bị cho nghỉ); laid off ở dạng chủ động nghĩa là “cho người khác nghỉ”.",
+   "point": 2,
+   "line": 5
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Why you are looking for another job?",
+    "Why are you look for another job?",
+    "Why do you looking for another job?",
+    "Why are you looking for another job?"
+   ],
+   "answer": 3,
+   "explain": "Câu hỏi: Why + be + S + V-ing.",
+   "point": 1,
+   "line": 9
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "I have only worked there for two years when the company closed.",
+    "I had only worked there for two years when the company closed.",
+    "I had only work there for two years when the company closed.",
+    "I only had worked there since two years when the company closed."
+   ],
+   "answer": 1,
+   "explain": "Quá khứ hoàn thành: had + V3, dùng for với khoảng thời gian.",
+   "point": 3
+  }
+ ],
+ "052": [
+  {
+   "type": "fill",
+   "q": "I ___ try to stay patient.",
+   "options": [
+    "always",
+    "yet",
+    "ago",
+    "ever"
+   ],
+   "answer": 0,
+   "explain": "Always đứng trước động từ thường để nói thói quen.",
+   "point": 1,
+   "line": 21
+  },
+  {
+   "type": "fill",
+   "q": "___ I'm feeling stressed, I breathe deeply to calm down.",
+   "options": [
+    "However",
+    "Whatever",
+    "Whenever",
+    "Wherever"
+   ],
+   "answer": 2,
+   "explain": "Whenever = mỗi khi (điều kiện lặp lại).",
+   "point": 2,
+   "line": 22
+  },
+  {
+   "type": "fill",
+   "q": "So I spoke ___ and told him to relax.",
+   "options": [
+    "calm",
+    "calming",
+    "calmness",
+    "calmly"
+   ],
+   "answer": 3,
+   "explain": "Trạng từ bổ nghĩa cho động từ spoke: calmly.",
+   "point": 3,
+   "line": 15
+  },
+  {
+   "type": "fill",
+   "q": "As an accountant, I ___ meet monthly deadlines.",
+   "options": [
+    "has to",
+    "having to",
+    "have to",
+    "must to"
+   ],
+   "answer": 2,
+   "explain": "Chủ ngữ I + have to + V nguyên mẫu.",
+   "point": 4,
+   "line": 32
+  },
+  {
+   "type": "error",
+   "q": "I try to talking to people to tell them how I feel.",
+   "options": [
+    "I try",
+    "to talking",
+    "to tell",
+    "how I feel"
+   ],
+   "answer": 1,
+   "explain": "Try to + V nguyên mẫu: try to talk.",
+   "point": 4
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "I try to talk politely to customers.",
+    "I try to talk polite to customers.",
+    "I try to talk politeness to customers.",
+    "I try to politely talking customers."
+   ],
+   "answer": 0,
+   "explain": "Dùng trạng từ politely sau động từ talk.",
+   "point": 3
+  },
+  {
+   "type": "response",
+   "q": "How do you handle stressful situations?",
+   "options": [
+    "I always trying to stay calm and prepare before they happen.",
+    "I try stay calm and prepare before they happen.",
+    "I am always try to stay calm and prepare before they happen.",
+    "I always try to stay calm and prepare before they happen."
+   ],
+   "answer": 3,
+   "explain": "Always + try to + V nguyên mẫu.",
+   "point": 1
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Mỗi khi cảm thấy căng thẳng, tôi hít thở sâu để bình tĩnh lại.”?",
+   "options": [
+    "Whenever I'm feeling stressed, I breathing deeply to calm down.",
+    "Whenever I'm feeling stressed, I breathe deeply to calm down.",
+    "Whenever I felt stressed, I will breathe deep to calming down.",
+    "If I'm feeling stressed, I breathe deeply to calm me down."
+   ],
+   "answer": 1,
+   "explain": "Whenever + S + V, S + V (hiện tại đơn); to calm down chỉ mục đích.",
+   "point": 2,
+   "line": 22
+  }
+ ],
+ "053": [
+  {
+   "type": "fill",
+   "q": "Are you able ___ travel?",
+   "options": [
+    "to",
+    "for",
+    "in",
+    "at"
+   ],
+   "answer": 0,
+   "explain": "Be able to + V nguyên mẫu.",
+   "point": 1,
+   "line": 1
+  },
+  {
+   "type": "fill",
+   "q": "Sure. I don't mind ___.",
+   "options": [
+    "to travel",
+    "travel",
+    "traveling",
+    "traveled"
+   ],
+   "answer": 2,
+   "explain": "Don't mind + V-ing.",
+   "point": 2,
+   "line": 6
+  },
+  {
+   "type": "fill",
+   "q": "We ___ not be able to let you know until next week.",
+   "options": [
+    "do",
+    "are",
+    "did",
+    "may"
+   ],
+   "answer": 3,
+   "explain": "May/might + V nguyên mẫu để nói khả năng: may not be able to.",
+   "point": 4,
+   "line": 17
+  },
+  {
+   "type": "error",
+   "q": "Would you be able travel?",
+   "options": [
+    "Would",
+    "you",
+    "be able",
+    "travel"
+   ],
+   "answer": 2,
+   "explain": "Be able to + V: be able to travel.",
+   "point": 1,
+   "line": 5
+  },
+  {
+   "type": "response",
+   "q": "Are you able to work weekends?",
+   "options": [
+    "Well, I am able work Saturdays, but not Sundays.",
+    "Well, I can work Saturdays, but not Sundays.",
+    "Well, I can to work Saturdays, but not Sundays.",
+    "Well, I able to work Saturdays but not on Sundays."
+   ],
+   "answer": 1,
+   "explain": "Can + V nguyên mẫu; be able to cần to và động từ be.",
+   "point": 1,
+   "line": 12
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Việc chuyển chỗ ở sẽ khó khăn.”?",
+   "options": [
+    "Relocating would difficult.",
+    "Relocating is difficulting.",
+    "To relocate would are difficult.",
+    "Relocating would be difficult."
+   ],
+   "answer": 3,
+   "explain": "Would be + tính từ: would be difficult.",
+   "point": 3,
+   "line": 8
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Are you willing relocate?",
+    "Do you willing to relocate?",
+    "Are you willing to relocate?",
+    "Are you willing to relocating?"
+   ],
+   "answer": 2,
+   "explain": "Be willing + to V.",
+   "point": 2,
+   "line": 3
+  },
+  {
+   "type": "fill",
+   "q": "I guess I ___ relocate, but it would not be easy.",
+   "options": [
+    "does",
+    "could",
+    "am",
+    "has"
+   ],
+   "answer": 1,
+   "explain": "Could + V nguyên mẫu, diễn tả khả năng lịch sự, thận trọng.",
+   "point": 3,
+   "line": 9
+  }
+ ],
+ "054": [
+  {
+   "type": "fill",
+   "q": "Why ___ you want to work for us?",
+   "options": [
+    "do",
+    "does",
+    "are",
+    "to"
+   ],
+   "answer": 0,
+   "explain": "Why do you + V nguyên mẫu.",
+   "point": 1,
+   "line": 2
+  },
+  {
+   "type": "fill",
+   "q": "Why should we ___ you?",
+   "options": [
+    "hired",
+    "hiring",
+    "hire",
+    "to hire"
+   ],
+   "answer": 2,
+   "explain": "Should + V nguyên mẫu.",
+   "point": 1,
+   "line": 7
+  },
+  {
+   "type": "fill",
+   "q": "Because ___ my drive and commitment.",
+   "options": [
+    "from",
+    "of",
+    "by",
+    "with"
+   ],
+   "answer": 1,
+   "explain": "Because of + danh từ.",
+   "point": 2,
+   "line": 18
+  },
+  {
+   "type": "fill",
+   "q": "___ I know I can do this job well.",
+   "options": [
+    "Because of",
+    "So",
+    "Although",
+    "Because"
+   ],
+   "answer": 3,
+   "explain": "Because + mệnh đề (S + V).",
+   "point": 2,
+   "line": 16
+  },
+  {
+   "type": "error",
+   "q": "I loves challenges like this.",
+   "options": [
+    "I",
+    "loves",
+    "challenges",
+    "like this"
+   ],
+   "answer": 1,
+   "explain": "Chủ ngữ I nên dùng love, không phải loves.",
+   "point": 3
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi muốn có thử thách khi làm việc ở một công ty quốc tế lớn.”?",
+   "options": [
+    "I want the challenge of working at a large international firm.",
+    "I want the challenge to working at a large international firm.",
+    "I am wanting the challenge of working at a large international firm.",
+    "I want challenge of worked at large international firm."
+   ],
+   "answer": 0,
+   "explain": "The challenge of + V-ing.",
+   "point": 3,
+   "line": 26
+  },
+  {
+   "type": "response",
+   "q": "Why should we hire you over another person?",
+   "options": [
+    "Because of I am qualified and I have the will to succeed.",
+    "Because qualified, and because the will succeed.",
+    "Because I am qualified, and because I have the will to succeed.",
+    "Because of am qualified, and have will to succeed."
+   ],
+   "answer": 2,
+   "explain": "Because + mệnh đề đầy đủ (S + V).",
+   "point": 2,
+   "line": 27
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Because the company's good reputation, I want to work here.",
+    "Because of the company's good reputation, I want to work here.",
+    "Because of the company has a good reputation, I want to work here.",
+    "Because of good reputation the company, I want to work here."
+   ],
+   "answer": 1,
+   "explain": "Because of + cụm danh từ; because + mệnh đề.",
+   "point": 2
+  }
+ ],
+ "055": [
+  {
+   "type": "fill",
+   "q": "May I ask what the specific responsibilities for this position ___?",
+   "options": [
+    "are",
+    "is",
+    "be",
+    "does"
+   ],
+   "answer": 0,
+   "explain": "Sau May I ask dùng mệnh đề trật tự thường; responsibilities là số nhiều nên dùng are.",
+   "point": 1,
+   "line": 12
+  },
+  {
+   "type": "fill",
+   "q": "You'll be expected ___ in the office during office hours.",
+   "options": [
+    "be",
+    "being",
+    "to being",
+    "to be"
+   ],
+   "answer": 3,
+   "explain": "Be expected + to V.",
+   "point": 2,
+   "line": 13
+  },
+  {
+   "type": "fill",
+   "q": "Since then, we ___ in 10 states across the eastern US.",
+   "options": [
+    "had opened",
+    "'ve opened",
+    "open",
+    "to open"
+   ],
+   "answer": 1,
+   "explain": "Since then dùng với hiện tại hoàn thành.",
+   "point": 3,
+   "line": 21
+  },
+  {
+   "type": "fill",
+   "q": "The office is open from 8 a.m. ___ 5.30 p.m.",
+   "options": [
+    "since",
+    "at",
+    "until",
+    "on"
+   ],
+   "answer": 2,
+   "explain": "From … until … chỉ khoảng thời gian.",
+   "point": 4,
+   "line": 14
+  },
+  {
+   "type": "error",
+   "q": "We start our company in 1980, and we began in New York.",
+   "options": [
+    "We start",
+    "our company",
+    "in 1980",
+    "in New York"
+   ],
+   "answer": 0,
+   "explain": "Mốc 1980 là quá khứ nên dùng started.",
+   "point": 3,
+   "line": 19
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Could you tell me what the starting salary is?",
+    "Could you tell me what is the starting salary?",
+    "Could you tell me what the starting salary be?",
+    "Could you tell me what the salary starting is?"
+   ],
+   "answer": 0,
+   "explain": "Trong câu hỏi lịch sự gián tiếp, mệnh đề sau what giữ trật tự S + V.",
+   "point": 1
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Bạn cũng sẽ được kỳ vọng trả lời các cuộc điện thoại gọi đến.”?",
+   "options": [
+    "You'll also expect to answer incoming telephone calls.",
+    "You'll also be expecting answer incoming telephone calls.",
+    "You'll also be expected answering incoming telephone calls.",
+    "You'll also be expected to answer incoming telephone calls."
+   ],
+   "answer": 3,
+   "explain": "Bị động: be expected + to V.",
+   "point": 2,
+   "line": 15
+  },
+  {
+   "type": "response",
+   "q": "Might I be asked to travel or relocate?",
+   "options": [
+    "It's possible, but not likely.",
+    "It's possibly, but not likely.",
+    "It possible, but not like.",
+    "It's possible, but not likelihood."
+   ],
+   "answer": 0,
+   "explain": "Possible/likely là tính từ sau be.",
+   "point": 1,
+   "line": 45
+  }
+ ],
+ "056": [
+  {
+   "type": "fill",
+   "q": "I'd like ___ you the job.",
+   "options": [
+    "offer",
+    "offering",
+    "to offer",
+    "offered"
+   ],
+   "answer": 2,
+   "explain": "I'd like + to V.",
+   "point": 1,
+   "line": 0
+  },
+  {
+   "type": "fill",
+   "q": "I have ___ give notice at my present job first.",
+   "options": [
+    "for",
+    "to",
+    "of",
+    "by"
+   ],
+   "answer": 1,
+   "explain": "Have to + V: bắt buộc phải.",
+   "point": 4,
+   "line": 14
+  },
+  {
+   "type": "fill",
+   "q": "When ___ you start?",
+   "options": [
+    "can to",
+    "does",
+    "are",
+    "can"
+   ],
+   "answer": 3,
+   "explain": "When can you + V nguyên mẫu?",
+   "point": 2,
+   "line": 13
+  },
+  {
+   "type": "fill",
+   "q": "Please remember ___ your ID card and passport.",
+   "options": [
+    "bring",
+    "bringing",
+    "brought",
+    "to bring"
+   ],
+   "answer": 3,
+   "explain": "Remember to + V: nhớ làm gì.",
+   "point": 3,
+   "line": 20
+  },
+  {
+   "type": "error",
+   "q": "Well, I have give notice at my present job first.",
+   "options": [
+    "I",
+    "have",
+    "give notice",
+    "at my present job"
+   ],
+   "answer": 1,
+   "explain": "Phải là have to give notice.",
+   "point": 4,
+   "line": 14
+  },
+  {
+   "type": "response",
+   "q": "I'd like to offer you the job. Are you still interested?",
+   "options": [
+    "Yes, I do interested. When I can start?",
+    "Yes, I am. When can I start?",
+    "Yes, I am. When can I to start?",
+    "Yes, I interested. When start can I?"
+   ],
+   "answer": 1,
+   "explain": "Trả lời Are you…? bằng Yes, I am; câu hỏi dùng When can I + V.",
+   "point": 1,
+   "line": 52
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Hãy mang theo danh sách người giới thiệu và hai ảnh hộ chiếu.”?",
+   "options": [
+    "Please brings a list of references and two passport photos.",
+    "Please to bring a list of references and two passport photo.",
+    "Please bring a list of references and two passport photos.",
+    "Please bringing list of references and two passport photos."
+   ],
+   "answer": 2,
+   "explain": "Please + V nguyên mẫu, two + danh từ số nhiều.",
+   "point": 3,
+   "line": 32
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "I'll be able to start in two weeks time.",
+    "I'll able to start in two weeks time.",
+    "I'll be able start in two weeks time.",
+    "I be able to start in two weeks time."
+   ],
+   "answer": 0,
+   "explain": "Will be able to + V.",
+   "point": 2,
+   "line": 15
+  }
+ ],
+ "057": [
+  {
+   "type": "fill",
+   "q": "Gosh, today ___ a really busy day.",
+   "options": [
+    "have been",
+    "is been",
+    "has been",
+    "being"
+   ],
+   "answer": 2,
+   "explain": "Today (ngày chưa kết thúc) + has been.",
+   "point": 1,
+   "line": 2
+  },
+  {
+   "type": "fill",
+   "q": "I've been ___ about it for a long time.",
+   "options": [
+    "think",
+    "thought",
+    "thinks",
+    "thinking"
+   ],
+   "answer": 3,
+   "explain": "Have been + V-ing.",
+   "point": 1,
+   "line": 10
+  },
+  {
+   "type": "fill",
+   "q": "It sounds like a good opportunity ___ we act quickly.",
+   "options": [
+    "as long as",
+    "as far",
+    "as well",
+    "as much"
+   ],
+   "answer": 0,
+   "explain": "As long as = miễn là.",
+   "point": 3,
+   "line": 17
+  },
+  {
+   "type": "fill",
+   "q": "___ they have an oversupply of production facilities, they have a shortage of paper bags.",
+   "options": [
+    "Because",
+    "Although",
+    "So",
+    "Unless"
+   ],
+   "answer": 1,
+   "explain": "Although = mặc dù, nối hai ý tương phản.",
+   "point": 4,
+   "line": 13
+  },
+  {
+   "type": "error",
+   "q": "We can make money as long as we will act quickly.",
+   "options": [
+    "We can",
+    "make money",
+    "as long as",
+    "we will act quickly"
+   ],
+   "answer": 3,
+   "explain": "Sau as long as dùng hiện tại đơn: we act quickly.",
+   "point": 3
+  },
+  {
+   "type": "response",
+   "q": "And you think we can exploit the situation?",
+   "options": [
+    "I don't see why not.",
+    "I don't see not why.",
+    "I not see why not.",
+    "I don't see why no."
+   ],
+   "answer": 0,
+   "explain": "I don't see why not = tôi thấy không có lý do gì không làm.",
+   "point": 4,
+   "line": 26
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Bạn có muốn nghe về đề xuất kinh doanh mới của tôi không?”?",
+   "options": [
+    "How you would like to hear about my new business proposal?",
+    "How do you would like to hear about my new business proposal?",
+    "How would you like to hear about my new business proposal?",
+    "How would you like to hear for my new business proposal?"
+   ],
+   "answer": 2,
+   "explain": "How would you like to + V…? là cách mời lịch sự.",
+   "point": 2,
+   "line": 6
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "I've been think about it for a long time.",
+    "I've been thinking about it for a long time.",
+    "I'm thinking about it since a long time.",
+    "I've thinking about it for a long time."
+   ],
+   "answer": 1,
+   "explain": "Have been + V-ing + for + khoảng thời gian.",
+   "point": 1,
+   "line": 10
+  }
+ ],
+ "058": [
+  {
+   "type": "fill",
+   "q": "And what ___ is going on today?",
+   "options": [
+    "other",
+    "another",
+    "others",
+    "else"
+   ],
+   "answer": 3,
+   "explain": "What else = còn gì nữa.",
+   "point": 1,
+   "line": 6
+  },
+  {
+   "type": "fill",
+   "q": "Could you ___ care of that for me, please?",
+   "options": [
+    "took",
+    "take",
+    "taking",
+    "to take"
+   ],
+   "answer": 1,
+   "explain": "Could you + V nguyên mẫu.",
+   "point": 2,
+   "line": 17
+  },
+  {
+   "type": "fill",
+   "q": "I ___ already scheduled it, Mr. Stewart.",
+   "options": [
+    "has",
+    "am",
+    "was",
+    "have"
+   ],
+   "answer": 3,
+   "explain": "Chủ ngữ I + have + V3 (already).",
+   "point": 3,
+   "line": 23
+  },
+  {
+   "type": "fill",
+   "q": "A salesman from Office Max ___ like to meet with you.",
+   "options": [
+    "would",
+    "will",
+    "does",
+    "is"
+   ],
+   "answer": 0,
+   "explain": "Would like to + V: báo ý muốn lịch sự.",
+   "point": 4,
+   "line": 13
+  },
+  {
+   "type": "error",
+   "q": "Could you to take care of that for me?",
+   "options": [
+    "Could",
+    "you",
+    "to take",
+    "care of that"
+   ],
+   "answer": 2,
+   "explain": "Could you + V nguyên mẫu, không có to.",
+   "point": 2,
+   "line": 17
+  },
+  {
+   "type": "response",
+   "q": "Could you take care of that for me, please?",
+   "options": [
+    "Sure. I can to meet with him.",
+    "Sure. I could meeting with him.",
+    "Sure. I can meet with him.",
+    "Sure. I am can meet him."
+   ],
+   "answer": 2,
+   "explain": "Can + V nguyên mẫu.",
+   "point": 2,
+   "line": 17
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi trao cho bạn toàn quyền đưa ra mọi quyết định mua hàng.”?",
+   "options": [
+    "I give to you full authority making any purchase decision.",
+    "I give full authority you to make any purchase decisions.",
+    "I gave you full authority to made any purchase decisions.",
+    "I give you full authority to make any purchase decisions."
+   ],
+   "answer": 3,
+   "explain": "Give + O + N + to V.",
+   "point": 4,
+   "line": 19
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "The new Macintosh computers already has arrive.",
+    "The new Macintosh computers have already arrived.",
+    "The new Macintosh computers have already arrive.",
+    "The new Macintosh computers has already arrived."
+   ],
+   "answer": 1,
+   "explain": "Chủ ngữ số nhiều + have + V3.",
+   "point": 3
+  }
+ ]
+}

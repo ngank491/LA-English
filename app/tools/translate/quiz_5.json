@@ -1,0 +1,1551 @@
+{
+ "059": [
+  {
+   "type": "fill",
+   "q": "How about ___ a different supplier for the paper bags?",
+   "options": [
+    "try",
+    "to try",
+    "trying",
+    "tried"
+   ],
+   "answer": 2,
+   "explain": "Sau “How about” dùng danh từ hoặc V-ing nên chọn trying.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "q": "Why don't you ___ on the new numbers? We'll discuss them tomorrow morning.",
+   "options": [
+    "to work",
+    "work",
+    "working",
+    "works"
+   ],
+   "answer": 1,
+   "explain": "Sau “Why don't you” là động từ nguyên mẫu không “to”: work.",
+   "point": 1,
+   "line": 18
+  },
+  {
+   "type": "fill",
+   "q": "We have no time, so I ___ we should borrow the money from the bank.",
+   "options": [
+    "reckon",
+    "reckons",
+    "reckoning",
+    "to reckon"
+   ],
+   "answer": 0,
+   "explain": "Chủ ngữ “I” đi với động từ nguyên mẫu: I reckon (we should…) nghĩa là “tôi cho rằng”.",
+   "point": 2
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi nghĩ mình có thể tiết kiệm tiền bằng cách dùng cơ sở hiện có.”?",
+   "options": [
+    "I figure I can saving money by use our existing facilities.",
+    "I figure I will never save money with our existing facilities.",
+    "I figure I can save money by using our existing facilities.",
+    "I figuring I can save money by using our existing facilities."
+   ],
+   "answer": 2,
+   "explain": "“I figure + S + V” = tôi cho rằng…; sau “can” dùng động từ nguyên mẫu, sau “by” dùng V-ing.",
+   "point": 2,
+   "line": 8
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Why we should change when profits are growing every year?",
+    "Why should we to change when profits are growing every year?",
+    "Why should we changes when profits are growing every year?",
+    "Why should we change when profits are growing every year?"
+   ],
+   "answer": 3,
+   "explain": "Câu hỏi với should: Why + should + S + V nguyên mẫu. Không đảo sai trật tự, không thêm “to”, không chia động từ.",
+   "point": 3,
+   "line": 26
+  },
+  {
+   "type": "error",
+   "q": "Why should we to change a business that is doing so well?",
+   "options": [
+    "Why should",
+    "to change",
+    "that is",
+    "so well"
+   ],
+   "answer": 1,
+   "explain": "Sau “should” dùng động từ nguyên mẫu không “to”: Why should we change…?",
+   "point": 3
+  },
+  {
+   "type": "response",
+   "q": "Why should we change? Things are going so well.",
+   "options": [
+    "Because I think we've become complacent and need a new challenge.",
+    "Yes, we should change it yesterday.",
+    "Because we are not change anything.",
+    "Why don't you changing it?"
+   ],
+   "answer": 0,
+   "explain": "“Why” hỏi lý do nên trả lời bằng “Because…”; các phương án khác sai ngữ pháp hoặc không trả lời câu hỏi.",
+   "point": 3
+  },
+  {
+   "type": "response",
+   "q": "How about we ask the bank for a loan?",
+   "options": [
+    "Yes, how about you are.",
+    "I'm asking the bank for a loan about.",
+    "Why you don't ask the bank?",
+    "Good idea. Let's do that."
+   ],
+   "answer": 3,
+   "explain": "“Good idea. Let's do that.” là cách đáp tự nhiên cho một lời đề xuất; các câu còn lại sai cấu trúc.",
+   "point": 1
+  }
+ ],
+ "060": [
+  {
+   "type": "fill",
+   "q": "Would you like ___ a drink with your meal?",
+   "options": [
+    "have",
+    "having",
+    "to having",
+    "to have"
+   ],
+   "answer": 3,
+   "explain": "Would you like + to V: lời mời lịch sự, cần “to have”.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "q": "Yes, I ___ a chocolate eclair, please.",
+   "options": [
+    "had",
+    "'ll have",
+    "am have",
+    "will to have"
+   ],
+   "answer": 1,
+   "explain": "Quyết định gọi món ngay lúc nói dùng I'll + V: I'll have…",
+   "point": 2,
+   "line": 35
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Could I have the bill, please?",
+    "Could I to have the bill, please?",
+    "Could I having the bill, please?",
+    "Could have I the bill, please?"
+   ],
+   "answer": 0,
+   "explain": "Could I + động từ nguyên mẫu không “to”, và giữ trật tự câu hỏi Could I have…?",
+   "point": 1,
+   "line": 48
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi muốn trả tiền ngay hơn.”?",
+   "options": [
+    "I'd rather to pay now, please.",
+    "I'd rather pay later, please.",
+    "I'd rather pay now, please.",
+    "I'd rather paying now, please."
+   ],
+   "answer": 2,
+   "explain": "I'd rather + V nguyên mẫu (không “to”); “later” nghĩa là trả sau nên sai ý.",
+   "point": 3,
+   "line": 51
+  },
+  {
+   "type": "error",
+   "q": "Would you like to pay now, or shall I to charge it to your room?",
+   "options": [
+    "Would you like",
+    "shall I to charge",
+    "pay now",
+    "your room"
+   ],
+   "answer": 1,
+   "explain": "Sau “shall I” dùng động từ nguyên mẫu không “to”: shall I charge it…?",
+   "point": 3
+  },
+  {
+   "type": "response",
+   "q": "Would you like some dessert?",
+   "options": [
+    "Yes, I like some dessert yesterday.",
+    "Yes, I'll to have a chocolate eclair, please.",
+    "Yes, I'm having had a chocolate eclair.",
+    "Yes, I'll have a chocolate eclair, please."
+   ],
+   "answer": 3,
+   "explain": "Gọi món ngay lúc nói dùng I'll + V (không có “to”).",
+   "point": 2,
+   "line": 33
+  },
+  {
+   "type": "response",
+   "q": "Shall I pour the wine now?",
+   "options": [
+    "Yes, I'd rather to have a glass.",
+    "Yes, you'd rather pour it now me.",
+    "Yes, please. I'll have a glass now.",
+    "Yes, shall I having a glass now."
+   ],
+   "answer": 2,
+   "explain": "Đáp lại “Shall I…?” bằng “Yes, please” rồi quyết định với I'll have…; các câu khác sai ngữ pháp.",
+   "point": 3,
+   "line": 21
+  },
+  {
+   "type": "fill",
+   "q": "Waiter: Can I get you anything else? Customer: Yes, I ___ a cafe latte, please.",
+   "options": [
+    "'d like",
+    "like",
+    "am liking",
+    "would to like"
+   ],
+   "answer": 0,
+   "explain": "Yêu cầu lịch sự dùng I'd like + danh từ; “I like” chỉ sở thích, không phải lời yêu cầu.",
+   "point": 1,
+   "line": 37
+  }
+ ],
+ "061": [
+  {
+   "type": "fill",
+   "q": "___ that be a variable cost?",
+   "options": [
+    "Shouldn't",
+    "Don't",
+    "Isn't",
+    "Haven't"
+   ],
+   "answer": 0,
+   "explain": "Câu hỏi nghi vấn với should: Shouldn't + S + V…? Các trợ động từ khác không đi với “be” theo cách này.",
+   "point": 1,
+   "line": 12
+  },
+  {
+   "type": "fill",
+   "q": "If we ___ any laws, we will be in trouble.",
+   "options": [
+    "will break",
+    "would break",
+    "broke",
+    "break"
+   ],
+   "answer": 3,
+   "explain": "Câu điều kiện loại 1: mệnh đề If dùng hiện tại đơn (break), mệnh đề chính dùng will.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "q": "You ___ the legal charges under the fixed cost heading.",
+   "options": [
+    "are enter",
+    "'ve entered",
+    "did entered",
+    "have enter"
+   ],
+   "answer": 1,
+   "explain": "Hiện tại hoàn thành: have/has + V3. Entered là quá khứ phân từ của enter.",
+   "point": 3,
+   "line": 9
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "We should doing everything by the book.",
+    "We should to do everything by the book.",
+    "We should be doing everything by the book.",
+    "We shoulds be doing everything by the book."
+   ],
+   "answer": 2,
+   "explain": "Should + động từ nguyên mẫu (be doing); should không thêm “to” hay “s”.",
+   "point": 1,
+   "line": 22
+  },
+  {
+   "type": "error",
+   "q": "If you will have any questions, please feel free to ask.",
+   "options": [
+    "If you",
+    "any questions",
+    "will have",
+    "feel free"
+   ],
+   "answer": 2,
+   "explain": "Mệnh đề If của câu điều kiện loại 1 dùng hiện tại đơn: If you have any questions…",
+   "point": 2
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi đã làm việc này vài lần rồi.”?",
+   "options": [
+    "I've done this a few times before.",
+    "I did this a few times after.",
+    "I'm doing this a few times before.",
+    "I've do this a few times before."
+   ],
+   "answer": 0,
+   "explain": "Hiện tại hoàn thành I've + V3 (done) diễn tả kinh nghiệm đã có.",
+   "point": 3,
+   "line": 28
+  },
+  {
+   "type": "response",
+   "q": "I'm not sure how to check these figures.",
+   "options": [
+    "If you will need help, I show you.",
+    "If you need help, I'll show you.",
+    "If you needed help, I'll show you.",
+    "If you need help, I showed you."
+   ],
+   "answer": 1,
+   "explain": "Câu điều kiện loại 1: If + hiện tại đơn, will + V.",
+   "point": 2
+  },
+  {
+   "type": "error",
+   "q": "Hey James, I have a question. You has entered the legal charges under the wrong heading.",
+   "options": [
+    "I have",
+    "legal charges",
+    "wrong heading",
+    "You has entered"
+   ],
+   "answer": 3,
+   "explain": "Chủ ngữ “You” đi với have: You have entered (You've entered).",
+   "point": 3
+  }
+ ],
+ "062": [
+  {
+   "type": "fill",
+   "q": "What do you think ___ we bring in somebody from outside the company?",
+   "options": [
+    "about",
+    "for",
+    "if",
+    "to"
+   ],
+   "answer": 2,
+   "explain": "Cấu trúc đề xuất: What do you think if + S + V…?",
+   "point": 1,
+   "line": 3
+  },
+  {
+   "type": "fill",
+   "q": "How about ___ Sue to help us with the figures?",
+   "options": [
+    "ask",
+    "asking",
+    "to ask",
+    "asked"
+   ],
+   "answer": 1,
+   "explain": "Sau “How about” dùng V-ing: How about asking…?",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "q": "Sue is the woman ___ prepares our corporate taxes every year.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "answer": 0,
+   "explain": "Đại từ quan hệ chỉ người làm chủ ngữ là who.",
+   "point": 3,
+   "line": 14
+  },
+  {
+   "type": "fill",
+   "q": "We need software ___ can check the figures quickly.",
+   "options": [
+    "who",
+    "whom",
+    "what",
+    "which"
+   ],
+   "answer": 3,
+   "explain": "Danh từ chỉ vật (software) đi với which (hoặc that) làm chủ ngữ của mệnh đề quan hệ.",
+   "point": 3
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi đồng ý. Lý do của anh rất thuyết phục.”?",
+   "options": [
+    "I disagree. Your reasons are weak.",
+    "I agree. You reasons are solid.",
+    "I agree. Your reasons is solid.",
+    "I agree. Your reasons are solid."
+   ],
+   "answer": 3,
+   "explain": "“Your reasons are solid” = lý do của anh vững chắc; reasons là số nhiều nên dùng are, và “your” là tính từ sở hữu.",
+   "point": 2,
+   "line": 10
+  },
+  {
+   "type": "response",
+   "q": "I think it's okay for both of us to admit that working with numbers is not our strong point.",
+   "options": [
+    "You're welcome.",
+    "Fair enough.",
+    "Never mind.",
+    "I'm sorry to hear that."
+   ],
+   "answer": 1,
+   "explain": "“Fair enough” là cách đồng ý với quan điểm hợp lý của người nói.",
+   "point": 2,
+   "line": 8
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "What do you think if we hire an outside consultant?",
+    "What do you think if we hiring an outside consultant?",
+    "What you think if we hire an outside consultant?",
+    "What do you think if we to hire an outside consultant?"
+   ],
+   "answer": 0,
+   "explain": "Câu hỏi: What do you think if + S + V (hiện tại). Cần trợ động từ do và V không “to”.",
+   "point": 1
+  },
+  {
+   "type": "error",
+   "q": "Sue is the woman which prepares our corporate taxes every year.",
+   "options": [
+    "Sue is",
+    "the woman",
+    "which prepares",
+    "every year"
+   ],
+   "answer": 2,
+   "explain": "Với danh từ chỉ người dùng who/that, không dùng which: …the woman who prepares…",
+   "point": 3
+  }
+ ],
+ "063": [
+  {
+   "type": "fill",
+   "q": "I'd like ___ with her as soon as possible.",
+   "options": [
+    "meet",
+    "to meet",
+    "meeting",
+    "to meeting"
+   ],
+   "answer": 1,
+   "explain": "I'd like + to V: cách nói muốn làm gì một cách lịch sự.",
+   "point": 1,
+   "line": 1
+  },
+  {
+   "type": "fill",
+   "q": "Dave Stewart ___ me to set up an appointment with you.",
+   "options": [
+    "has asked",
+    "have asked",
+    "is ask",
+    "asking"
+   ],
+   "answer": 0,
+   "explain": "Chủ ngữ số ít Dave Stewart + has + V3 (asked): hiện tại hoàn thành.",
+   "point": 2,
+   "line": 24
+  },
+  {
+   "type": "fill",
+   "q": "How about ___ here at 3 p.m.?",
+   "options": [
+    "meeting",
+    "meet",
+    "to meet",
+    "met"
+   ],
+   "answer": 0,
+   "explain": "Sau “How about” dùng V-ing: How about meeting…?",
+   "point": 3,
+   "line": 27
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "I'd like speak with Mr. Brown, please.",
+    "I'd liking to speak with Mr. Brown, please.",
+    "I'd like to speak with Mr. Brown, please.",
+    "I like to speaking with Mr. Brown, please."
+   ],
+   "answer": 2,
+   "explain": "I'd like + to + V nguyên mẫu; không dùng “I'd like” với V-ing hoặc thiếu “to”.",
+   "point": 1
+  },
+  {
+   "type": "error",
+   "q": "Dave and James has asked me to arrange the meeting.",
+   "options": [
+    "Dave and James",
+    "has asked",
+    "me",
+    "the meeting"
+   ],
+   "answer": 1,
+   "explain": "Chủ ngữ số nhiều (Dave and James) đi với have: have asked.",
+   "point": 2
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Hay là gặp nhau ở đây lúc 3 giờ chiều?”?",
+   "options": [
+    "How about meet here at 3 p.m.?",
+    "How about to meet here at 3 p.m.?",
+    "How about meeting here at 3 p.m.?",
+    "How about meeting here in 3 p.m.?"
+   ],
+   "answer": 2,
+   "explain": "How about + V-ing; giờ cụ thể dùng giới từ at (at 3 p.m.).",
+   "point": 3,
+   "line": 18
+  },
+  {
+   "type": "response",
+   "q": "What's on your mind?",
+   "options": [
+    "Dave Stewart have asked me to set up an appointment with you.",
+    "Dave Stewart asking me set up an appointment with you.",
+    "Dave Stewart is ask me to set up an appointment with you.",
+    "Dave Stewart has asked me to set up an appointment with you."
+   ],
+   "answer": 3,
+   "explain": "Chủ ngữ số ít Dave Stewart dùng has asked (hiện tại hoàn thành).",
+   "point": 2,
+   "line": 24
+  },
+  {
+   "type": "error",
+   "q": "How about to meet at the office at 3 p.m.?",
+   "options": [
+    "How about",
+    "at the office",
+    "at 3 p.m.",
+    "to meet"
+   ],
+   "answer": 3,
+   "explain": "Sau “How about” dùng V-ing: How about meeting…?",
+   "point": 3
+  }
+ ],
+ "064": [
+  {
+   "type": "fill",
+   "q": "Do you want ___ for lunch?",
+   "options": [
+    "go",
+    "to go",
+    "going",
+    "to going"
+   ],
+   "answer": 1,
+   "explain": "Do you want + to V: lời rủ đi ăn.",
+   "point": 1,
+   "line": 1
+  },
+  {
+   "type": "fill",
+   "q": "Why don't we ___ for French food?",
+   "options": [
+    "to go",
+    "going",
+    "go",
+    "goes"
+   ],
+   "answer": 2,
+   "explain": "Sau “Why don't we” là động từ nguyên mẫu không “to”.",
+   "point": 1,
+   "line": 3
+  },
+  {
+   "type": "fill",
+   "q": "The Italian restaurant is about 30% ___ expensive than the Thai one.",
+   "options": [
+    "most",
+    "very",
+    "more",
+    "the most"
+   ],
+   "answer": 2,
+   "explain": "So sánh hơn của tính từ dài: more + adj + than.",
+   "point": 2,
+   "line": 9
+  },
+  {
+   "type": "fill",
+   "q": "The Thai restaurant is always ___ of the three.",
+   "options": [
+    "cheaper",
+    "more cheap",
+    "the most cheap",
+    "the cheapest"
+   ],
+   "answer": 3,
+   "explain": "So sánh nhất của tính từ ngắn: the + adj-est (the cheapest).",
+   "point": 2,
+   "line": 8
+  },
+  {
+   "type": "fill",
+   "q": "I think I ___ drive. Your route decision making scares me.",
+   "options": [
+    "'ll",
+    "am",
+    "do",
+    "will to"
+   ],
+   "answer": 0,
+   "explain": "I think I'll + V: quyết định ngay lúc nói.",
+   "point": 3,
+   "line": 17
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Vậy anh định đỗ xe ở đâu?”?",
+   "options": [
+    "So where do you going to park?",
+    "So where are you going to park?",
+    "So where are you go to park?",
+    "So where you are going park?"
+   ],
+   "answer": 1,
+   "explain": "Dự định dùng be going to + V; câu hỏi: where + are you going to + V.",
+   "point": 3,
+   "line": 18
+  },
+  {
+   "type": "error",
+   "q": "The Italian restaurant is more cheaper than the Chinese one.",
+   "options": [
+    "more cheaper",
+    "The Italian restaurant",
+    "is",
+    "the Chinese one"
+   ],
+   "answer": 0,
+   "explain": "Cheap là tính từ ngắn nên dùng cheaper, không thêm more.",
+   "point": 2
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Shall we going for Italian today?",
+    "Shall we to go for Italian today?",
+    "Shall go we for Italian today?",
+    "Shall we go for Italian today?"
+   ],
+   "answer": 3,
+   "explain": "Shall we + V nguyên mẫu không “to”, giữ trật tự câu hỏi.",
+   "point": 1
+  }
+ ],
+ "065": [
+  {
+   "type": "fill",
+   "q": "If we ___ by the airport, we can use the air freight services.",
+   "options": [
+    "are",
+    "will be",
+    "would be",
+    "were being"
+   ],
+   "answer": 0,
+   "explain": "Câu điều kiện loại 1: If + hiện tại đơn, can/will + V.",
+   "point": 1,
+   "line": 6
+  },
+  {
+   "type": "fill",
+   "q": "What if we ___ ourselves by the water?",
+   "options": [
+    "will establish",
+    "establish",
+    "establishing",
+    "to establish"
+   ],
+   "answer": 1,
+   "explain": "What if + S + V (hiện tại đơn).",
+   "point": 1,
+   "line": 8
+  },
+  {
+   "type": "fill",
+   "q": "Our response times will be ___ by the water.",
+   "options": [
+    "slow",
+    "more slow",
+    "slowest",
+    "slower"
+   ],
+   "answer": 3,
+   "explain": "So sánh hơn của tính từ ngắn: slow thành slower.",
+   "point": 2,
+   "line": 9
+  },
+  {
+   "type": "fill",
+   "q": "We can deliver a much ___ quantity of goods.",
+   "options": [
+    "large",
+    "larger",
+    "more large",
+    "largest"
+   ],
+   "answer": 1,
+   "explain": "“Much” đứng trước so sánh hơn: much larger.",
+   "point": 2,
+   "line": 10
+  },
+  {
+   "type": "fill",
+   "q": "Either you pay for lunch ___ for dinner tonight.",
+   "options": [
+    "or",
+    "nor",
+    "and",
+    "but"
+   ],
+   "answer": 0,
+   "explain": "Cấu trúc Either … or …: hoặc A hoặc B.",
+   "point": 3,
+   "line": 30
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Not to mentioning the cost of the land, a warehouse by the airport is too expensive.",
+    "Not mention to the cost of the land, a warehouse by the airport is too expensive.",
+    "Not to mention of the cost of the land, a warehouse by the airport is too expensive.",
+    "Not to mention the cost of the land, a warehouse by the airport is too expensive."
+   ],
+   "answer": 3,
+   "explain": "“Not to mention + danh từ”: không thêm “of”, không đổi dạng động từ.",
+   "point": 3
+  },
+  {
+   "type": "error",
+   "q": "A warehouse by the airport is much more expensive that one by the river.",
+   "options": [
+    "A warehouse",
+    "much more expensive",
+    "that one",
+    "by the river"
+   ],
+   "answer": 2,
+   "explain": "So sánh hơn dùng than: …more expensive than one by the river.",
+   "point": 2
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Nếu chúng ta thiết lập ở gần sông thì sao?”?",
+   "options": [
+    "What if we will set up near the river?",
+    "What if we setting up near the river?",
+    "What if we set up near the river?",
+    "What if we sets up near the river?"
+   ],
+   "answer": 2,
+   "explain": "What if + S + V (hiện tại đơn); we đi với set, không thêm s.",
+   "point": 1,
+   "line": 8
+  }
+ ],
+ "066": [
+  {
+   "type": "fill",
+   "q": "Have a look at the third column and tell me ___ you think the export estimate is right.",
+   "options": [
+    "if",
+    "that",
+    "what",
+    "do"
+   ],
+   "answer": 0,
+   "explain": "Hỏi gián tiếp dạng Yes/No dùng if: tell me if you think…",
+   "point": 1,
+   "line": 50
+  },
+  {
+   "type": "fill",
+   "q": "Before we go, I need you ___ these numbers with me.",
+   "options": [
+    "clarify",
+    "clarifying",
+    "to clarify",
+    "clarified"
+   ],
+   "answer": 2,
+   "explain": "Need + O + to V: I need you to clarify…",
+   "point": 1,
+   "line": 34
+  },
+  {
+   "type": "fill",
+   "q": "Why don't you ___ a rest while I meet with Sue?",
+   "options": [
+    "take",
+    "to take",
+    "taking",
+    "took"
+   ],
+   "answer": 0,
+   "explain": "Sau “Why don't you” là động từ nguyên mẫu không “to”.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "q": "You do look a little ___.",
+   "options": [
+    "palely",
+    "pale",
+    "paleness",
+    "paling"
+   ],
+   "answer": 1,
+   "explain": "You look + tính từ: pale.",
+   "point": 2,
+   "line": 40
+  },
+  {
+   "type": "fill",
+   "q": "All these numbers are making me ___ very confused.",
+   "options": [
+    "to feel",
+    "feeling",
+    "felt",
+    "feel"
+   ],
+   "answer": 3,
+   "explain": "Make + O + V nguyên mẫu không “to”: making me feel…",
+   "point": 3,
+   "line": 38
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "The long meeting made everyone to feel tired.",
+    "The long meeting made everyone feeling tired.",
+    "The long meeting made to feel everyone tired.",
+    "The long meeting made everyone feel tired."
+   ],
+   "answer": 3,
+   "explain": "Make + O + V nguyên mẫu không “to”; tân ngữ đứng ngay sau make.",
+   "point": 3
+  },
+  {
+   "type": "error",
+   "q": "I need you check the numbers with me before we go.",
+   "options": [
+    "I need",
+    "the numbers",
+    "you check",
+    "before we go"
+   ],
+   "answer": 2,
+   "explain": "Cấu trúc đúng: I need you to check… (cần có “to”).",
+   "point": 1
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Sao anh không đi nghỉ một chút trong lúc tôi gặp Sue?”?",
+   "options": [
+    "Why you don't go to take a rest while I meet Sue?",
+    "Why don't you go take a rest while I meet with Sue?",
+    "Why don't you going to rest while I meeting with Sue?",
+    "Why don't you to go take rest while I meet with Sue?"
+   ],
+   "answer": 1,
+   "explain": "Why don't you + V nguyên mẫu; câu hỏi phủ định giữ nguyên trật tự do/don't + S.",
+   "point": 2,
+   "line": 41
+  }
+ ],
+ "067": [
+  {
+   "type": "fill",
+   "q": "Would you like me ___ these figures?",
+   "options": [
+    "check",
+    "checking",
+    "to check",
+    "to checking"
+   ],
+   "answer": 2,
+   "explain": "Would you like me + to V: lời đề nghị giúp.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "q": "If it's not too much trouble, ___ you also make your own calculations?",
+   "options": [
+    "would like",
+    "should to",
+    "could",
+    "do to"
+   ],
+   "answer": 2,
+   "explain": "Could you + V…? là cách nhờ vả lịch sự.",
+   "point": 1,
+   "line": 11
+  },
+  {
+   "type": "fill",
+   "q": "If you're interested and ___, I'd like to hire you as the financial consultant.",
+   "options": [
+    "availability",
+    "avail",
+    "availably",
+    "available"
+   ],
+   "answer": 3,
+   "explain": "Sau “be” cần tính từ: interested and available.",
+   "point": 2,
+   "line": 30
+  },
+  {
+   "type": "fill",
+   "q": "What is it ___ you would like me to do?",
+   "options": [
+    "that",
+    "why",
+    "who",
+    "does"
+   ],
+   "answer": 0,
+   "explain": "Cấu trúc nhấn mạnh: What is it (that) + S + V…?",
+   "point": 3,
+   "line": 27
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "If you are availability tomorrow, I would like to meet you.",
+    "If you are available tomorrow, I would like to meet you.",
+    "If you available tomorrow, I would like to meet you.",
+    "If are you available tomorrow, I would like to meet you."
+   ],
+   "answer": 1,
+   "explain": "Mệnh đề If: If + S + be + adj; không đảo trật tự và không dùng danh từ.",
+   "point": 2
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Anh đang làm gì vậy? Hay là bí mật?”?",
+   "options": [
+    "What it is that you are doing? Or is a secret it?",
+    "What is it that you doing? Or is it a secret?",
+    "What it is you are do? Or it is secret?",
+    "What is it that you are doing? Or is it a secret?"
+   ],
+   "answer": 3,
+   "explain": "Câu hỏi nhấn mạnh: What is it that + S + V…? và “Is it a secret?”.",
+   "point": 3,
+   "line": 32
+  },
+  {
+   "type": "error",
+   "q": "Would you like me looking over these calculations?",
+   "options": [
+    "me looking",
+    "Would you",
+    "over",
+    "these calculations"
+   ],
+   "answer": 0,
+   "explain": "Would you like me + to V: Would you like me to look over…?",
+   "point": 1
+  },
+  {
+   "type": "response",
+   "q": "Would you like me to check the calculations?",
+   "options": [
+    "Yes, please. Could you also making your own calculations?",
+    "Yes, please. Could you also make your own calculations?",
+    "Yes, please. Do you could also make your own calculations?",
+    "Yes, please. You could also to make your own calculations?"
+   ],
+   "answer": 1,
+   "explain": "Could you + V nguyên mẫu không “to”; không dùng do + could.",
+   "point": 1
+  }
+ ],
+ "068": [
+  {
+   "type": "fill",
+   "q": "Do you want me ___ you something to eat?",
+   "options": [
+    "bring",
+    "to bring",
+    "bringing",
+    "brought"
+   ],
+   "answer": 1,
+   "explain": "Do you want me + to V: lời đề nghị giúp đỡ.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "q": "Would you like cheese ___ that?",
+   "options": [
+    "in",
+    "at",
+    "for",
+    "on"
+   ],
+   "answer": 3,
+   "explain": "“Cheese on that” là cách nói quen thuộc: phô mai cho lên món đó.",
+   "point": 1,
+   "line": 16
+  },
+  {
+   "type": "fill",
+   "q": "You can come with us ___ you feel like it. Otherwise, you can stay here.",
+   "options": [
+    "only unless",
+    "if only",
+    "only if",
+    "only so"
+   ],
+   "answer": 2,
+   "explain": "Only if = chỉ khi, diễn đạt điều kiện duy nhất; Otherwise nêu phương án còn lại.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "q": "I thought you and I ___ to go shopping.",
+   "options": [
+    "were supposed",
+    "supposed",
+    "are suppose",
+    "were suppose"
+   ],
+   "answer": 0,
+   "explain": "Be supposed to + V: dự định/được cho là sẽ làm gì; ở quá khứ dùng were supposed.",
+   "point": 3,
+   "line": 8
+  },
+  {
+   "type": "response",
+   "q": "Besides, we can go shopping tomorrow.",
+   "options": [
+    "I suppose so.",
+    "I'm suppose so.",
+    "I suppose it.",
+    "So I suppose."
+   ],
+   "answer": 0,
+   "explain": "“I suppose so” là cách đồng ý miễn cưỡng, cố định.",
+   "point": 3,
+   "line": 11
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "We can meet tomorrow if only you are free.",
+    "We can meet tomorrow only you are free.",
+    "We can meet tomorrow only if you are free.",
+    "We can meet only tomorrow if are you free."
+   ],
+   "answer": 2,
+   "explain": "Only if + S + V nghĩa là “chỉ khi”; không đảo thành if only và không đảo trật tự.",
+   "point": 2
+  },
+  {
+   "type": "error",
+   "q": "We are suppose to meet the bank manager next week.",
+   "options": [
+    "We are",
+    "suppose to",
+    "meet",
+    "next week"
+   ],
+   "answer": 1,
+   "explain": "Cấu trúc đúng là be supposed to + V (cần -ed).",
+   "point": 3
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Anh có muốn thêm phô mai không?”?",
+   "options": [
+    "Do you like me cheese on that?",
+    "Would you like I cheese on that?",
+    "Are you want cheese on that?",
+    "Would you like cheese on that?"
+   ],
+   "answer": 3,
+   "explain": "Would you like + danh từ…? là lời mời lịch sự.",
+   "point": 1,
+   "line": 16
+  }
+ ],
+ "069": [
+  {
+   "type": "fill",
+   "q": "It seems ___ Mr. Jones is intent on making things difficult for us.",
+   "options": [
+    "as though",
+    "as for",
+    "though as",
+    "like if"
+   ],
+   "answer": 0,
+   "explain": "Cấu trúc suy đoán: It seems as though + S + V.",
+   "point": 1,
+   "line": 9
+  },
+  {
+   "type": "fill",
+   "q": "I've ___ begun contacting other banks.",
+   "options": [
+    "yet",
+    "ago",
+    "still",
+    "already"
+   ],
+   "answer": 3,
+   "explain": "Already đứng giữa have và V3 trong câu khẳng định hiện tại hoàn thành.",
+   "point": 2,
+   "line": 26
+  },
+  {
+   "type": "fill",
+   "q": "So ___ not just make an appointment with Mr. Smith?",
+   "options": [
+    "what",
+    "why",
+    "how",
+    "who"
+   ],
+   "answer": 1,
+   "explain": "Why not + V nguyên mẫu: đề xuất làm gì.",
+   "point": 3,
+   "line": 24
+  },
+  {
+   "type": "fill",
+   "q": "Maybe I ___ join you and Sue for dinner.",
+   "options": [
+    "should to",
+    "am should",
+    "should",
+    "shall to"
+   ],
+   "answer": 2,
+   "explain": "Maybe/Perhaps + S + should + V nguyên mẫu.",
+   "point": 3,
+   "line": 14
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "They have already send us the loan documents.",
+    "They already sent have us the loan documents.",
+    "They have already sent us the loan documents.",
+    "They are already sent us the loan documents."
+   ],
+   "answer": 2,
+   "explain": "Hiện tại hoàn thành: have + already + V3 (sent).",
+   "point": 2
+  },
+  {
+   "type": "error",
+   "q": "It seems as though the bank manager are not interested in our plan.",
+   "options": [
+    "It seems",
+    "are not interested",
+    "as though",
+    "our plan"
+   ],
+   "answer": 1,
+   "explain": "Chủ ngữ số ít “the bank manager” đi với is: is not interested.",
+   "point": 1
+  },
+  {
+   "type": "response",
+   "q": "Mr. Jones is intent on making things difficult for us.",
+   "options": [
+    "Yes, it seems it so.",
+    "Yes, it is seemed so.",
+    "Yes, it seems as.",
+    "Yes, it seems so."
+   ],
+   "answer": 3,
+   "explain": "“It seems so” là cách đồng tình với suy đoán.",
+   "point": 1,
+   "line": 10
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Vậy sao không hẹn gặp ông Smith luôn?”?",
+   "options": [
+    "So why not just make an appointment with Mr. Smith?",
+    "So why not just making an appointment with Mr. Smith?",
+    "So why not to make an appointment with Mr. Smith?",
+    "So why just not to make an appointment with Mr. Smith?"
+   ],
+   "answer": 0,
+   "explain": "Why not + V nguyên mẫu không “to”.",
+   "point": 3,
+   "line": 24
+  }
+ ],
+ "070": [
+  {
+   "type": "fill",
+   "q": "I wish it ___ Friday today.",
+   "options": [
+    "is",
+    "will be",
+    "were",
+    "has been"
+   ],
+   "answer": 2,
+   "explain": "I wish + quá khứ giả định để ước điều không có thật ở hiện tại: were Friday.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "q": "I wish I ___ a bigger office, but I don't have one.",
+   "options": [
+    "have",
+    "will have",
+    "have had",
+    "had"
+   ],
+   "answer": 3,
+   "explain": "I wish + quá khứ đơn: ước điều trái với hiện tại.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "q": "Would you rather have wishes that may never come true, ___ set goals for yourself?",
+   "options": [
+    "or",
+    "and",
+    "but",
+    "nor"
+   ],
+   "answer": 0,
+   "explain": "Would you rather A or B: hỏi chọn một trong hai.",
+   "point": 2,
+   "line": 37
+  },
+  {
+   "type": "fill",
+   "q": "Would you rather ___ at home or go out for dinner?",
+   "options": [
+    "stay",
+    "to stay",
+    "staying",
+    "stayed"
+   ],
+   "answer": 0,
+   "explain": "Would you rather + V nguyên mẫu không “to”.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "q": "I just hope he ___ try to block our meeting with the chairman.",
+   "options": [
+    "not",
+    "isn't",
+    "don't",
+    "doesn't"
+   ],
+   "answer": 3,
+   "explain": "Hope + mệnh đề: I hope he doesn't…; chủ ngữ he nên dùng doesn't.",
+   "point": 3,
+   "line": 33
+  },
+  {
+   "type": "error",
+   "q": "I wish I can speak Chinese fluently.",
+   "options": [
+    "I wish",
+    "I can",
+    "speak Chinese",
+    "fluently"
+   ],
+   "answer": 1,
+   "explain": "Ước điều không có thật ở hiện tại dùng quá khứ: I wish I could speak…",
+   "point": 1
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi ước hôm nay là thứ Sáu.”?",
+   "options": [
+    "I wish it is Friday today.",
+    "I wish it will be Friday today.",
+    "I wish it were Friday today.",
+    "I hope it were Friday today."
+   ],
+   "answer": 2,
+   "explain": "I wish + were diễn tả ước muốn khác thực tế; hope không đi với were như vậy.",
+   "point": 1,
+   "line": 1
+  },
+  {
+   "type": "response",
+   "q": "Are you worried about the meeting with the chairman?",
+   "options": [
+    "A little. I hoping everything goes well.",
+    "A little. I hope everything goes well.",
+    "A little. I hope to everything goes well.",
+    "A little. I'm hope everything goes well."
+   ],
+   "answer": 1,
+   "explain": "I hope (that) + S + V: nêu kỳ vọng; không thêm to hay đổi dạng động từ hope.",
+   "point": 3
+  }
+ ],
+ "071": [
+  {
+   "type": "fill",
+   "q": "Have you managed to arrange a meeting with Mr. Smith for us ___?",
+   "options": [
+    "already",
+    "yet",
+    "ago",
+    "still"
+   ],
+   "answer": 1,
+   "explain": "Yet dùng cuối câu hỏi hiện tại hoàn thành.",
+   "point": 1,
+   "line": 31
+  },
+  {
+   "type": "fill",
+   "q": "I ___ called the chairman yet.",
+   "options": [
+    "didn't have",
+    "don't",
+    "hadn't",
+    "haven't"
+   ],
+   "answer": 3,
+   "explain": "Hiện tại hoàn thành phủ định: haven't + V3, đi với yet.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "q": "You ___ know that we were really hoping to see him before the end of the fiscal year.",
+   "options": [
+    "does",
+    "did",
+    "are",
+    "do"
+   ],
+   "answer": 3,
+   "explain": "Cấu trúc nhấn mạnh You do know that…; chủ ngữ you đi với do.",
+   "point": 2,
+   "line": 34
+  },
+  {
+   "type": "fill",
+   "q": "It'd be a real ___ to take our business elsewhere.",
+   "options": [
+    "shy",
+    "shamed",
+    "shame",
+    "ashamed"
+   ],
+   "answer": 2,
+   "explain": "It would be a (real) shame to + V: thật đáng tiếc nếu…",
+   "point": 3,
+   "line": 36
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "It would be a pity to lose such a good customer.",
+    "It would be a pity to lost such a good customer.",
+    "It would a pity to lose such a good customer.",
+    "It would be a pity of lose such a good customer."
+   ],
+   "answer": 0,
+   "explain": "Cấu trúc đúng: It would be a pity to + V nguyên mẫu.",
+   "point": 3
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Anh sẽ đồng ý với tôi, đúng không?”?",
+   "options": [
+    "You'd agree with me, don't you?",
+    "You'd agree with me, wouldn't me?",
+    "You'd agree with me, wouldn't you?",
+    "You'd agree with me, isn't it?"
+   ],
+   "answer": 2,
+   "explain": "Câu hỏi đuôi cho would là wouldn't you?",
+   "point": 2
+  },
+  {
+   "type": "error",
+   "q": "I have not call the bank yet.",
+   "options": [
+    "not call",
+    "I have",
+    "the bank",
+    "yet"
+   ],
+   "answer": 0,
+   "explain": "Hiện tại hoàn thành cần V3: have not called.",
+   "point": 1
+  },
+  {
+   "type": "response",
+   "q": "Have you managed to arrange a meeting with Mr. Smith for us yet?",
+   "options": [
+    "Not already. It's easier said than done.",
+    "Not yet. It's easier said than done.",
+    "Yet not. It's easier said than done.",
+    "No yet. It's easier said than done."
+   ],
+   "answer": 1,
+   "explain": "Trả lời ngắn cho câu hỏi với yet là “Not yet.”",
+   "point": 1,
+   "line": 31
+  }
+ ],
+ "072": [
+  {
+   "type": "fill",
+   "q": "Have you ___ an appointment with them?",
+   "options": [
+    "scheduled",
+    "schedule",
+    "scheduling",
+    "schedules"
+   ],
+   "answer": 0,
+   "explain": "Have you + V3: scheduled.",
+   "point": 1,
+   "line": 35
+  },
+  {
+   "type": "fill",
+   "q": "I've never ___ with a foreign bank before.",
+   "options": [
+    "work",
+    "worked",
+    "working",
+    "works"
+   ],
+   "answer": 1,
+   "explain": "I've never + V3 + before: worked.",
+   "point": 1,
+   "line": 36
+  },
+  {
+   "type": "fill",
+   "q": "What if he ___ unable to help us?",
+   "options": [
+    "will remain",
+    "remaining",
+    "to remain",
+    "remains"
+   ],
+   "answer": 3,
+   "explain": "What if + S + V (hiện tại đơn): ngôi he nên dùng remains.",
+   "point": 2,
+   "line": 29
+  },
+  {
+   "type": "fill",
+   "q": "We can't really afford ___ too much time with him.",
+   "options": [
+    "waste",
+    "wasting",
+    "to waste",
+    "to wasting"
+   ],
+   "answer": 2,
+   "explain": "Afford + to V: can't afford to waste.",
+   "point": 3,
+   "line": 32
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "She have never worked with a foreign bank before.",
+    "She has never working with a foreign bank before.",
+    "She is never worked with a foreign bank before.",
+    "She has never worked with a foreign bank before."
+   ],
+   "answer": 3,
+   "explain": "Hiện tại hoàn thành: has + never + V3 (worked).",
+   "point": 1
+  },
+  {
+   "type": "error",
+   "q": "We can't afford waste any more time on this.",
+   "options": [
+    "waste",
+    "We can't",
+    "afford",
+    "any more time"
+   ],
+   "answer": 0,
+   "explain": "Afford đi với to + V: can't afford to waste.",
+   "point": 3
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Nếu ông ấy vẫn không thể giúp chúng ta thì sao?”?",
+   "options": [
+    "What if he will remain unable to help us?",
+    "What if he remaining unable to help us?",
+    "What if he remains unable to help us?",
+    "What if he remains unable helping us?"
+   ],
+   "answer": 2,
+   "explain": "What if + S + V (hiện tại); unable to + V.",
+   "point": 2,
+   "line": 8
+  },
+  {
+   "type": "response",
+   "q": "Did you speak to Mr. Jones yet?",
+   "options": [
+    "Yes, I've spoken to him about 20 minutes ago.",
+    "Yes, I spoke to him about 20 minutes ago.",
+    "Yes, I speak to him 20 minutes ago.",
+    "Yes, I am spoken to him 20 minutes ago."
+   ],
+   "answer": 1,
+   "explain": "Có mốc thời gian cụ thể trong quá khứ (20 minutes ago) thì dùng quá khứ đơn, không dùng hiện tại hoàn thành.",
+   "point": 1
+  }
+ ]
+}

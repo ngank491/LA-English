@@ -1,0 +1,1591 @@
+{
+ "031": [
+  {
+   "type": "fill",
+   "q": "Hello. I'd like ___ a reservation, please.",
+   "options": [
+    "to make",
+    "make",
+    "making",
+    "to making"
+   ],
+   "answer": 0,
+   "explain": "I'd like + to + động từ nguyên mẫu: I'd like to make.",
+   "point": 1,
+   "line": 6
+  },
+  {
+   "type": "fill",
+   "q": "___ people are in your party?",
+   "options": [
+    "How much",
+    "What many",
+    "How many",
+    "How long"
+   ],
+   "answer": 2,
+   "explain": "People là danh từ đếm được số nhiều nên hỏi số lượng bằng How many.",
+   "point": 2,
+   "line": 9
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "I'm afraid I not have anything available for 7 p.m.",
+    "I'm afraid I do not have anything available for 7 p.m.",
+    "I'm afraid I don't has anything available for 7 p.m.",
+    "I'm afraid not I have anything available for 7 p.m."
+   ],
+   "answer": 1,
+   "explain": "Câu phủ định ở hiện tại đơn: I do not (don't) + have. Các câu còn lại sai trợ động từ hoặc trật tự từ.",
+   "point": 3,
+   "line": 25
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Bạn muốn đặt bàn cho mấy giờ?”?",
+   "options": [
+    "How many people would you like the reservation for?",
+    "What day are you like the reservation for?",
+    "How long would you like the reservation for?",
+    "What time would you like the reservation for?"
+   ],
+   "answer": 3,
+   "explain": "Hỏi giờ dùng What time. How many hỏi số người, How long hỏi khoảng thời gian.",
+   "point": 2,
+   "line": 24
+  },
+  {
+   "type": "error",
+   "q": "I'd like make a reservation for Friday, please.",
+   "options": [
+    "I'd like",
+    "a reservation",
+    "for Friday",
+    "make"
+   ],
+   "answer": 3,
+   "explain": "Sau I'd like phải có to: I'd like to make a reservation.",
+   "point": 1
+  },
+  {
+   "type": "response",
+   "q": "Would you prefer smoking or non-smoking?",
+   "options": [
+    "Yes, I would.",
+    "Non-smoking, please.",
+    "At 7 p.m., please.",
+    "Friday, please."
+   ],
+   "answer": 1,
+   "explain": "Đây là câu hỏi lựa chọn nên phải chọn một trong hai: non-smoking. Các câu khác trả lời sai nội dung.",
+   "point": 3,
+   "line": 26
+  },
+  {
+   "type": "fill",
+   "q": "We will arrive ___ 7 p.m.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "to"
+   ],
+   "answer": 2,
+   "explain": "Giờ cụ thể dùng giới từ at.",
+   "line": 12
+  },
+  {
+   "type": "fill",
+   "q": "Would you prefer smoking ___ non-smoking?",
+   "options": [
+    "or",
+    "and",
+    "but",
+    "than"
+   ],
+   "answer": 0,
+   "explain": "Câu hỏi lựa chọn A or B dùng or.",
+   "point": 3,
+   "line": 26
+  }
+ ],
+ "032": [
+  {
+   "type": "fill",
+   "q": "This is the ___ restaurant I have ever been to in my life.",
+   "options": [
+    "nicer",
+    "nicest",
+    "nice",
+    "most nice"
+   ],
+   "answer": 1,
+   "explain": "Tính từ ngắn nice thêm -est ở so sánh nhất: the nicest.",
+   "point": 1,
+   "line": 4
+  },
+  {
+   "type": "fill",
+   "q": "We decided flowers are ___ boring.",
+   "options": [
+    "enough",
+    "very much",
+    "a lot of",
+    "too"
+   ],
+   "answer": 3,
+   "explain": "Too đứng trước tính từ nghĩa là quá mức: too boring.",
+   "point": 3,
+   "line": 9
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Chocolate will make you fat.",
+    "Chocolate will makes you fat.",
+    "Chocolate will to make you fat.",
+    "Chocolate is will make you fat."
+   ],
+   "answer": 0,
+   "explain": "Sau will dùng động từ nguyên mẫu không to, không chia: will make.",
+   "point": 3,
+   "line": 9
+  },
+  {
+   "type": "error",
+   "q": "This is the most nicest restaurant I have ever been to.",
+   "options": [
+    "This is the",
+    "I have ever",
+    "most nicest",
+    "been to"
+   ],
+   "answer": 2,
+   "explain": "Nice là tính từ ngắn nên chỉ dùng the nicest, không dùng most cùng -est.",
+   "point": 1,
+   "line": 4
+  },
+  {
+   "type": "response",
+   "q": "Bob, would you like to go first?",
+   "options": [
+    "Yes, I mind if I do.",
+    "Yes, I'd like going first.",
+    "Yes, Al. I don't mind if I do.",
+    "Yes, I would like to goes first."
+   ],
+   "answer": 2,
+   "explain": "I don't mind if I do là cách nhận lời lịch sự. Các câu kia sai nghĩa hoặc sai ngữ pháp.",
+   "point": 2,
+   "line": 13
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Bạn có thích những món quà của mình không?”?",
+   "options": [
+    "Do you like your gifts?",
+    "Do you have your gifts ready?",
+    "Did you like the restaurant?",
+    "Would you like to give gifts?"
+   ],
+   "answer": 0,
+   "explain": "Do you like your gifts? hỏi cảm nhận về quà; các câu khác hỏi về việc khác.",
+   "point": 2,
+   "line": 24
+  },
+  {
+   "type": "fill",
+   "q": "This is the best gift that I ___ ever received.",
+   "options": [
+    "did",
+    "will",
+    "am",
+    "have"
+   ],
+   "answer": 3,
+   "explain": "Ever đi với present perfect: have ever + V3.",
+   "point": 1
+  },
+  {
+   "type": "error",
+   "q": "Flowers are too boring, and chocolate will makes you fat.",
+   "options": [
+    "Flowers are",
+    "will makes",
+    "too boring",
+    "you fat"
+   ],
+   "answer": 1,
+   "explain": "Sau will dùng động từ nguyên mẫu: will make.",
+   "point": 3,
+   "line": 9
+  }
+ ],
+ "033": [
+  {
+   "type": "fill",
+   "q": "Let's ___ a toast to everybody liking everybody else and a beautiful friendship.",
+   "options": [
+    "make",
+    "making",
+    "to make",
+    "made"
+   ],
+   "answer": 0,
+   "explain": "Let's + động từ nguyên mẫu: Let's make.",
+   "point": 1,
+   "line": 19
+  },
+  {
+   "type": "fill",
+   "q": "May it ___ forever.",
+   "options": [
+    "lasts",
+    "to last",
+    "last",
+    "lasting"
+   ],
+   "answer": 2,
+   "explain": "May + chủ ngữ + động từ nguyên mẫu để chúc: May it last forever.",
+   "point": 1,
+   "line": 20
+  },
+  {
+   "type": "fill",
+   "q": "No, not yet, but I ___ think of one soon.",
+   "options": [
+    "am",
+    "will",
+    "have",
+    "did"
+   ],
+   "answer": 1,
+   "explain": "Will + V diễn tả quyết định hoặc dự định: I'll think of one soon.",
+   "point": 2,
+   "line": 7
+  },
+  {
+   "type": "fill",
+   "q": "I've had ___ a nice time this evening.",
+   "options": [
+    "so",
+    "very",
+    "too",
+    "such"
+   ],
+   "answer": 3,
+   "explain": "Such đứng trước a + tính từ + danh từ: such a nice time.",
+   "point": 3,
+   "line": 17
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Next time, Michelle and I will gets gifts for you.",
+    "Next time, Michelle and me will get gifts for you.",
+    "Next time, Michelle and I get will gifts for you.",
+    "Next time, Michelle and I will get gifts for you."
+   ],
+   "answer": 3,
+   "explain": "Will + động từ nguyên mẫu, và làm chủ ngữ phải dùng I, không dùng me.",
+   "point": 2,
+   "line": 15
+  },
+  {
+   "type": "error",
+   "q": "I've had such nice time this evening.",
+   "options": [
+    "I've",
+    "such nice time",
+    "had",
+    "this evening"
+   ],
+   "answer": 1,
+   "explain": "Danh từ số ít đếm được cần mạo từ: such a nice time.",
+   "point": 3,
+   "line": 17
+  },
+  {
+   "type": "response",
+   "q": "So do you have a name for it yet?",
+   "options": [
+    "Yes, I'll name it yesterday.",
+    "No, not yet, but I thought of one soon.",
+    "No, not yet, but I'll think of one soon.",
+    "No, I'm not yet, but I think one soon."
+   ],
+   "answer": 2,
+   "explain": "Dùng will để nói quyết định sắp làm; các câu khác sai thì hoặc sai cấu trúc.",
+   "point": 2,
+   "line": 6
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Chúng ta nâng ly chúc mừng nhé.”?",
+   "options": [
+    "Let's make a toast.",
+    "Let's have a nice dinner.",
+    "Let's make a wish.",
+    "Let's go to the restaurant."
+   ],
+   "answer": 0,
+   "explain": "Make a toast là nâng ly chúc mừng.",
+   "point": 1,
+   "line": 29
+  }
+ ],
+ "034": [
+  {
+   "type": "fill",
+   "q": "Would you like me to ___ the booking now, sir?",
+   "options": [
+    "making",
+    "make",
+    "made",
+    "makes"
+   ],
+   "answer": 1,
+   "explain": "Would you like me to + động từ nguyên mẫu.",
+   "point": 1,
+   "line": 9
+  },
+  {
+   "type": "fill",
+   "q": "So ___ I try to book your flight for the next day?",
+   "options": [
+    "do",
+    "are",
+    "have",
+    "shall"
+   ],
+   "answer": 3,
+   "explain": "Shall I + V dùng để đề nghị giúp đỡ.",
+   "point": 1,
+   "line": 36
+  },
+  {
+   "type": "fill",
+   "q": "When ___ I be able to collect my ticket?",
+   "options": [
+    "will",
+    "do",
+    "did",
+    "am"
+   ],
+   "answer": 0,
+   "explain": "Hỏi khả năng tương lai: When will I be able to + V?",
+   "point": 2,
+   "line": 85
+  },
+  {
+   "type": "fill",
+   "q": "That sounds better, but it's a little ___ than I thought.",
+   "options": [
+    "long",
+    "more long",
+    "longer",
+    "longest"
+   ],
+   "answer": 2,
+   "explain": "Tính từ ngắn long thêm -er ở so sánh hơn, theo sau là than.",
+   "point": 3,
+   "line": 52
+  },
+  {
+   "type": "fill",
+   "q": "That flight departs ___ 7 o'clock on Saturday morning.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": 2,
+   "explain": "Giờ cụ thể dùng at; lịch trình dùng hiện tại đơn departs.",
+   "point": 4,
+   "line": 50
+  },
+  {
+   "type": "error",
+   "q": "This hotel is more expensive that the other one.",
+   "options": [
+    "that",
+    "This hotel",
+    "is more expensive",
+    "the other one"
+   ],
+   "answer": 0,
+   "explain": "So sánh hơn dùng than, không dùng that.",
+   "point": 3
+  },
+  {
+   "type": "response",
+   "q": "Would you like me to make the booking now, sir?",
+   "options": [
+    "Yes, I would like you.",
+    "No, I make it.",
+    "Yes, I am.",
+    "Yes, please."
+   ],
+   "answer": 3,
+   "explain": "Đáp lại lời đề nghị giúp đỡ bằng Yes, please. hoặc No, thank you.",
+   "point": 1,
+   "line": 9
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi có thể trả bằng thẻ tín dụng không?”?",
+   "options": [
+    "Can I collect my credit card?",
+    "Can I pay by credit card?",
+    "Will you pay by credit card?",
+    "Do I have a credit card?"
+   ],
+   "answer": 1,
+   "explain": "Can I + V dùng để xin phép; pay by credit card là trả bằng thẻ.",
+   "point": 2,
+   "line": 84
+  }
+ ],
+ "035": [
+  {
+   "type": "fill",
+   "q": "When will dinner be ___?",
+   "options": [
+    "served",
+    "serve",
+    "serving",
+    "serves"
+   ],
+   "answer": 0,
+   "explain": "Bị động tương lai: will be + V3 (served).",
+   "point": 1,
+   "line": 50
+  },
+  {
+   "type": "fill",
+   "q": "All major credit cards ___ accepted.",
+   "options": [
+    "is",
+    "do",
+    "are",
+    "have"
+   ],
+   "answer": 2,
+   "explain": "Bị động hiện tại: be + V3; cards số nhiều nên dùng are.",
+   "point": 1,
+   "line": 56
+  },
+  {
+   "type": "fill",
+   "q": "No, I ___ here on business a few years ago.",
+   "options": [
+    "come",
+    "came",
+    "have come",
+    "was come"
+   ],
+   "answer": 1,
+   "explain": "A few years ago là mốc quá khứ nên dùng quá khứ đơn: came.",
+   "point": 3,
+   "line": 78
+  },
+  {
+   "type": "fill",
+   "q": "I'm going ___ try to see all the tourist areas of Sydney.",
+   "options": [
+    "for",
+    "at",
+    "on",
+    "to"
+   ],
+   "answer": 3,
+   "explain": "Be going to + V nguyên mẫu.",
+   "point": 4,
+   "line": 84
+  },
+  {
+   "type": "error",
+   "q": "Did you packed your bags yourself?",
+   "options": [
+    "Did",
+    "your bags",
+    "yourself",
+    "packed"
+   ],
+   "answer": 3,
+   "explain": "Sau Did dùng động từ nguyên mẫu: Did you pack?",
+   "point": 3,
+   "line": 6
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Can I seeing your ticket and passport?",
+    "Can I see your ticket and passport?",
+    "Can I to see your ticket and passport?",
+    "Do I can see your ticket and passport?"
+   ],
+   "answer": 1,
+   "explain": "Can I + động từ nguyên mẫu, không to, không -ing.",
+   "point": 2,
+   "line": 21
+  },
+  {
+   "type": "response",
+   "q": "Would you like a window or aisle seat?",
+   "options": [
+    "Yes, I like window.",
+    "I'd like to window seat.",
+    "A window seat, please.",
+    "I am going to a window seat."
+   ],
+   "answer": 2,
+   "explain": "Câu hỏi lựa chọn nên chọn một trong hai và nói gọn gàng, đúng ngữ pháp.",
+   "point": 2,
+   "line": 23
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi dự định ở lại Sydney.”?",
+   "options": [
+    "I'm planning on staying in Sydney.",
+    "I'm planning to leave Sydney.",
+    "I'm planning on staying in Singapore.",
+    "I stayed in Sydney last week."
+   ],
+   "answer": 0,
+   "explain": "Planning on + V-ing nói dự định; stay in Sydney là ở lại Sydney.",
+   "point": 4,
+   "line": 82
+  }
+ ],
+ "036": [
+  {
+   "type": "fill",
+   "q": "I've been ___ at the baggage carousel for my suitcase.",
+   "options": [
+    "wait",
+    "waiting",
+    "waited",
+    "waits"
+   ],
+   "answer": 1,
+   "explain": "Present perfect continuous: have been + V-ing.",
+   "point": 1,
+   "line": 2
+  },
+  {
+   "type": "fill",
+   "q": "Your bag is being ___ by customs.",
+   "options": [
+    "hold",
+    "holding",
+    "holds",
+    "held"
+   ],
+   "answer": 3,
+   "explain": "Bị động tiếp diễn: is being + V3 (held).",
+   "point": 2,
+   "line": 24
+  },
+  {
+   "type": "fill",
+   "q": "They must have ___ broken during the flight.",
+   "options": [
+    "been",
+    "be",
+    "being",
+    "was"
+   ],
+   "answer": 0,
+   "explain": "Must have been + V3 là suy đoán chắc chắn về quá khứ.",
+   "point": 2,
+   "line": 40
+  },
+  {
+   "type": "fill",
+   "q": "Just ___ this corridor on your left.",
+   "options": [
+    "following",
+    "to follow",
+    "follow",
+    "follows"
+   ],
+   "answer": 2,
+   "explain": "Câu mệnh lệnh dùng động từ nguyên mẫu để chỉ đường.",
+   "point": 4,
+   "line": 17
+  },
+  {
+   "type": "error",
+   "q": "I'm afraid I'll has to ask you to open it for me.",
+   "options": [
+    "I'm afraid",
+    "ask you",
+    "I'll has to",
+    "open it for me"
+   ],
+   "answer": 2,
+   "explain": "Sau I'll dùng have, không dùng has: I'll have to ask.",
+   "point": 3,
+   "line": 36
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Your bag is being held by customs.",
+    "Your bag is holding by customs.",
+    "Your bag being held by customs.",
+    "Your bag is being hold by customs."
+   ],
+   "answer": 0,
+   "explain": "Bị động tiếp diễn: is being + V3 (held).",
+   "point": 2,
+   "line": 24
+  },
+  {
+   "type": "response",
+   "q": "Where do I catch the bus?",
+   "options": [
+    "You caught the bus yesterday.",
+    "Yes, I'm catching the bus.",
+    "I'm trying to get to the city center.",
+    "You can catch the bus just right outside."
+   ],
+   "answer": 3,
+   "explain": "Câu hỏi Where nên trả lời bằng nơi chốn: right outside.",
+   "point": 4,
+   "line": 53
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Hành lý của bạn trông như thế nào?”?",
+   "options": [
+    "Where is your bag now?",
+    "What does your bag look like?",
+    "Does your bag have a name on it?",
+    "What flight was your bag on?"
+   ],
+   "answer": 1,
+   "explain": "What + do/does + S + look like? dùng để hỏi mô tả hình dáng.",
+   "point": 3,
+   "line": 8
+  }
+ ],
+ "037": [
+  {
+   "type": "fill",
+   "q": "There ___ many cafes and restaurants nearby.",
+   "options": [
+    "are",
+    "is",
+    "be",
+    "has"
+   ],
+   "answer": 0,
+   "explain": "Danh từ số nhiều (cafes and restaurants) đi với There are.",
+   "point": 1,
+   "line": 23
+  },
+  {
+   "type": "fill",
+   "q": "___ there anything interesting to see nearby?",
+   "options": [
+    "Are",
+    "Do",
+    "Is",
+    "Does"
+   ],
+   "answer": 2,
+   "explain": "Anything là số ít nên câu hỏi dùng Is there.",
+   "point": 1,
+   "line": 21
+  },
+  {
+   "type": "fill",
+   "q": "Breakfast is ___ between six and ten.",
+   "options": [
+    "serve",
+    "served",
+    "serving",
+    "serves"
+   ],
+   "answer": 1,
+   "explain": "Bị động hiện tại: is + V3 (served).",
+   "point": 2,
+   "line": 12
+  },
+  {
+   "type": "fill",
+   "q": "And the harbor is nearby too, ___ it?",
+   "options": [
+    "doesn't",
+    "aren't",
+    "wasn't",
+    "isn't"
+   ],
+   "answer": 3,
+   "explain": "Mệnh đề khẳng định với is thì đuôi phủ định là isn't it.",
+   "point": 3,
+   "line": 30
+  },
+  {
+   "type": "error",
+   "q": "Our restaurant locate on the third floor.",
+   "options": [
+    "Our restaurant",
+    "on",
+    "the third floor",
+    "locate"
+   ],
+   "answer": 3,
+   "explain": "Phải dùng bị động: is located.",
+   "point": 2,
+   "line": 19
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Where I can get something to eat?",
+    "Where can I get something to eat?",
+    "Where can I getting something to eat?",
+    "Where do I can get something to eat?"
+   ],
+   "answer": 1,
+   "explain": "Where can I + V: can đứng trước chủ ngữ, theo sau là động từ nguyên mẫu.",
+   "point": 4,
+   "line": 18
+  },
+  {
+   "type": "response",
+   "q": "Are there any shops in the area?",
+   "options": [
+    "Yes, there is a few small craft shops.",
+    "Yes, they are a few small craft shops.",
+    "Yes, there are a few small craft shops.",
+    "Yes, it has a few small craft shops."
+   ],
+   "answer": 2,
+   "explain": "Shops số nhiều nên trả lời There are.",
+   "point": 1,
+   "line": 24
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Hầu hết các cửa hàng nằm ở trung tâm thành phố.”?",
+   "options": [
+    "Most of the shops are up in the city center.",
+    "Few of the shops are in the city center.",
+    "The shops are closed in the city center.",
+    "All of the shops are near the harbor."
+   ],
+   "answer": 0,
+   "explain": "Most of the shops là hầu hết các cửa hàng; các phương án khác đổi nghĩa.",
+   "point": 1,
+   "line": 36
+  }
+ ],
+ "038": [
+  {
+   "type": "fill",
+   "q": "Yes, I'll ___ the T-bone steak, please.",
+   "options": [
+    "having",
+    "have",
+    "has",
+    "to have"
+   ],
+   "answer": 1,
+   "explain": "I'll + động từ nguyên mẫu: I'll have.",
+   "point": 1,
+   "line": 40
+  },
+  {
+   "type": "fill",
+   "q": "___ I have the bill, please?",
+   "options": [
+    "Do",
+    "Are",
+    "Am",
+    "Could"
+   ],
+   "answer": 3,
+   "explain": "Could I have … là cách xin lịch sự.",
+   "point": 1,
+   "line": 48
+  },
+  {
+   "type": "fill",
+   "q": "I'd rather ___ now, please.",
+   "options": [
+    "pay",
+    "to pay",
+    "paying",
+    "paid"
+   ],
+   "answer": 0,
+   "explain": "I'd rather + động từ nguyên mẫu không to.",
+   "point": 2,
+   "line": 51
+  },
+  {
+   "type": "fill",
+   "q": "How would you like it ___?",
+   "options": [
+    "cook",
+    "cooking",
+    "cooked",
+    "cooks"
+   ],
+   "answer": 2,
+   "explain": "How would you like it + V3: cooked.",
+   "point": 3,
+   "line": 41
+  },
+  {
+   "type": "fill",
+   "q": "I ___ had a jacket potato in a long time.",
+   "options": [
+    "am not",
+    "won't",
+    "haven't",
+    "isn't"
+   ],
+   "answer": 2,
+   "explain": "Present perfect phủ định: haven't + V3.",
+   "point": 4,
+   "line": 26
+  },
+  {
+   "type": "error",
+   "q": "I haven't eat a jacket potato in a long time.",
+   "options": [
+    "eat",
+    "I haven't",
+    "a jacket potato",
+    "in a long time"
+   ],
+   "answer": 0,
+   "explain": "Sau haven't dùng V3: haven't eaten.",
+   "point": 4,
+   "line": 26
+  },
+  {
+   "type": "response",
+   "q": "How would you like it cooked?",
+   "options": [
+    "Yes, I'd like it.",
+    "With a jacket potato.",
+    "I'll have a T-bone steak.",
+    "Medium rare, please."
+   ],
+   "answer": 3,
+   "explain": "Hỏi mức độ chín nên trả lời mức độ: medium rare.",
+   "point": 3,
+   "line": 41
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Would you like pay now, or shall I charge it to your room?",
+    "Would you like to pay now, or shall I charge it to your room?",
+    "Would you like to pay now, or I shall to charge it to your room?",
+    "Do you like to pay now or shall I charging it to your room?"
+   ],
+   "answer": 1,
+   "explain": "Would you like to + V và Shall I + V nguyên mẫu.",
+   "point": 2,
+   "line": 63
+  }
+ ],
+ "039": [
+  {
+   "type": "fill",
+   "q": "It will be ___ to you in 15 minutes.",
+   "options": [
+    "sent",
+    "send",
+    "sending",
+    "sends"
+   ],
+   "answer": 0,
+   "explain": "Bị động tương lai: will be + V3 (sent).",
+   "point": 1,
+   "line": 22
+  },
+  {
+   "type": "fill",
+   "q": "The bill will ___ charged to your room.",
+   "options": [
+    "is",
+    "been",
+    "be",
+    "being"
+   ],
+   "answer": 2,
+   "explain": "Bị động tương lai: will be + V3.",
+   "point": 1
+  },
+  {
+   "type": "fill",
+   "q": "I'd like ___ order some breakfast, please.",
+   "options": [
+    "for",
+    "to",
+    "at",
+    "in"
+   ],
+   "answer": 1,
+   "explain": "I'd like + to + V nguyên mẫu.",
+   "point": 2,
+   "line": 17
+  },
+  {
+   "type": "fill",
+   "q": "Yes, can I have a cup of coffee and ___ orange juice, please?",
+   "options": [
+    "any",
+    "many",
+    "few",
+    "some"
+   ],
+   "answer": 3,
+   "explain": "Some dùng trong lời đề nghị; orange juice không đếm được.",
+   "point": 2,
+   "line": 21
+  },
+  {
+   "type": "fill",
+   "q": "What cereals ___ you have?",
+   "options": [
+    "are",
+    "have",
+    "does",
+    "do"
+   ],
+   "answer": 3,
+   "explain": "What + danh từ + do you have? hỏi lựa chọn.",
+   "point": 3,
+   "line": 19
+  },
+  {
+   "type": "error",
+   "q": "She'll let you know what stamps to buying.",
+   "options": [
+    "She'll let",
+    "to buying",
+    "you know",
+    "what stamps"
+   ],
+   "answer": 1,
+   "explain": "Wh- + to + V nguyên mẫu: what stamps to buy.",
+   "point": 4,
+   "line": 42
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "What currency you would like to change?",
+    "What currency would you like change?",
+    "What currency would you like to change?",
+    "What would you like currency to change?"
+   ],
+   "answer": 2,
+   "explain": "Câu hỏi: What + danh từ + would + S + V.",
+   "point": 3,
+   "line": 36
+  },
+  {
+   "type": "response",
+   "q": "Would you like a drink with your breakfast?",
+   "options": [
+    "Yes, I'd like a cup of coffee, please.",
+    "Yes, I'd like to coffee, please.",
+    "Yes, I'd like have a cup of coffee.",
+    "Yes, I'd like drink a cup of coffee."
+   ],
+   "answer": 0,
+   "explain": "I'd like + danh từ, hoặc I'd like to + V; các câu khác thiếu hoặc thừa to.",
+   "point": 2,
+   "line": 20
+  }
+ ],
+ "040": [
+  {
+   "type": "fill",
+   "q": "Hi. I wonder ___ you can help me.",
+   "options": [
+    "that",
+    "if",
+    "what",
+    "how"
+   ],
+   "answer": 1,
+   "explain": "I wonder if you can … là cách nhờ giúp nhẹ nhàng.",
+   "point": 1,
+   "line": 2
+  },
+  {
+   "type": "fill",
+   "q": "Would you like me ___ book a place for you?",
+   "options": [
+    "for",
+    "by",
+    "with",
+    "to"
+   ],
+   "answer": 3,
+   "explain": "Would you like me to + V.",
+   "point": 1,
+   "line": 30
+  },
+  {
+   "type": "fill",
+   "q": "A lot of koalas ___ made homeless when the forest is burned down.",
+   "options": [
+    "are",
+    "is",
+    "do",
+    "have"
+   ],
+   "answer": 0,
+   "explain": "Bị động hiện tại: are + V3; koalas là số nhiều.",
+   "point": 2,
+   "line": 20
+  },
+  {
+   "type": "fill",
+   "q": "What shows are ___ at the moment?",
+   "options": [
+    "in",
+    "at",
+    "on",
+    "by"
+   ],
+   "answer": 2,
+   "explain": "Be on nghĩa là đang chiếu, đang diễn.",
+   "point": 3,
+   "line": 52
+  },
+  {
+   "type": "fill",
+   "q": "I remember ___ about one in the newspaper not very long ago.",
+   "options": [
+    "read",
+    "to read",
+    "reading",
+    "reads"
+   ],
+   "answer": 2,
+   "explain": "Remember + V-ing là nhớ đã làm gì.",
+   "point": 4,
+   "line": 19
+  },
+  {
+   "type": "error",
+   "q": "Will the bus pick up me from the hotel?",
+   "options": [
+    "pick up me",
+    "Will the bus",
+    "from",
+    "the hotel"
+   ],
+   "answer": 0,
+   "explain": "Đại từ đứng giữa pick và up: pick me up.",
+   "point": 4,
+   "line": 32
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi nên bắt đầu từ đâu?”?",
+   "options": [
+    "When should I stop?",
+    "Who should I ask?",
+    "What should I start?",
+    "Where should I start?"
+   ],
+   "answer": 3,
+   "explain": "Where should I start? hỏi nên bắt đầu ở đâu.",
+   "point": 3,
+   "line": 40
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "A lot of other animals is either killed or injured too in the fires.",
+    "A lot of other animals are either killed or injured too in the fires.",
+    "A lot of other animals are either kill or injured too in the fires.",
+    "A lot of other animals either are killing or injured too in the fires."
+   ],
+   "answer": 1,
+   "explain": "Bị động: are + V3 (killed), chủ ngữ số nhiều.",
+   "point": 2,
+   "line": 22
+  }
+ ],
+ "041": [
+  {
+   "type": "fill",
+   "q": "___ are these t-shirts?",
+   "options": [
+    "How much",
+    "How many",
+    "How long",
+    "How far"
+   ],
+   "answer": 0,
+   "explain": "Hỏi giá tiền dùng How much.",
+   "point": 1,
+   "line": 2
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Bạn muốn kích cỡ nào?”?",
+   "options": [
+    "How many sizes are you?",
+    "What size is your niece?",
+    "What sizes do you want?",
+    "Which shirt is large?"
+   ],
+   "answer": 2,
+   "explain": "What sizes do you want? hỏi lựa chọn kích cỡ.",
+   "point": 1,
+   "line": 19
+  },
+  {
+   "type": "fill",
+   "q": "Can you tell me where the Art Museum ___?",
+   "options": [
+    "does",
+    "is",
+    "is it",
+    "are"
+   ],
+   "answer": 1,
+   "explain": "Sau Can you tell me dùng trật tự câu khẳng định: where the Art Museum is.",
+   "point": 2,
+   "line": 48
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Can you tell me what time does the show begin?",
+    "Can you tell me what time the show does begin?",
+    "Can you tell me what time begins the show?",
+    "Can you tell me what time the show begins?"
+   ],
+   "answer": 3,
+   "explain": "Không đảo trợ động từ sau Can you tell me.",
+   "point": 2
+  },
+  {
+   "type": "fill",
+   "q": "We have evening performances ___ 7 during the week.",
+   "options": [
+    "on",
+    "in",
+    "by",
+    "at"
+   ],
+   "answer": 3,
+   "explain": "Giờ cụ thể dùng at.",
+   "point": 3,
+   "line": 27
+  },
+  {
+   "type": "fill",
+   "q": "I'll see if I can get you as ___ to the front as possible.",
+   "options": [
+    "closer",
+    "close",
+    "closest",
+    "closely"
+   ],
+   "answer": 1,
+   "explain": "Cấu trúc as + tính từ + as possible.",
+   "point": 4,
+   "line": 35
+  },
+  {
+   "type": "error",
+   "q": "I hope I don't getting lost.",
+   "options": [
+    "I hope",
+    "I don't",
+    "getting",
+    "lost"
+   ],
+   "answer": 2,
+   "explain": "Sau don't dùng động từ nguyên mẫu: don't get lost.",
+   "point": 4,
+   "line": 40
+  },
+  {
+   "type": "response",
+   "q": "Do you have any seats available for an evening this week?",
+   "options": [
+    "Yes, what day would you like?",
+    "Yes, what day you would like?",
+    "Yes, you would like what day?",
+    "Yes, what day would like you?"
+   ],
+   "answer": 0,
+   "explain": "Câu hỏi Wh- đúng trật tự: What day would you like?",
+   "point": 2,
+   "line": 28
+  }
+ ],
+ "042": [
+  {
+   "type": "fill",
+   "q": "I enjoy ___ with other people.",
+   "options": [
+    "work",
+    "working",
+    "to work",
+    "worked"
+   ],
+   "answer": 1,
+   "explain": "Enjoy luôn đi với V-ing.",
+   "point": 1,
+   "line": 4
+  },
+  {
+   "type": "fill",
+   "q": "I hope ___ find a full-time job now.",
+   "options": [
+    "for",
+    "on",
+    "of",
+    "to"
+   ],
+   "answer": 3,
+   "explain": "Hope + to + V nguyên mẫu.",
+   "point": 1,
+   "line": 21
+  },
+  {
+   "type": "fill",
+   "q": "I've lived in Seattle ___ eight years now.",
+   "options": [
+    "for",
+    "since",
+    "ago",
+    "during"
+   ],
+   "answer": 0,
+   "explain": "For + khoảng thời gian đi với present perfect.",
+   "point": 2,
+   "line": 16
+  },
+  {
+   "type": "fill",
+   "q": "I moved to Los Angeles over 10 years ___.",
+   "options": [
+    "before",
+    "for",
+    "ago",
+    "since"
+   ],
+   "answer": 2,
+   "explain": "Ago đi với quá khứ đơn để chỉ mốc thời gian trước.",
+   "point": 2,
+   "line": 25
+  },
+  {
+   "type": "error",
+   "q": "I've lived in Seattle since eight years.",
+   "options": [
+    "I've lived",
+    "in Seattle",
+    "since",
+    "eight years"
+   ],
+   "answer": 2,
+   "explain": "Since đi với mốc thời gian, for đi với khoảng thời gian: for eight years.",
+   "point": 2,
+   "line": 16
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "May I ask how old you are?",
+    "May I ask how old are you?",
+    "May I ask how old you be?",
+    "May I ask how you are old?"
+   ],
+   "answer": 0,
+   "explain": "Sau May I ask dùng trật tự câu khẳng định: how old you are.",
+   "point": 3,
+   "line": 17
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Bạn có thể giới thiệu đôi chút về bản thân không?”?",
+   "options": [
+    "Could you tell me something about me?",
+    "Can I tell you something about you?",
+    "Could you ask me something about yourself?",
+    "Could you tell me something about yourself?"
+   ],
+   "answer": 3,
+   "explain": "Could you tell me something about yourself? là lời mời giới thiệu bản thân.",
+   "point": 3,
+   "line": 6
+  },
+  {
+   "type": "response",
+   "q": "Have you finished your studies?",
+   "options": [
+    "Yes, I have graduate from the University in June.",
+    "Yes, I graduated from the University of Washington in June.",
+    "Yes, I graduating from the University in June.",
+    "Yes, I am graduated from the University in June."
+   ],
+   "answer": 1,
+   "explain": "In June là mốc quá khứ nên dùng quá khứ đơn: graduated.",
+   "line": 19
+  }
+ ],
+ "043": [
+  {
+   "type": "fill",
+   "q": "I'm trying ___ get back to my hotel.",
+   "options": [
+    "to",
+    "for",
+    "at",
+    "in"
+   ],
+   "answer": 0,
+   "explain": "Try + to + V nguyên mẫu.",
+   "point": 1,
+   "line": 5
+  },
+  {
+   "type": "fill",
+   "q": "You'll ___ to walk back to the center of the city.",
+   "options": [
+    "has",
+    "having",
+    "have",
+    "be"
+   ],
+   "answer": 2,
+   "explain": "Will have to + V diễn tả sự bắt buộc.",
+   "point": 2,
+   "line": 8
+  },
+  {
+   "type": "fill",
+   "q": "I ___ to the Market, the Opera House, and the Art Museum.",
+   "options": [
+    "go",
+    "went",
+    "have go",
+    "going"
+   ],
+   "answer": 1,
+   "explain": "Kể việc đã làm hôm nay, dùng quá khứ đơn: went.",
+   "point": 3,
+   "line": 22
+  },
+  {
+   "type": "fill",
+   "q": "I'm ___ to have some dinner tonight.",
+   "options": [
+    "go",
+    "will",
+    "went",
+    "going"
+   ],
+   "answer": 3,
+   "explain": "Be going to + V nói dự định.",
+   "point": 4,
+   "line": 26
+  },
+  {
+   "type": "error",
+   "q": "I did got lost on my way back.",
+   "options": [
+    "I did",
+    "on my way",
+    "back",
+    "got"
+   ],
+   "answer": 3,
+   "explain": "Sau did dùng động từ nguyên mẫu: did get.",
+   "point": 3,
+   "line": 23
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Did you had a good day?",
+    "Did you have a good day?",
+    "Do you had a good day?",
+    "Have you had a good day yesterday?"
+   ],
+   "answer": 1,
+   "explain": "Sau Did dùng động từ nguyên mẫu: Did you have.",
+   "point": 3,
+   "line": 20
+  },
+  {
+   "type": "response",
+   "q": "Where do you want to go?",
+   "options": [
+    "I'm trying get back to my hotel.",
+    "I try to getting back to my hotel.",
+    "I'm trying to get back to my hotel.",
+    "I trying to get back to my hotel."
+   ],
+   "answer": 2,
+   "explain": "I'm trying to + V là cấu trúc đúng.",
+   "point": 1,
+   "line": 4
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Có lẽ tôi nên bắt taxi.”?",
+   "options": [
+    "Maybe I'd better catch a taxi.",
+    "Maybe I'd better walk back to the hotel.",
+    "Maybe I'd better stay at the market.",
+    "Maybe I'd better ask the driver to wait."
+   ],
+   "answer": 0,
+   "explain": "Maybe I better catch a taxi là gợi ý nhẹ nên bắt taxi.",
+   "point": 2,
+   "line": 9
+  }
+ ],
+ "044": [
+  {
+   "type": "fill",
+   "q": "Please ___ me. We'll meet in the conference room.",
+   "options": [
+    "following",
+    "follow",
+    "to follow",
+    "follows"
+   ],
+   "answer": 1,
+   "explain": "Câu mệnh lệnh với please dùng động từ nguyên mẫu.",
+   "point": 1,
+   "line": 5
+  },
+  {
+   "type": "fill",
+   "q": "Thanks for ___ patient.",
+   "options": [
+    "be",
+    "to be",
+    "been",
+    "being"
+   ],
+   "answer": 3,
+   "explain": "Sau giới từ for dùng V-ing.",
+   "point": 3,
+   "line": 22
+  },
+  {
+   "type": "fill",
+   "q": "Thank you for ___.",
+   "options": [
+    "coming",
+    "come",
+    "to come",
+    "came"
+   ],
+   "answer": 0,
+   "explain": "Thank you for + V-ing.",
+   "point": 3,
+   "line": 10
+  },
+  {
+   "type": "fill",
+   "q": "Would you like a glass of water ___ a cup of coffee before we begin?",
+   "options": [
+    "and",
+    "but",
+    "or",
+    "also"
+   ],
+   "answer": 2,
+   "explain": "Câu hỏi lựa chọn dùng or.",
+   "point": 2,
+   "line": 12
+  },
+  {
+   "type": "error",
+   "q": "Okay, thanks for wait. Please follow me.",
+   "options": [
+    "Okay",
+    "Please",
+    "thanks for wait",
+    "follow me"
+   ],
+   "answer": 2,
+   "explain": "Sau for dùng V-ing: thanks for waiting.",
+   "point": 3,
+   "line": 18
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Could I have you fill out this application form?",
+    "Could I have you to fill out this application form?",
+    "Could I have you filling out this application form?",
+    "Could I having you fill out this application form?"
+   ],
+   "answer": 0,
+   "explain": "Could I have you + V nguyên mẫu không to.",
+   "point": 2,
+   "line": 31
+  },
+  {
+   "type": "response",
+   "q": "How are you doing this morning?",
+   "options": [
+    "I'm do fine, thank you.",
+    "Yes, I'm doing it morning.",
+    "I am doing fine, thanks you.",
+    "I'm doing fine, thank you."
+   ],
+   "answer": 3,
+   "explain": "Trả lời đúng cấu trúc: I'm doing fine, thank you.",
+   "point": 4,
+   "line": 20
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Cứ thong thả nhé, xong thì báo cho tôi biết.”?",
+   "options": [
+    "Hurry up. Tell me when you start.",
+    "Take your time. Just let me know when you're finished.",
+    "Take my time. Let me know I'm finished.",
+    "Don't wait. Just let me finish."
+   ],
+   "answer": 1,
+   "explain": "Take your time là cứ thong thả.",
+   "point": 1,
+   "line": 33
+  }
+ ]
+}

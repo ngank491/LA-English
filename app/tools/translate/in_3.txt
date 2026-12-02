@@ -1,0 +1,793 @@
+### 031
+0	Unit 20, Making a Reservation
+1	I'm glad they called.
+2	Because you like Michelle?
+3	Well, yes, but I forgot to make a reservation.
+4	Whoops!
+5	I'll call and make a reservation now.
+6	Hello. I'd like to make a reservation, please.
+7	Yes, sir. For what day?
+8	Friday.
+9	Friday, yes sir. How many people in your party?
+10	Four people. Two men and two women.
+11	Very good for you sir. What time would you like the reservation for?
+12	We will arrive at 7 p.m.
+13	I'm afraid I do not have anything available for 7 p.m. sir I do have a table
+14	available for 7 30 p.m. 7 30 that would be great would you prefer smoking or
+15	non-smoking.
+16	Non-smoking. Thank you.
+17	Your name, please, sir.
+18	FALFA. Albert FALFA.
+19	Very good, Mr. FALFA. You have a reservation for 4, 7.30 p.m. this Friday, non-smoking.
+20	Great. Thank you so much.
+21	My pleasure, sir.
+22	Hello. I'd like to make a reservation, please.
+23	How many people in your party?
+24	What time would you like the reservation for?
+25	I am afraid I do not have anything available for 7pm sir.
+26	Would you prefer smoking or non-smoking?
+### 032
+0	Unit 21, at the restaurant.
+1	This is a nice restaurant.
+2	Yes, thank you for inviting us.
+3	I hear the food is delicious.
+4	This is the nicest restaurant I have ever been to in my life.
+5	Bob, do you have your gift ready?
+6	Yes, Al, I do.
+7	Michelle, Juanita, Bob and I have gifts for you.
+8	Oh, you shouldn't have.
+9	Well, we decided flowers are too boring and chocolate will make you fat.
+10	So we put our heads together to come up with some really exciting gifts.
+11	You guys are so kind.
+12	Yes, you two are so very thoughtful.
+13	Bob, would you like to go first?
+14	Yes, Al. I don't mind if I do.
+15	Juanita, this is for you.
+16	Goldfish?
+17	No, not a goldfish. It's an Oscar fish.
+18	Well, thank you, I think.
+19	And when it gets bigger, it eats the goldfish.
+20	That's disgusting! Wow! That's cool!
+21	Now for you, Michelle. Voila!
+22	What is this? Some sort of dart board?
+23	Oh, Al, you're so handsome in your picture.
+24	So, what do you think? Do you like your gifts?
+25	Well, I really like the fish, Juanita.
+26	Yeah. I really like your picture, Michelle.
+27	This is a nice restaurant.
+28	Yes, thank you for inviting us.
+29	I hear the food is delicious.
+30	Michelle, Juanita, Bob and I have gifts for you.
+31	Bob, would you like to go first?
+32	Do you like your gifts?
+33	Well, I really like the fish, Juanita.
+34	Thanks for watching!
+### 033
+0	Unit 22. Making a toast.
+1	The dinner was delicious.
+2	And the company was excellent.
+3	I'm glad you like your picture, Juanita.
+4	Yes, Al, I really do. Thank you.
+5	I like my fish. I can't wait to feed it.
+6	So do you have a name for it yet?
+7	No, not yet, but I'll think of one soon.
+8	Isn't life funny?
+9	Yes, especially the way you like Michelle, but I like you.
+10	And Michelle likes me, but I like you.
+11	It makes me dizzy just thinking about it.
+12	Wait, I'm confused. I don't know whether like Al or Bob.
+13	I think I like Al.
+14	This was such a nice dinner. We'll have to do it again.
+15	Next time, Michelle and I will get gifts for you.
+16	And don't forget that it's okay to trade with each other.
+17	I've had such a nice time this evening.
+18	I have to thank you all for a wonderful time.
+19	Let's make a toast to everybody liking everybody else and a beautiful friendship.
+20	May it last forever.
+21	Forever and a day.
+22	Cheers.
+23	The dinner was delicious.
+24	And the company was excellent.
+25	I like my fish. I can't wait to feed it.
+26	So do you have a name for it yet?
+27	No, not yet, but I'll think of one soon.
+28	I have to thank you all for a wonderful time.
+29	Let's make a toast.
+30	you
+### 034
+0	Unit 1. At the travel agent.
+1	Arranging a trip.
+2	Good morning, sir. How can I help you?
+3	Well, I have some time off from work next month, and I was thinking of going to Australia.
+4	That sounds great. How long is your vacation?
+5	Just one week. My last day at work is the 26th of July, and I go back on the 5th of August.
+6	Okay. Here's our Sydney brochure. Have a look and see if there's a hotel that you like.
+7	Oh, this one is good. The Four Seasons Hotel. It's expensive, but I've been told it's very nice.
+8	Yes, it's a very high-class hotel. I'm sure you'll enjoy your stay there.
+9	Would you like me to make the booking now, sir?
+10	Yes, please.
+11	How long is your vacation?
+12	Just one week.
+13	Here's our Sydney brochure.
+14	Have a look and see if there's a hotel that you like.
+15	Would you like me to make the booking now, sir?
+16	I just need to take some personal information. What's your full name?
+17	Martin Andrew White.
+18	And your address?
+19	Yes.
+20	Jelena.
+21	Khan.
+22	San.
+23	Bangkok.
+24	And your telephone number?
+25	Zero two.
+26	Six two four.
+27	Nine seven three four.
+28	Do you have a daytime number I can call if necessary?
+29	Zero two.
+30	Seven seven seven.
+31	One two one two.
+32	That's fine.
+33	Will you be traveling alone, Mr. White?
+34	Yep. Just me.
+35	Okay. You finished work on Friday the 26th.
+36	So shall I try to book your flight for the next day?
+37	Yes, please.
+38	And return flight on Saturday the 3rd of August.
+39	I just need to take some personal information.
+40	What's your full name?
+41	Do you have a daytime number I can call if necessary?
+42	Okay, you finished work on Friday the 26th.
+43	So shall I try to book your flight for the next day?
+44	Yes, please. And a return flight on Saturday the 3rd of August.
+45	I'll just check the availability.
+46	There are seats available on this Qantas Airways flight, but there is a three-hour stop over
+47	in Singapore.
+48	Is there a direct flight that I can take?
+49	Yes, Malaysian Airways.
+50	That flight departs at 7 o'clock on Saturday morning
+51	and arrives at Sydney at 6.30 p.m. local time.
+52	That sounds better, but it's a little longer than I thought.
+53	Well, it's an eight-hour long flight. Don't forget the time difference. All the times given are local times.
+54	Oh, yes, that's right. They're three hours ahead, aren't they? Can I have the details of the return flight?
+55	Certainly.
+56	That flight departs at 6pm and arrives in Bangkok at 11.15 on that same night.
+57	Shall I reserve a seat for you?
+58	Yes, please.
+59	Is there a direct flight that I can take?
+60	That sounds better, but it's a little longer than I thought.
+61	Well, it's an eight hour long flight.
+62	Don't forget the time difference.
+63	Can I have the details of the return flight?
+64	Making a Hotel Reservation
+65	Now let's reserve a room for you at the Four Seasons. Do you want a single or a double room?
+66	No. A single room will be fine, thanks. Will it have a view of the harbor?
+67	Oh yes. All rooms have harbor views.
+68	They have a room available. Shall I make the confirmation?
+69	Yeah, go ahead.
+70	Okay, so now you have a rule available at the Four Seasons from Saturday, the 27th of July until Saturday, the 3rd of August.
+71	That's great. Can I pay by credit card?
+72	No problem.
+73	So, it is 62,000 baht, including your flight.
+74	Here's my card.
+75	When will I be able to collect my ticket?
+76	You should be ready in a couple of days.
+77	I can call you at work if you like.
+78	Thanks very much.
+79	Do you want a single or a double room?
+80	A single room will be fine thanks.
+81	Will it have a view of the harbor?
+82	They have a room available.
+83	Should I make the confirmation?
+84	Can I pay by credit card?
+85	When will I be able to collect my ticket?
+### 035
+0	Unit 2, at the airport.
+1	Check in.
+2	Good morning, sir. Can I see your ticket and passport?
+3	Certainly. There you are.
+4	Thank you.
+5	Okay, and how many suitcases will you be checking in?
+6	Just one suitcase. Did you pack your bags yourself?
+7	Yes, I did. Okay. Do you have any electrical goods?
+8	I have an electric shaver in my hand luggage. Is that okay?
+9	That's fine. So nothing in your suitcase?
+10	No. Okay.
+11	Would you like a window or aisle seat?
+12	A window seat, please.
+13	Okay.
+14	Just one moment.
+15	And this is your seat number and the departure gate.
+16	You can go straight through to the departure lounge.
+17	Enjoy your flight.
+18	At what time will we be boarding?
+19	We begin boarding at seven.
+20	Okay, thank you.
+21	Can I see your ticket and passport?
+22	Certainly. There you are.
+23	Would you like a window or aisle seat?
+24	This is your seat number and the departure gate.
+25	what time will we be boarding on the plane would you like a newspaper to
+26	read man no thank you would you like a newspaper to read sir sir sir oh would
+27	Would you like a newspaper to read, sir?
+28	Yeah. I'll take the daily mail.
+29	There you go, sir.
+30	Thank you. It'll help take my mind off things.
+31	I'm always a little nervous before flying.
+32	Oh, well, try not to worry too much.
+33	You know, air flight is the safest form of travel.
+34	I know. I'm sure I'll be better after we take off.
+35	You know, we have some flight entertainment for you too.
+36	You'll find the film guide in the pocket in front of you or in Flight Magazine.
+37	Oh, good. A nice film will help me to relax.
+38	Programs will start shortly after takeoff.
+39	If there's anything I can get for you, then please just call for assistance.
+40	When will dinner be served?
+41	In about an hour or so.
+42	We have a fish, steak, and the vegetarian option. Which one would you like?
+43	Fish, please.
+44	Okay. I'll be back later.
+45	Now, please, just try to relax and enjoy the flight.
+46	Would you like a newspaper to read, sir?
+47	You know, we have some flight entertainment for you, too.
+48	You'll find the film guide in the pocket in front of you.
+49	If there's anything I can get for you, then please just call for assistance.
+50	When will dinner be served?
+51	DUTY FREE GOODS
+52	Sir, have you seen the catalog for our in-flight shop?
+53	This one?
+54	That's it. Would you like to order any duty-free goods?
+55	Yes, please. Can I pay by credit card?
+56	Yes. All major credit cards are accepted, but purchases must not exceed 500 US dollars.
+57	Okay. I'd like this bottle of Scotch whiskey, please. At $34?
+58	Right. That will be one bottle of Johnny Walker malt whiskey. Is there anything else you'd like, sir?
+59	Yes. I'd like these titanium sunglasses.
+60	Yes. They are priced at $145 US dollars. Will that be all, sir?
+61	Yes. That's everything. Thanks.
+62	The total bill comes to $179 US dollars. Can I have your credit card, please?
+63	Sure.
+64	Here you go.
+65	Thank you. Sir, please wait while I collect your duty-free goods.
+66	Thank you.
+67	Would you like to order any duty-free goods?
+68	Yes, please. Can I pay by credit card?
+69	is there anything else you'd like sir will that be all sir yes that's
+70	everything please wait while I collect you duty-free goods
+71	Passport Control
+72	Good evening, sir. May I see your passport and immigration card, please?
+73	Sure. Here you are.
+74	Thank you.
+75	Do you have anything to declare?
+76	No, I just have these duty-free items that I bought on the plane.
+77	That's okay. Welcome to Australia. Is this your first trip here?
+78	No, I came here on business a few years ago, but I couldn't stay long.
+79	Are you here on business or pleasure this time?
+80	Purely pleasure this time.
+81	Good. Are you planning on traveling around during your stay?
+82	Well, I've only got a week, so I'm planning on staying in Sydney.
+83	Yes. Australia is a big place. You will need a week to see it all.
+84	Maybe next time. This time, I'm going to try to see all the tourist areas of Sydney.
+85	Good. I hope you enjoy your stay.
+86	Thank you.
+87	Do you have anything to declare?
+88	No, I just have these
+89	duty free items that I bought on the plane.
+90	Is this your first trip here?
+91	No, I came here on
+92	business a few years ago, but I couldn't stay long.
+93	Are you here on business or pleasure this time?
+94	Purely pleasure this time.
+### 036
+0	Unit 3. Asking for assistance.
+1	Stopping someone.
+2	Excuse me. I've just arrived here, and I've been waiting at the baggage carousel for my suitcase.
+3	I think it's lost.
+4	Okay, sir. Don't worry about it. I'm sure we can find it. What flight were you on?
+5	Flight number MA201 from Bangkok.
+6	Yes, your bag should be on Carousel 8.
+7	Well, this is where I've been waiting, and it's not here.
+8	What does your bag look like? Can you give me a description?
+9	Well, it's green.
+10	Does it have your name on it?
+11	Yes, I wrote my name on the label. It's Martin Andrew White.
+12	I'll just make a quick call to see if I can find it.
+13	Hello Central? Yes. Code 17. Martin Andrew White. Yes.
+14	Sir, your bag is being held by customs. You can pick it up there.
+15	Is there a problem?
+16	I'm sure it's nothing to worry about. They will explain it to you at the customs hall.
+17	Just follow this corridor on your left.
+18	Okay. Thanks for your help. You're welcome.
+19	What flight were you on?
+20	What does your bag look like?
+21	Can you give me a description?
+22	Does it have your name on it?
+23	Yes, I wrote my name on the label.
+24	Sir, your bag is being held by customs.
+25	Is there a problem?
+26	...customs.
+27	Excuse me.
+28	My suitcase is missing and I was told I could collect it here.
+29	Can you identify which bag is yours?
+30	Yes, it's this green one here.
+31	What is your name?
+32	My name is Martin Andrew White.
+33	Okay, this is your bag?
+34	Yes, of course. Is there a problem, officer?
+35	It's just that a sniffer dog has smelt something in your bag.
+36	I'm afraid I'll have to ask you to open it for me.
+37	Yes, of course. You're welcome to have a look.
+38	Ah, this is what a sniffer dog found.
+39	I'm afraid you're carrying a packet of biscuits, and the packet is split.
+40	Oh, I forgot about those. They must have been broken during the flight.
+41	Well, I can't see anything else, so you're free to go.
+42	Thank you.
+43	Thank you.
+44	Goodbye.
+45	Goodbye.
+46	Can you identify which bag is yours?
+47	Is there a problem, officer?
+48	I'm afraid I'll have to ask you to open it for me.
+49	Yes, of course. You're welcome to have a look.
+50	I can't see anything else, so you're free to go.
+51	Information desk.
+52	You're welcome.
+53	Excuse me. I'm trying to get to the city center. Where do I catch the bus?
+54	You can catch the bus just right outside. You go through the exit doors, take a left, then bus stop should be right in front of you.
+55	Okay, thank you.
+56	And where are you going?
+57	I'm staying at the Four Seasons Hotel.
+58	Oh, that's near the harbor, isn't it?
+59	Yes, it is.
+60	Well, in that case, you'll want to get a number 63. It's a blue bus, and it leaves from bus station number two.
+61	Oh, okay. Well, thank you for your help.
+62	You're welcome. I hope you enjoy your visit. Good day.
+63	Good day.
+64	I'm trying to get to the city center.
+65	Where did I catch the bus?
+66	You can catch the bus just right outside.
+67	Where are you going?
+68	I hope you enjoy your visit. Good day.
+### 037
+0	Unit 4. At the hotel.
+1	Reception desk.
+2	Good evening, sir.
+3	Evening. I'd like to check in, please.
+4	Certainly, sir. Do you have a reservation?
+5	Yes, it's in the name of Martin Andrew White.
+6	That's right. You've booked a room with a view of the harbor.
+7	Can you please sign your name in the registration book?
+8	Here is your key card. You are in room number 1004. It's on the 30th floor. You'll have a great view of the harbor from there.
+9	Thanks. Where can I get something to eat?
+10	Our restaurant is located on the third floor. Dinner is served from seven.
+11	Great. What time is breakfast served in the morning?
+12	Breakfast is served between six and ten.
+13	Okay. Thank you for your help.
+14	You're very welcome, sir. I'll just call a bellboy to show you to your room. I hope you enjoy your stay.
+15	I'd like to check in, please.
+16	Certainly, sir. Do you have a reservation?
+17	Can you please sign your name in the registration book?
+18	Where can I get something to eat?
+19	Our restaurant is located on the third floor.
+20	Asking about local information.
+21	Is there anything interesting to see nearby?
+22	Yes, the hotel is in an area called the Rocks. It's the oldest part of the city.
+23	There are many cafes and restaurants nearby.
+24	Are there any shops in the area?
+25	There are a few small craft shops, and we have a morning market every Saturday and Sunday.
+26	The morning market sounds interesting. Are there many stalls?
+27	Yes, it's very big. You can buy souvenirs, handicrafts, jewelry, clothes. It's very good.
+28	Where are the other shops?
+29	Most of the shops are up in the city center. It's a short walk away.
+30	And the harbor is nearby too, isn't it?
+31	That's right. You'll have a good view of it from your bedroom window.
+32	Is there anything interesting to see nearby?
+33	There are many cafes and restaurants nearby.
+34	Are there any shops in the area?
+35	Where are the other shops?
+36	Most of the shops are up in the city center.
+37	It's a short walk away.
+### 038
+0	Unit 5. At the restaurant.
+1	Welcome.
+2	Hello, sir. Are you dining alone?
+3	Yes. Table for one, please.
+4	Smoking or non-smoking?
+5	Non-smoking, please.
+6	I have a table for you. Please follow me.
+7	Would you like a drink with your meal, sir?
+8	Can I see the wine list, please?
+9	I can recommend the House Red. It's a dry wine from the Hunter Valley, here in New South Wales.
+10	Okay. I'll have a bottle of the house red, please.
+11	Certainly, sir. Here is tonight's menu.
+12	A waitress will be with you shortly to take your order.
+13	Okay. Thank you.
+14	Are you dining alone?
+15	Smoking or non-smoking?
+16	Would you like a drink with your meal, sir?
+17	Can I see the wine list, please?
+18	A waitress will be with you shortly to take your order.
+19	Ordering.
+20	Here's the wine that you ordered, sir. Would you like to let it breathe for a little while
+21	or shall I pour it now? I'll have a glass now please.
+22	Are you ready for me to take your order? Yes.
+23	I'll have the t-bone steak please. How would you like it cooked?
+24	Medium rare.
+25	Okay. That is served with seasonal vegetables and your choice of jacket potato or chips.
+26	Jacket potato please. I haven't had a jacket potato in a long time.
+27	Okay. That's one T-bone steak, medium rare, with seasonal vegetables and jacket potato.
+28	Yes. Thank you.
+29	Is everything okay, sir?
+30	Yes.
+31	That was delicious.
+32	Thank you.
+33	Would you like some dessert?
+34	We have cheese and biscuits, fresh apple pie, and chocolate eclairs.
+35	Yes, I'll have a chocolate eclair, please.
+36	Can I get you anything else?
+37	Yes, I'd like a cafe latte, please.
+38	I'll bring it to you in a moment.
+39	Are you ready for me to take your order?
+40	Yes, I'll have the T-bone steak please.
+41	How would you like it cooked?
+42	Is everything okay, sir?
+43	Yes, that was delicious, thank you.
+44	Would you like some dessert?
+45	Can I get you anything else?
+46	Bill.
+47	No.
+48	Could I have the bill, please?
+49	Certainly. I'll get it for you.
+50	Would you like to pay now, or shall I charge it to your room?
+51	I'd rather pay now, please.
+52	I will be back with the bill.
+53	Okay, so you had a teabone steak, a bottle of the house red, a chocolate eclair and a
+54	cup of coffee.
+55	That will be $36.74.
+56	Is service included?
+57	Yes.
+58	That includes tax and 10% service charge.
+59	Here's $40. You can keep the change.
+60	Thank you very much.
+61	Thank you. Goodbye.
+62	Could I have the bill, please?
+63	Would you like to pay now or shall I charge it to your room?
+64	I'd rather pay now please.
+65	Is service included?
+66	You can keep the change.
+### 039
+0	Unit 7. Using different kinds of services.
+1	Room service.
+2	Good morning. Room service. How can I help you?
+3	Good morning. I'd like to order some breakfast, please.
+4	Certainly. What would you like, sir?
+5	What cereals do you have?
+6	Well, we have cornflakes, we have muesli, wheatbix and all-brand.
+7	I'll have a bowl of cornflakes, please.
+8	Would you like anything else, sir?
+9	Yes, I'd like two poached eggs on toast please.
+10	Okay, that's one bowl of corn flakes and two poached eggs on toast.
+11	Would you like a drink with your breakfast?
+12	Yes, can I have a cup of coffee and some orange juice please?
+13	Sure, it will be sent to you in 15 minutes.
+14	The bill will be charged to your room.
+15	Thank you, goodbye.
+16	Bye. Bye-bye.
+17	I'd like to order some breakfast, please.
+18	Certainly. What would you like, sir?
+19	What cereals do you have?
+20	Would you like a drink with your breakfast?
+21	Yes. Can I have a cup of coffee and some orange juice, please?
+22	Sure. It will be sent to you in 15 minutes.
+23	Currency exchange
+24	Good morning, sir. How can I help you?
+25	I'd like to exchange some currency. Is there a bank nearby?
+26	I'm afraid they're all closed on Sundays.
+27	Yes, I forgot that it's Sunday.
+28	We do have a cashier service available here though. What currency would you like to change?
+29	I'd like to change Tybot into Australian dollars.
+30	Sure. Our exchange rate is 22.62 baht to the dollar. And our commission fee is 2%.
+31	Okay. I'd like to change 10,000 baht, please.
+32	Fine. That's $442.08 minus $8.84 commission.
+33	I'd like to exchange some currency.
+34	Is there a bank nearby?
+35	I'm afraid they're all closed on Sundays.
+36	What currency would you like to change?
+37	I'd like to change 10,000 baht please.
+38	I'd like to send some postcards to my friends.
+39	Where can I buy postcards and stamps?
+40	The hotel shop has a good selection of postcards.
+41	and you can buy your stamps there too. Okay, how will I know what stamps to buy?
+42	The shop assistant will have a chart. She'll let you know what stamps to buy.
+43	Okay, is there a post box nearby? We can do that for you here sir. There's a post
+44	box at the end of the reception desk. Great, wonderful. One more thing. It's my
+45	first day of sightseeing here. Can you suggest anywhere that I should go first?
+46	Well, the hotel has a concierge. His desk is over there by the door. He will be
+47	able to give you advice on tourist attractions and even make tour bookings
+48	For you. Oh, okay. Well, I'll go see him now. Thanks again. Bye. Goodbye
+49	I'd like to send some postcards to my friends
+50	Where can I buy postcards and stamps?
+51	Is there a post box nearby?
+52	We can do that for you here, sir.
+53	Can you suggest anywhere that I should go first?
+### 040
+0	Unit 8, concierge.
+1	Booking a tour.
+2	Hi. I wonder if you can help me.
+3	I will certainly try. What can I do for you?
+4	Well, it's my first day here in Sydney,
+5	and I would like some advice on the local tourist spots. We offer a wide range
+6	of tours. Have a look at these leaflets and see if there's anything you like.
+7	What's the wildlife park like? Oh it's very good. If you don't have time to go
+8	and see the wildlife in its natural habitat. You should try it. What animals
+9	do they have there? Oh let's see now. They have kangaroos, koalas, possums,
+10	wombats and emus. There's a lot. I like wildlife so that's one place that I
+11	should visit. I wonder if you can help me. I will certainly try. What can I do for you?
+12	We offer a wide range of tours. Have a look at these leaflets and see if there's anything
+13	anything you like.
+14	What animals do they have there?
+15	Australian wildlife.
+16	The leaflet says that that place is a koala sanctuary too?
+17	Yes, New South Wales has a lot of bush fires in the summer.
+18	Yes.
+19	Yes. I remember reading about one in the newspaper not very long ago.
+20	A lot of koalas are made homeless when the forest is burned down. The sanctuary rehomes them.
+21	Well, it's nice to know that the money goes to a good cause.
+22	Obviously, it's not just koalas. A lot of other animals are either killed or injured too in the fires.
+23	Hmm, okay. This is another place on my list of places to visit. There is a bus
+24	that goes there every morning at 9 a.m. Would you like me to book a place for
+25	you? Yes, I'll go tomorrow. Will the bus pick me up from the hotel? Yes, just wait
+26	at reception and they will call you.
+27	The leaflet says that that place is a koala sanctuary, too?
+28	Yes. New South Wales has a lot of bushfires in the summer.
+29	Okay. This is another place on my list of places to visit.
+30	Would you like me to book a place for you?
+31	Yes, I'll go tomorrow.
+32	Will the bus pick me up from the hotel?
+33	Yes, just wait at reception and they will call you.
+34	Are there many things to see closer to the hotel?
+35	Yes.
+36	Here is a map of the area.
+37	It is yours to keep.
+38	Thank you.
+39	I'd like to take a walk around.
+40	Where should I start?
+41	Well, the hotel is located here, right near the boat key. Right around the corner is the weekend market. It is open right now, you could start there.
+42	Oh yes, thank you I will. And after that?
+43	Right across from the boat key is the opera house. You could take a tour of the complex.
+44	Hmm, that sounds good too. What shows are on at the moment?
+45	Well, here is a leaflet containing all the performances this month. You can check for availability of seats at the booking office whilst you're there.
+46	Thank you very much for all your help. I'd better go now before the market closes.
+47	No problem, sir. I'm at this desk every day, should you need any other advice. Goodbye and have a great day.
+48	Are there many things to see closer to the hotel?
+49	Yes, here is a map of the area. It is yours to keep.
+50	I'd like to take a walk around.
+51	Where should I start?
+52	What shows are on at the moment?
+53	Here is a leaflet containing all the performances this month.
+### 041
+0	Unit 9, sightseeing.
+1	Buying souvenirs.
+2	How much are these t-shirts?
+3	The adult sizes are ten dollars each and the children's sizes are six dollars.
+4	I could buy some for my niece and nephews.
+5	I can give you a discount. Three shirts for fifteen dollars, okay?
+6	Okay, that sounds like a good bargain.
+7	What sizes do you want?
+8	My niece is eight years old and the twins are five.
+9	What designs do you want?
+10	Well, my niece would love this koala t-shirt, but I'm not sure about the boys.
+11	Yeah, maybe the kangaroos.
+12	What colors would you like?
+13	Okay, I'll have an orange koala t-shirt and a blue and a red kangaroo t-shirt.
+14	That will be fifteen dollars.
+15	Fifteen dollars. Here you are. Thank you.
+16	Thank you.
+17	How much are these t-shirts?
+18	The adult sizes are $10 each and the children's sizes are $6.
+19	What sizes do you want?
+20	What designs do you want?
+21	What colors would you like?
+22	Booking a ticket.
+23	Hi. I'm interested in seeing a ballet performance.
+24	Oh. Well, we have Mirror Mirror showing at the moment.
+25	It's a performance based on the story of Snow White.
+26	That sounds good. Can you tell me the show times?
+27	Yes. Let's see, we have evening performances at 7 during the week and on weekends we have a matinee that begins at 4.
+28	Do you have any seats available for an evening this week?
+29	This week, let me check. Yes, what day would you like?
+30	Tuesday, please.
+31	Okay, and would you like to sit in the stalls or the balcony?
+32	The balcony, please.
+33	Okay, that's one ticket for Tuesday's performance of Mirror Mirror.
+34	You have a seat in the balcony,
+35	and I'll see if I can get you as close to the front as possible.
+36	Okay, that's $78.
+37	dollars okay and here's your ticket I hope you enjoy the show thanks oh can
+38	you tell me the way to the Art Museum yes just go out the door take a right go
+39	Go around the Botanical Gardens, and you should see the Art Museum right in front of you.
+40	Okay, thanks. I hope I don't get lost.
+41	Don't worry, there are signs along the way.
+42	Good, I'll probably need them. Thanks, bye.
+43	Bye.
+44	Can you tell me the show times?
+45	Do you have any seats available for an evening this week?
+46	What day would you like?
+47	And would you like to sit in the stalls or the balcony?
+48	Can you tell me the way to the Art Museum?
+49	I hope I don't get lost.
+50	Don't worry.
+51	There are signs along the way.
+### 042
+0	So, tell me a little bit about yourself.
+1	Well, my name is Joy Brown. I'm 27 years old and I'm single.
+2	How would you describe your personality?
+3	I'm hard-working, eager to learn.
+4	I enjoy working with other people, and I love challenges.
+5	Dialogue 2
+6	Could you tell me something about yourself?
+7	Yes, my name is Julie Thompson. I'm married.
+8	I have three kids, one son and two daughters.
+9	How would you describe yourself?
+10	I like being with people and helping people.
+11	I enjoy problem solving and challenging work.
+12	And I'm serious about my work, but I also like to have fun.
+13	Dialogue 3
+14	Tell me a little about yourself.
+15	My name's Annette Johnson, but most people call me Anne.
+16	I'm originally from Boston, but I've lived in Seattle for eight years now.
+17	May I ask how old you are?
+18	I'm 24.
+19	Have you finished your studies?
+20	I graduated from the University of Washington in June,
+21	and I hope to find a full-time job now.
+22	Could you describe yourself briefly?
+23	Sure. My name is Andrew Wilson. I'm 30 years old and I'm single.
+24	Are you originally from Los Angeles?
+25	No, I'm originally from San Francisco. I moved to Los Angeles over 10 years ago as a student.
+26	Describe your personality to me.
+27	Well, I'm a dedicated worker and a people person.
+28	I enjoy working as a team.
+29	I also like to be in contact with the public.
+30	Dialogue Five.
+31	Can you tell me something about yourself?
+32	Yes.
+33	I graduated from Stanford University
+34	with a BA in Management.
+35	After I graduated, I worked in Hotel Management
+36	for six years in New York City and I also enjoy working with PR and customer
+37	service. Do you have any family obligations? Yes, I'm married with a two
+38	year old daughter and I also help support my parents.
+39	So tell me a little bit about yourself.
+40	Well, my name is Joy Brown. I'm 27 years old and I'm single.
+41	Describe your personality to me.
+42	Well, I'm a dedicated worker and a people person.
+43	I enjoy working as a team.
+44	I also like to be in contact with the public.
+45	Have you finished your studies?
+46	I graduated from the University of Washington in June, and I hope to find a full-time job now.
+### 043
+0	Unit 10. Stopping a passerby.
+1	I'm lost.
+2	Excuse me.
+3	I think I'm lost. Can you help me?
+4	Sure. Where do you want to go?
+5	Well, I'm trying to get back to my hotel. I'm staying at the Four Seasons. Do you know it?
+6	Yes, I do. You're quite a long way away.
+7	I thought I might be.
+8	You'll have to walk back to the center of the city. I could direct you, but it's complicated.
+9	Maybe I better catch a taxi.
+10	I think that might be a good idea. You can get one at the end of the road.
+11	Okay. Thanks for your help. Goodbye.
+12	Excuse me. I think I'm lost.
+13	Can you help me?
+14	sure where do you want to go I'm staying at the four seasons do you know it yes I
+15	do you're quite a long way away I could direct you but it's complicated maybe I
+16	I better catch a taxi.
+17	Returning to the hotel.
+18	Good evening, sir. Welcome back.
+19	Thank you.
+20	Did you have a good day?
+21	Yes, thank you.
+22	I went to the Market, the Opera House, and the Art Museum.
+23	I did get lost on my way back though.
+24	Oh dear, I'm sure you'll soon find your bearings.
+25	Well, I think that's enough for one day.
+26	I'm going to go have some dinner and go to my room.
+27	Okay, have a good night's sleep.
+28	Thank you.
+29	I plan to.
+30	I have a lot more to see tomorrow.
+31	Did you have a good day?
+32	I did get lost on my way back though.
+33	Well, I think that's enough for one day.
+34	Okay, have a good night's sleep.
+### 044
+0	Unit 1. Introduction
+1	Dialogue 1.
+2	Dialog 2
+3	Good morning, Ms. Anderson. How are you today?
+4	Fine, thanks, and you?
+5	I'm fine, thank you. Please follow me. We'll meet in the conference room.
+6	Okay.
+7	Dialog 3
+8	Are you Mr. Thomas?
+9	Yes, I am.
+10	Thank you for coming.
+11	Of course.
+12	Would you like a glass of water or a cup of coffee before we begin?
+13	No, thanks. I'm fine.
+14	All right. Then, please, come with me.
+15	Sure.
+16	Dialogue Four.
+17	Hello, Mrs. Dewey. Yes. Could you give me one minute? I'll be right with you. Sure. Thanks.
+18	Okay, thanks for waiting. Please follow me.
+19	Please, sit down.
+20	How are you doing this morning?
+21	I'm doing fine, thank you.
+22	Thanks for being patient. Things are quite busy here right now.
+23	It's no problem.
+24	Dialogue Five.
+25	Hello.
+26	Yes, hello. May I help you?
+27	Yes, I'm here to see Mr. Davis about the accounting position.
+28	Right. I'm Mr. Davis. Glad to meet you.
+29	Glad to meet you.
+30	Sit down.
+31	Could I have you fill out this application form?
+32	Sure.
+33	Take your time. Just let me know when you're finished.
+34	Good morning, Ms. Anderson. How are you today?
+35	Fine, thanks, and you?
+36	I'm fine, thank you.
+37	Please, sit down.
+38	How are you doing this morning?
+39	I'm doing fine, thank you.
+40	Would you like a glass of water or a cup of coffee before we begin?
+41	No, thanks, I'm fine.
+42	Unit 1. Introduction.
+43	Dialogue 1.
+44	Hello, Mrs. Smith.
+45	Hi. How are you?
+46	Good, thank you.
+47	Please, have a seat.
+48	Thanks.
+49	Would you like some coffee or tea?
+50	No, thank you. I'm fine.
+51	Good morning, Ms. Anderson. How are you today?
+52	Fine. Thanks. And you?
+53	I'm fine. Thank you. Please follow me. We'll meet in the conference room.
+54	Dialog 3
+55	Are you Mr. Thomas?
+56	Yes, I am.
+57	Thank you for coming.
+58	Of course.
+59	Would you like a glass of water or a cup of coffee before we begin?
+60	No, thanks, I'm fine.
+61	Alright, then please come with me.
+62	Sure.
+63	Hello, Mrs. Dewey. Yes.
+64	Could you give me one minute? I'll be right with you. Sure. Thanks.
+65	Okay, thanks for waiting. Please follow me.
+66	Please, sit down.
+67	How are you doing this morning?
+68	I'm doing fine, thank you.
+69	Thanks for being patient. Things are quite busy here right now.
+70	It's no problem.
+71	Dialogue 5.
+72	Hello.
+73	Yes, hello. May I help you?
+74	Yes, I'm here to see Mr. Davis about the accounting position.
+75	Right. I'm Mr. Davis. Glad to meet you.
+76	Glad to meet you.
+77	Sit down.
+78	Could I have you fill out this application form?
+79	Sure.
+80	Take your time. Just let me know when you're finished.
+81	Good morning, Ms. Anderson. How are you today?
+82	Fine, thanks, and you?
+83	Alright, fine, thank you.
+84	Please, sit down.
+85	How are you doing this morning?
+86	I'm doing fine, thank you.
+87	Would you like a glass of water or a cup of coffee before we begin?
+88	No, thanks, I'm fine.

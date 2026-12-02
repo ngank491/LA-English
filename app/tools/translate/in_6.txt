@@ -1,0 +1,664 @@
+### 073
+0	Unit 16. Unplanned Departure.
+1	Okay. Okay, thanks. Goodbye.
+2	Making plans for this weekend?
+3	Actually, yes. I have to go out of town for a funeral.
+4	Oh, I'm sorry to hear that.
+5	My condolences on the departure of your loved one.
+6	She's a distant relative. I've only met her once or twice. She's my cousin's grandmother.
+7	Do you mind if I ask how she died?
+8	Old age. She was ninety-seven years old. She was making cookies in the kitchen and she just kneeled over and died.
+9	Ninety-seven years old. How about that? She was living history.
+10	What a way to go. 97 and still had the energy to cook. I should be so lucky.
+11	She remained active for her whole life. She didn't look a day over 75.
+12	How many days will you be gone?
+13	I'll only be gone for three days, but there's so much work to be done here.
+14	Don't worry about it. We'll cover it for you until you return.
+15	It's only three days, Dave, and we just keep on keeping on until you get back.
+16	And if there's any emergency, we'll call you.
+17	Don't you even think about not going.
+18	You should pay your respects to your relative.
+19	Yeah.
+20	And I'm sure the whole family will be there too.
+21	Yeah, that's true.
+22	There's nothing like a funeral or a marriage to bring people together.
+23	Making plans for this weekend?
+24	Actually, yes. I have to go out of town for a funeral.
+25	My condolences on the departure of your loved one.
+26	How many days will you be gone?
+27	I'll only be gone for three days, but there's so much work to be done here.
+28	Don't worry about it. We'll cover for you tomorrow.
+29	until you return and don't you even think about not going you should pay
+30	your respects to your relative yeah that's true there's nothing like a
+31	funeral or a marriage to bring people together
+### 074
+0	Unit 17. How are things?
+1	Good morning. Impress the printing. This is Anna Baker.
+2	Good morning, Anna.
+3	Mr. Stewart, how are things?
+4	I'm okay. Things here are going along well. How are things there?
+5	Going great.
+6	That's good. How did your meeting with the sales rep go?
+7	Very good. His prices for many things were quite reasonable.
+8	So he stocked up on office supplies. Like what?
+9	You know, paperclips, staples, A4 paper, glue, those sort of things.
+10	Okay, good, good. And, pants with our company logo too.
+11	Oh good, I like those. Hey, anything major
+12	going on in the office that I should know about? No, we're holding down the fort here for you.
+13	Great. Has James come in yet?
+14	Yes, he has.
+15	Could you transfer me to him?
+16	Of course.
+17	Thanks, Anna.
+18	Oh, one more thing.
+19	Yes?
+20	I'll be arriving tomorrow at 1.30 in the afternoon on United Airlines Flight 106.
+21	I'll have the driver waiting for you there.
+22	Great. Thanks.
+23	Okay.
+24	Pass me along to James now, please.
+25	See you tomorrow, Mr. Stewart.
+26	Goodbye.
+27	Mr. Stewart, how are things?
+28	How did your meeting with the sales rep go?
+29	Hey, anything major going on in the office that I should know about?
+30	No, we're holding down the fort here for you.
+31	Great.
+32	Great. Has James come in yet?
+33	I'll have the driver waiting for you there.
+34	Great. Thanks. Okay. Pass me along to James now, please.
+### 075
+0	Unit 19, New Horizons
+1	Hi Dave, how was the funeral?
+2	Pretty good, I suppose, as far as those things go.
+3	It's good to have you back, Dave. We missed you while you were gone.
+4	Yeah, right. I guess things have been pretty quiet around here without me.
+5	Not a chance of that. Things have been quite busy around here since you've left.
+6	Oh, that's what I like to hear. Now, let's get to work.
+7	James? Sue? How was the meeting this morning?
+8	Well, they made an interesting proposition.
+9	Summarize for me. Give me the quick version.
+10	Well, in a nutshell, they've matched Floyd's loan of 1.5 million.
+11	but with a minimal 1% interest rate.
+12	My goodness, that's too good to be true.
+13	What's the catch?
+14	The bank wants 10% ownership
+15	and the factory has to be located in China.
+16	Have the factory in China?
+17	Sue, what do you think of that?
+18	The cost of setting up a new factory in China
+19	China would be a fraction of the cost of setting one up here.
+20	Why is that?
+21	Labor, land and materials are all cheaper there, and the government has tax-free economic
+22	zones.
+23	Huh?
+24	Why didn't we think of that?
+25	It's incredible that we didn't think of setting up the factory in China earlier.
+26	It seems so obvious now.
+27	Dave, what are you thinking?
+28	What am I thinking?
+29	I'm thinking, if they don't speak English in China, you better begin practicing Mandarin.
+30	Ni hao ma means hello in Chinese.
+31	Hi Dave, how was the funeral?
+32	Pretty good, I suppose, as far as those things go.
+33	James? Sue? How was the meeting this morning?
+34	They made an interesting proposition.
+35	Summarize for me. Give me the quick version.
+36	Oh my goodness, that's too good to be true.
+37	What's the catch?
+38	The bank wants 10% ownership and the factory has to be located in China.
+### 076
+0	Hi! My name is Jane. I'm only 24 years old, and today is my first day at my new job.
+1	I'm very excited. I've just graduated from university.
+2	I can't wait to start working and meet new friends.
+3	Hmm. I don't know what to wear today.
+4	Shall I wear this one or this one? I choose this one.
+5	My new job is wonderful.
+6	Do you want to know how I got it? It all started with an interview.
+7	Hi, my name is Jane. I'm only 24 years old, and today is my first day at my new job.
+8	I've just graduated from university.
+9	I'm here for the interview.
+10	Yes, yes. Thank you. Goodbye.
+11	Hello, I'm here for the interview.
+12	Hi, what's your name?
+13	My name is Jane.
+14	Hi Jane, and who are you seeing?
+15	Mr. Smith, the sales and marketing manager.
+16	Okay, just take the lift to the fifth floor.
+17	Thank you very much.
+18	You're welcome.
+19	Thank you.
+20	Good luck.
+21	Hello, I'm here for the interview.
+22	Hi Jane, and who are you seeing?
+23	Mr. Smith, the sales and marketing manager.
+24	Educational Experience
+25	Have you been waiting long?
+26	No, I just arrived here.
+27	Well, it's nice to meet you.
+28	Thank you. I'm very glad for this opportunity.
+29	When did you graduate from university?
+30	I graduated six months ago.
+31	What faculty were you in?
+32	I was in the Faculty of Secretarial Studies.
+33	Did you enjoy studying?
+34	I did enjoy studying, but I wanted to start work as soon as possible.
+35	That's good.
+36	I'm very glad for this opportunity.
+37	When did you graduate from university?
+38	I graduated six months ago.
+39	What faculty were you in?
+40	I was in the Faculty of Secretarial Studies.
+41	Work experience.
+42	Would you like to see my resume?
+43	Yes, please.
+44	Here's my resume.
+45	Thank you.
+46	Could you tell me where was your last job?
+47	Certainly. I was working at the Asia Finance Bank.
+48	And why did you leave that job?
+49	Because I was looking for more of a challenge.
+50	Any other reasons?
+51	Also, it was far from home.
+52	Well, I am looking for a new secretary.
+53	If you give me this job, I will work very hard.
+54	Would you like to see my resume?
+55	Yes, please.
+56	Could you tell me where was your last job?
+57	Certainly. I was working at the Asia Finance Bank.
+58	And why did you leave that job?
+59	Because I was looking for more of a challenge.
+### 077
+0	Unit 2. My job description.
+1	So as you can see, I was very excited. After that, we talked about my job description.
+2	Your skills.
+3	What were your favorite topics at university?
+4	My favorite topics were letter writing, dictation, and filing studies.
+5	What do you think are your strengths?
+6	I have good patience and English language skills.
+7	Are you computer literate?
+8	Yes, I can use Windows and Excel.
+9	Can you type?
+10	Yes, 50 words per minute.
+11	Are you familiar with the Internet?
+12	Yes, I am familiar with the Internet.
+13	I like surfing in my free time.
+14	What is your favorite website?
+15	My favorite website is www.bbc.com.
+16	What were your favorite topics at university?
+17	My favorite topics were letter writing, dictation, and filing studies.
+18	What do you think are your strengths?
+19	I have good patience and English language skills.
+20	Are you computer literate?
+21	Can you type?
+22	Are you familiar with the internet?
+23	Getting a job.
+24	Can you work with larger groups of people?
+25	Yes. I enjoy working in a large team.
+26	Do you mind working on weekends?
+27	No. I don't mind working on weekends.
+28	Well, you look like the person I need.
+29	Thank you. I would really like this job.
+30	Okay. I'll give you a job as my secretary.
+31	That's brilliant. Thank you very much.
+32	When would you like to start working?
+33	As soon as possible.
+34	Next Monday at 9am?
+35	Next Monday sounds fine.
+36	Okay, so we'll see you next Monday at 9am. Congratulations!
+37	Thank you very much for this opportunity. I will not disappoint you.
+38	Good, because I like hardworking people.
+39	Then I am your girl.
+40	I certainly hope so.
+41	I should get ready now, otherwise I'll be late. It would be really bad if I was late
+42	for my first day of work. Can you work with larger groups of people?
+43	Yes, I enjoy working in a large team. Do you mind working on weekends?
+44	When would you like to start working?
+45	As soon as possible.
+46	Thank you very much for this opportunity.
+47	I will not disappoint you.
+### 078
+0	Unit 4. Talking with my new boss.
+1	Getting ready to work.
+2	Jane, are you free now?
+3	Yes, I am.
+4	Will you come to my office now, please?
+5	Yes, David. I'll be there in a moment.
+6	So, Jane, how are you settling in?
+7	Everything seems to be fine.
+8	Have you got everything you need?
+9	No, not yet. I need to go to the stationary department.
+10	Okay. I'll ask Anna to show you later.
+11	Will she also show me around the office?
+12	Yes, of course she will.
+13	It looks like a big place.
+14	If you have any problems or questions, you can always ask Anna.
+15	So, Jane, how are you settling in?
+16	Everything seems to be fine.
+17	Have you got everything you need?
+18	No, not yet. I need to go to the stationary department.
+19	About the contract.
+20	Have you read and signed your contract yet?
+21	Yes, I have. Here it is.
+22	Do you understand the terms and conditions?
+23	Yes, I think so.
+24	If you have any questions, you can ask me anytime.
+25	Okay. How long does the probation period last?
+26	The probation period lasts for three months.
+27	And then what happens?
+28	What happens is that I will review your performance.
+29	Can you tell me what parts of my performance you will look at?
+30	Yes, I will look at your punctuality or performance and your relations with me.
+31	What happens if I do not pass my probation? If you do not pass, then you will need to find another job.
+32	Do I get a second chance here? No, I'm sorry. You do not get a second chance here.
+33	Have you read and signed your contract yet?
+34	Do you understand the terms and conditions?
+35	How long does the probation period last?
+36	The probation period lasts for three months.
+37	Can you tell me what parts of my performance you will look at?
+38	Yes, I will look at your punctuality, work performance and your relations with me.
+39	Questions about office policy.
+40	And what is the yearly evaluation?
+41	Every year, I will evaluate your performance.
+42	And then what?
+43	Then, I will decide whether or not you deserve a pay raise.
+44	Does the company also provide medical insurance?
+45	Yes, we do.
+46	What kind of insurance is it?
+47	It is fully comprehensive.
+48	Do I get automatic cover?
+49	Yes, you do get automatic cover.
+50	How much holiday time am I allowed?
+51	You are allowed two weeks every year.
+52	Can I take it any time?
+53	Yes, you can take it any time.
+54	I think this is a fair company.
+55	Yes, we are a fair company.
+56	And what is the yearly evaluation?
+57	Every year I will evaluate your performance.
+58	Then I will decide whether or not you deserve a pay raise.
+59	Does the company also provide medical insurance?
+60	How much holiday time am I allowed?
+61	You are allowed two weeks every year.
+### 079
+0	So Jane, are you ready to go on an office tour?
+1	Oh yes, I can't wait.
+2	Okay, Anna will take you.
+3	Okay.
+4	These people all work on marketing.
+5	Oh, I see.
+6	And this is Joe.
+7	Hello, Joe. Nice to meet you.
+8	Meet James. This is David's new secretary.
+9	Oh, hi. Nice to meet you.
+10	What do you do, Joe?
+11	I'm a delivery manager.
+12	Oh, and this is Mary.
+13	Hello.
+14	Hello. Nice to meet you.
+15	so you're the new secretary yes I am well I hope you last longer than the
+16	last one the last one the last secretary what happened to her nothing happens or
+17	don't worry they're only joking oh I see so Jane are you ready to go on an
+18	office tour? Oh yes, I can't wait. Hello Joe, nice to meet you. Oh hi, nice to meet you.
+19	What do you do Joe? I'm a delivery manager.
+### 080
+0	Unit 7. Making an appointment.
+1	Asking for information.
+2	Good. Okay. I will. Thank you. Goodbye.
+3	Would you call Mr. Johnson for me please?
+4	Certainly, I will. Straight away. Would you like me to schedule a meeting with him?
+5	Yes.
+6	What day?
+7	Next Monday.
+8	What time?
+9	10 a.m.
+10	Where? Our office or theirs?
+11	I think theirs would be better.
+12	What should I tell him the meeting is about?
+13	It is about our new pricing strategy.
+14	Hello. Could I have the office of Mr. Johnson, please?
+15	Certainly. Who is calling, please?
+16	I am calling from the office of Mr. Smith.
+17	Hold the line, please. Thank you.
+18	Would you call Mr. Johnson for me, please?
+19	Certainly I will. Straight away.
+20	Would you like me to schedule a meeting with him?
+21	What shall I tell him the meeting is about?
+22	It is about our new pricing strategy.
+23	Hello. Could I have the office of Mr. Johnson, please?
+24	Hello, how can I help you?
+25	Hello, I'm calling for Mr. Johnson.
+26	Oh yes, I was expecting your call.
+27	I'm Mr. Johnson Secretary.
+28	I'm sorry.
+29	I didn't get your name.
+30	My name is Lisa.
+31	And you're Jane, right?
+32	Yes, you have a good memory.
+33	Well, Lisa, Mr. Smith would like to schedule a meeting with Mr. Johnson.
+34	Okay. When and where?
+35	Next Monday at your office.
+36	And what time would he be free?
+37	10 a.m.
+38	All right. Let me check Mr. Johnson's diary first.
+39	Okay.
+40	10 a.m. would be fine.
+41	Thank you. See you next Monday.
+42	Okay. See you next Monday.
+43	Is everything set up?
+44	Yes. Everything is set up.
+45	Were there any problems?
+46	No. There weren't any problems.
+47	Good. I need you to take notes at the meeting, okay?
+48	No problem. I enjoy note-taking.
+49	Hello, I'm calling for Mr. Johnson.
+50	Oh yes, I was expecting your call. I'm Mr. Johnson's secretary.
+51	I'm sorry, I didn't get your name.
+52	Well Lisa, Mr. Smith would like to schedule a meeting with Mr. Johnson.
+53	And what time would he be free?
+54	Is everything set up?
+55	Good. I need you to take notes at the meeting, okay?
+### 081
+0	Unit 6. Answering the telephone and transferring a call.
+1	Holding the line.
+2	Hello, this is the MultiPlus company.
+3	Hello, is that the sales and marketing department?
+4	Yes, it is. How can I help you?
+5	I'd like to speak with Mr. Smith, please.
+6	Could I ask who is calling, please?
+7	Yes. My name is Michelle Anderson.
+8	Okay, Ms. Anderson. Would you mind holding the line a moment?
+9	Thank you.
+10	Mr. Smith, you have a Ms. Anderson on line one.
+11	Oh, no. I don't want to talk to her.
+12	Should I tell her that you're busy and we'll call her back later?
+13	Yes. Tell her that.
+14	Okay.
+15	How can I help you?
+16	I'd like to speak with Mr. Smith, please.
+17	Could I ask who is calling, please?
+18	Okay, Miss Anderson. Would you mind holding the line a moment?
+19	Taking a message.
+20	I'm afraid Mr. Smith is too busy right now to take your call.
+21	I see. Can you ask him to call me back, please?
+22	Certainly. Can I have your number?
+23	Yes. It's 4-4-4-1-2-3-4.
+24	Thank you.
+25	Goodbye.
+26	Bye.
+27	Here you go.
+28	Oh, did she say what she wanted?
+29	No, she just wants you to call her back.
+30	Anything else?
+31	No.
+32	Okay, thanks.
+33	I'm afraid Mr. Smith is too busy right now to take your call.
+34	I see. Can you ask him to call me back, please?
+35	Certainly. Can I have your number?
+36	Yes. It's 4-4-4-1-2-3-4.
+37	Leaving messages.
+38	Hello, Mr. Smith's office.
+39	Can I speak to Mr. Smith, please?
+40	I'm sorry. Mr. Smith is in a meeting right now.
+41	Oh, I see. This is an important call, though.
+42	Could I ask who's calling, please?
+43	Yes, I'm calling from Mr. Johnson's office. To whom am I speaking?
+44	My name is Jane. I'm Mr. Smith's new secretary.
+45	Nice to meet you, Jane. Could you please have Mr. Smith call Mr. Johnson today?
+46	What is it about?
+47	Mr. Johnson would like to talk about the prices of your products.
+48	Okay, I'll tell him as soon as he finishes his meeting.
+49	Okay, thank you. Goodbye. Goodbye.
+50	Could I ask who is calling, please?
+51	Yes, I'm calling from Mr. Johnson's office.
+52	Mr. Johnson would like to talk about the prices of your products.
+53	Okay, I'll tell him as soon as he finishes his meeting.
+### 082
+0	Unit 8. Meeting with a customer.
+1	Greeting a client.
+2	Yes, thank you. Goodbye.
+3	Mr. Smith is here to meet Mr. Johnson.
+4	Do you have an appointment?
+5	Yes, 10 a.m.
+6	Oh, well, Mr. Johnson is waiting for you.
+7	Which floor?
+8	Please take the lift to the fourth floor.
+9	Thank you.
+10	You're welcome.
+11	David, good to see you.
+12	Hello, John.
+13	It's good to see you, too.
+14	How have you been?
+15	I've been busy.
+16	This is Jane, my new secretary.
+17	Nice to finally meet you, Mr. Johnson.
+18	You as well. This is my secretary, Lisa.
+19	Yes, we spoke on the phone before.
+20	Yes, nice to finally meet you, Lisa.
+21	Can I offer anyone some coffee or tea?
+22	I would like some tea, please.
+23	Coffee, please.
+24	For you, Mr. Johnson?
+25	Coffee, please.
+26	Okay, I'll be right back.
+27	So David, should we get down to business?
+28	Yes, let's get to work.
+29	Mr. Smith is here to meet Mr. Johnson.
+30	Do you have an appointment?
+31	David, good to see you.
+32	Hello John, it's good to see you. How have you been?
+33	I've been busy.
+34	So David, should we get down to business?
+35	Yes, let's get to work.
+### 083
+0	Unit 10, handling a complaint.
+1	Answering the phone.
+2	Hello, Mr. Smith's office. Jane's speaking.
+3	Yes. Is this the Multi-Plus Company?
+4	Yes, it is.
+5	May I please speak to Mr. Smith?
+6	I'm sorry, sir. Mr. Smith is busy right now.
+7	Oh. Well, is this the sales and marketing department?
+8	Yes, it is. What is the nature of your call?
+9	I wish to make a complaint.
+10	Okay, sir. You can tell me a complaint.
+11	Will you pass it on to Mr. Smith for me?
+12	Yes, sir. I will pass it on to him.
+13	What is the nature of your call?
+14	I wish to make a complaint.
+15	Okay sir, you can tell me a complaint.
+16	Holding on the phone.
+17	Could you just hold the line a moment whilst I get my pen and paper ready?
+18	Certainly. No problem.
+19	Okay. I'm ready now.
+20	Could I have your name, please?
+21	My name is Edward Brown. B-R-O-W-N.
+22	And what is your company name?
+23	I'm calling from the Brown Sugar Company.
+24	Have you been using our products for a long time?
+25	Yes, I have. I've been a customer for five years now.
+26	Could you just hold the line a moment while I get my pen and paper ready?
+27	Certainly. No problem.
+28	Okay. I'm ready now.
+29	Could I have your name, please?
+30	And what is your company name?
+31	Have you been using our products for a long time?
+32	Receiving a complaint.
+33	Could you tell me what is the problem?
+34	Recently, the problem has been damaged product packaging.
+35	Could you be more specific please?
+36	Yes. When you send me the product, the packaging around it is damaged.
+37	Is it also damaged inside?
+38	Yes, it is sometimes.
+39	Is this the first time you have called to complain?
+40	Yes, it is.
+41	Are there any other problems?
+42	Yes, occasionally the delivery arrives a day late.
+43	Does this happen often?
+44	Yes, it has happened often.
+45	Could you tell me what is the problem?
+46	Recently, the problem has been damaged product packaging.
+47	Could you be more specific, please?
+48	Is this the first time you have called to complain?
+49	Are there any other problems?
+50	Yes, occasionally.
+51	The delivery arrives a day late.
+52	Apologizing.
+53	Thank you for alerting us to these problems.
+54	Well, I hope you can fix them for me.
+55	Yes, I am very sorry to hear that you've had these difficulties.
+56	That's okay, but I expect to see an improvement soon.
+57	Yes, sir. I will pass on your complaints straight away.
+58	Okay. Thank you. Goodbye.
+59	Thank you for alerting us to these problems.
+60	Well, and I hope you can fix them for me.
+61	Yes, I am very sorry to hear that you've had these difficulties.
+62	That's okay, but I expect to see an improvement soon.
+### 084
+0	Unit 9. In the meeting.
+1	Discussing prices.
+2	So, John, what did you want to talk about?
+3	Well, it's about the new prices that you charge.
+4	What about my prices? Is there a problem?
+5	Well, yes, they are far too high.
+6	No, they're not.
+7	Lisa, can you show Mr. Smith the competitor analysis that we did?
+8	Here it is, Mr. Smith.
+9	Oh, I see that our prices are higher than these brands that you've researched.
+10	You understand me now.
+11	Yes, I do understand, but I can explain.
+12	Well, I'm willing to listen.
+13	So, John, what did you want to talk about?
+14	Well, it's about the new prices that you charge.
+15	What about my prices? Is there a problem?
+16	Lisa, can you show Mr. Smith the competitor analysis that we did?
+17	Oh, I see that our prices are higher than these brands that you've researched.
+18	giving explanations there are three reasons why we cost more than our
+19	competitors okay firstly we use plastic and not paper to make our products so
+20	plastic is stronger and more durable. Okay, I see. Secondly, we have a 24-hour
+21	service hotline. Should there be any problems? Yes, I have used this before.
+22	Were they helpful? Yes, I suppose they were. And thirdly, we have a 30-day return
+23	and refund policy. Okay, none of your competitors offer this. Yes, I know.
+24	There are three reasons why we cost more than our competitors.
+25	Firstly, we use plastic and not paper to make our products.
+26	Secondly, we have a 24-hour service hotline should there be any problems.
+27	and thirdly we have a 30-day return and refund policy bargaining but I still
+28	think you're too expensive but we're the best but I can no longer afford it this
+29	is a difficult situation. Look, I have to lower my expenditure. How long have we
+30	done business together? 15 years and I have been a good customer. Okay, I can
+31	give you a 7% discount. Okay, look David, can you give me a 10% discount? No, I'm
+32	I'm sorry, I can't.
+33	Okay, I will take the 7% discount.
+34	Great, I hope that's helpful.
+35	Okay, at least I don't have to change suppliers now.
+36	Good, I'll send the new contracts over tomorrow.
+37	I'll look forward to receiving them.
+38	But I still think you're too expensive.
+39	But we're the best.
+40	But I can no longer afford it.
+41	Look, I have to lower my expenditure.
+42	Okay, I can give you a 7% discount.
+43	Okay, at least I don't have to change suppliers now.
+### 085
+0	Unit 11, joining a marketing meeting.
+1	In the meeting.
+2	Thank you.
+3	Make sure you join the office marketing meeting today at 3 o'clock.
+4	Okay, I will.
+5	It will be a good opportunity for you to meet everybody.
+6	Excellent.
+7	And you can share any ideas you might have with the team.
+8	Sounds like it could be interesting.
+9	Yes, these meetings normally are interesting.
+10	Is that in the front row?
+11	No way.
+12	That's so unfair.
+13	Like all these tickets.
+14	Thank you so much.
+15	Hello everybody.
+16	Is this your first meeting with us?
+17	Yes, it is.
+18	Have you met Kevin yet?
+19	No, I don't think so.
+20	It's a pleasure to meet you. I'm the product director.
+21	Jane, it's nice to meet you too.
+22	Is this your first meeting with us?
+23	Have you met Kevin yet?
+24	No, I don't think so.
+25	It's a pleasure to meet you. I'm the product director.
+26	The meeting agenda.
+27	So, what's the agenda for today?
+28	Usually we'll discuss customer complaints and then possible solutions.
+29	And then to finish, we'll talk about ways to remove office organization.
+30	So does anybody have any complaints to report?
+31	No.
+32	None for me.
+33	None for me.
+34	Jane, do you have any?
+35	Well, I did get a call from the opposite customer.
+36	What did he say?
+37	He complained that the packages were sometimes damaged.
+38	Anything else?
+39	Well, he said the food deliveries were sometimes late as well.
+40	Jane, could you give me the customer's information, please?
+41	Yes, Mr. Brown and the Brown Sugar Company.
+42	I'll look into the packaging problem.
+43	Thanks, Anna.
+44	So, what's the agenda for today?
+45	Usually, we'll discuss customer complaints and then possible solutions.
+46	So, does anybody have any complaints to report?
+47	Well, I did get a call from an upset customer.
+48	Could you give me the customer's information, please?
+49	contributing ideas
+50	Jane, do you have any ideas about how we can improve the office?
+51	Don't be shy. We want to hear your ideas.
+52	Well, maybe we could move the filing cabinets.
+53	What a great idea!
+54	Okay, I think we're out of time for this week.
+55	Jane, do you have any ideas about how we could improve the office?
+56	Well, maybe we could move the filing cabinets.
+57	Thanks for watching!
+### 086
+0	Unit 12, Performance Appraisal.
+1	Asking about a pay raise.
+2	Yes, Jane, are you ready for your performance review?
+3	Yes, I think so.
+4	Okay, please come to my office after lunch.
+5	Okay.
+6	I'm a little nervous.
+7	Don't worry.
+8	Okay, I'll try not to be.
+9	I see that you're always here on time in the morning.
+10	Yes, I don't like to be late.
+11	And you've managed to handle all the new work.
+12	I do like a challenge.
+13	Would you like more responsibility?
+14	I could handle more responsibility.
+15	Really? Why?
+16	Because I work really hard.
+17	And what have you learned in your time here?
+18	I've learned how to handle difficult customers.
+19	Would you like a better salary?
+20	Yes, I would.
+21	Okay, I'll review your salary at our next meeting.
+22	Thank you.
+23	Yes, Jane, are you ready for your performance review?
+24	I see that you're always here on time in the morning.
+25	Yes, I don't like to be late.
+26	And you've managed to handle all the new work.
+27	I do like a challenge.
+28	Would you like more responsibility?
+29	I could handle more responsibility.
+30	Asking about holiday time.
+31	I would like to apply for some holiday time.
+32	Okay. How long have you been working here for?
+33	Six months.
+34	That means you can have ten days holiday.
+35	Can I take it next month?
+36	Maybe. First you need to fill out an application form.
+37	Okay. When will I know when I can go on holiday?
+38	Hand the form back to me today and you should know within two days.
+39	I want to go visit my brother in Scotland.
+40	oh that sounds nice I would like to apply for some holiday time okay how long have
+41	you been working here for that means you can have 10 days holiday can I take it
+42	maybe, first you need to fill out an application form

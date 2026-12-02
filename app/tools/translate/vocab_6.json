@@ -1,0 +1,1508 @@
+{
+ "073": [
+  {
+   "w": "condolences",
+   "pos": "danh từ",
+   "ipa": "/kənˈdoʊlənsɪz/",
+   "vi": "lời chia buồn",
+   "line": 5,
+   "ex": "My condolences on the departure of your loved one.",
+   "exvi": "Xin chia buồn về sự ra đi của người thân yêu của bạn."
+  },
+  {
+   "w": "funeral",
+   "pos": "danh từ",
+   "ipa": "/ˈfjuːnərəl/",
+   "vi": "đám tang",
+   "line": 3,
+   "ex": "Actually, yes. I have to go out of town for a funeral.",
+   "exvi": "Thật ra là có. Tôi phải đi khỏi thành phố để dự một đám tang."
+  },
+  {
+   "w": "distant relative",
+   "pos": "cụm từ",
+   "ipa": "/ˈdɪstənt ˈrelətɪv/",
+   "vi": "họ hàng xa",
+   "line": 6,
+   "ex": "She's a distant relative. I've only met her once or twice. She's my cousin's grandmother.",
+   "exvi": "Bà ấy là họ hàng xa. Tôi chỉ gặp bà một hai lần thôi. Bà là bà của anh họ tôi."
+  },
+  {
+   "w": "old age",
+   "pos": "danh từ",
+   "ipa": "/oʊld eɪdʒ/",
+   "vi": "tuổi già",
+   "line": 8,
+   "ex": "Old age. She was ninety-seven years old. She was making cookies in the kitchen and she just kneeled over and died.",
+   "exvi": "Do tuổi già. Bà thọ chín mươi bảy tuổi. Bà đang làm bánh quy trong bếp thì cứ thế gục xuống và qua đời."
+  },
+  {
+   "w": "go out of town",
+   "pos": "cụm động từ",
+   "ipa": "/ɡoʊ aʊt əv taʊn/",
+   "vi": "đi khỏi thành phố, đi xa",
+   "line": 24,
+   "ex": "Actually, yes. I have to go out of town for a funeral.",
+   "exvi": "Thật ra là có. Tôi phải đi khỏi thành phố để dự một đám tang."
+  },
+  {
+   "w": "cover for",
+   "pos": "cụm động từ",
+   "ipa": "/ˈkʌvər fɔːr/",
+   "vi": "làm thay, đảm nhiệm giúp",
+   "line": 28,
+   "ex": "Don't worry about it. We'll cover for you tomorrow.",
+   "exvi": "Đừng lo. Ngày mai chúng tôi sẽ lo giúp bạn."
+  },
+  {
+   "w": "keep on keeping on",
+   "pos": "thành ngữ",
+   "ipa": "/kiːp ɑːn ˈkiːpɪŋ ɑːn/",
+   "vi": "cứ tiếp tục như bình thường",
+   "line": 15,
+   "ex": "It's only three days, Dave, and we just keep on keeping on until you get back.",
+   "exvi": "Chỉ có ba ngày thôi mà Dave, chúng tôi cứ làm việc bình thường cho đến khi bạn về."
+  },
+  {
+   "w": "emergency",
+   "pos": "danh từ",
+   "ipa": "/ɪˈmɜːrdʒənsi/",
+   "vi": "tình huống khẩn cấp",
+   "line": 16,
+   "ex": "And if there's any emergency, we'll call you.",
+   "exvi": "Và nếu có chuyện khẩn cấp, chúng tôi sẽ gọi cho bạn."
+  },
+  {
+   "w": "pay one's respects",
+   "pos": "thành ngữ",
+   "ipa": "/peɪ wʌnz rɪˈspekts/",
+   "vi": "viếng, bày tỏ lòng kính trọng",
+   "line": 18,
+   "ex": "You should pay your respects to your relative.",
+   "exvi": "Bạn nên đến viếng và bày tỏ lòng kính trọng với người thân của mình."
+  },
+  {
+   "w": "bring people together",
+   "pos": "cụm từ",
+   "ipa": "/brɪŋ ˈpiːpl təˈɡeðər/",
+   "vi": "gắn kết mọi người",
+   "line": 22,
+   "ex": "There's nothing like a funeral or a marriage to bring people together.",
+   "exvi": "Không gì gắn kết mọi người bằng một đám tang hay một đám cưới."
+  },
+  {
+   "w": "remain active",
+   "pos": "cụm từ",
+   "ipa": "/rɪˈmeɪn ˈæktɪv/",
+   "vi": "luôn năng động",
+   "line": 11,
+   "ex": "She remained active for her whole life. She didn't look a day over 75.",
+   "exvi": "Bà luôn năng động suốt cả cuộc đời. Trông bà không hề quá 75 tuổi."
+  },
+  {
+   "w": "not look a day over",
+   "pos": "thành ngữ",
+   "ipa": "/nɑːt lʊk ə deɪ ˈoʊvər/",
+   "vi": "trông không quá (tuổi nào đó)",
+   "line": 11,
+   "ex": "She remained active for her whole life. She didn't look a day over 75.",
+   "exvi": "Bà luôn năng động suốt cả cuộc đời. Trông bà không hề quá 75 tuổi."
+  }
+ ],
+ "074": [
+  {
+   "w": "How are things?",
+   "pos": "cụm từ",
+   "ipa": "/haʊ ɑːr θɪŋz/",
+   "vi": "Mọi việc thế nào?",
+   "line": 3,
+   "ex": "Mr. Stewart, how are things?",
+   "exvi": "Ông Stewart, mọi việc thế nào ạ?"
+  },
+  {
+   "w": "sales rep",
+   "pos": "danh từ",
+   "ipa": "/seɪlz rep/",
+   "vi": "đại diện bán hàng",
+   "line": 6,
+   "ex": "That's good. How did your meeting with the sales rep go?",
+   "exvi": "Tốt quá. Cuộc họp của tôi với nhân viên bán hàng thế nào rồi?"
+  },
+  {
+   "w": "reasonable",
+   "pos": "tính từ",
+   "ipa": "/ˈriːznəbl/",
+   "vi": "hợp lý, phải chăng",
+   "line": 7,
+   "ex": "Very good. His prices for many things were quite reasonable.",
+   "exvi": "Rất tốt. Giá của anh ta cho nhiều mặt hàng khá hợp lý."
+  },
+  {
+   "w": "stock up on",
+   "pos": "cụm động từ",
+   "ipa": "/stɑːk ʌp ɑːn/",
+   "vi": "tích trữ, mua dự trữ",
+   "line": 8,
+   "ex": "So he stocked up on office supplies. Like what?",
+   "exvi": "Vậy là anh ấy đã mua dự trữ văn phòng phẩm. Những gì vậy?"
+  },
+  {
+   "w": "office supplies",
+   "pos": "danh từ",
+   "ipa": "/ˈɑːfɪs səˈplaɪz/",
+   "vi": "văn phòng phẩm",
+   "line": 8,
+   "ex": "So he stocked up on office supplies. Like what?",
+   "exvi": "Vậy là anh ấy đã mua dự trữ văn phòng phẩm. Những gì vậy?"
+  },
+  {
+   "w": "paperclip",
+   "pos": "danh từ",
+   "ipa": "/ˈpeɪpərklɪp/",
+   "vi": "kẹp giấy",
+   "line": 9,
+   "ex": "You know, paperclips, staples, A4 paper, glue, those sort of things.",
+   "exvi": "Bạn biết đấy, kẹp giấy, ghim bấm, giấy A4, keo dán, những thứ như vậy."
+  },
+  {
+   "w": "staple",
+   "pos": "danh từ",
+   "ipa": "/ˈsteɪpl/",
+   "vi": "kim bấm",
+   "line": 9,
+   "ex": "You know, paperclips, staples, A4 paper, glue, those sort of things.",
+   "exvi": "Bạn biết đấy, kẹp giấy, ghim bấm, giấy A4, keo dán, những thứ như vậy."
+  },
+  {
+   "w": "logo",
+   "pos": "danh từ",
+   "ipa": "/ˈloʊɡoʊ/",
+   "vi": "biểu tượng, logo",
+   "line": 10,
+   "ex": "Okay, good, good. And, pants with our company logo too.",
+   "exvi": "Được rồi, tốt, tốt. Và cả quần áo có logo công ty của chúng ta nữa."
+  },
+  {
+   "w": "hold down the fort",
+   "pos": "thành ngữ",
+   "ipa": "/hoʊld daʊn ðə fɔːrt/",
+   "vi": "trông coi mọi việc, giữ vững vị trí",
+   "line": 30,
+   "ex": "No, we're holding down the fort here for you.",
+   "exvi": "Không, chúng tôi vẫn trông coi mọi việc ở đây cho ông."
+  },
+  {
+   "w": "transfer",
+   "pos": "động từ",
+   "ipa": "/trænsˈfɜːr/",
+   "vi": "chuyển (cuộc gọi)",
+   "line": 15,
+   "ex": "Could you transfer me to him?",
+   "exvi": "Bạn chuyển máy cho anh ấy được không?"
+  },
+  {
+   "w": "pass someone along to",
+   "pos": "cụm động từ",
+   "ipa": "/pæs ˈsʌmwʌn əˈlɔːŋ tuː/",
+   "vi": "chuyển máy cho ai",
+   "line": 24,
+   "ex": "Pass me along to James now, please.",
+   "exvi": "Giờ làm ơn chuyển máy cho James nhé."
+  },
+  {
+   "w": "flight",
+   "pos": "danh từ",
+   "ipa": "/flaɪt/",
+   "vi": "chuyến bay",
+   "line": 20,
+   "ex": "I'll be arriving tomorrow at 1.30 in the afternoon on United Airlines Flight 106.",
+   "exvi": "Ngày mai tôi sẽ đến lúc 1 giờ 30 chiều trên chuyến bay United Airlines số hiệu 106."
+  }
+ ],
+ "075": [
+  {
+   "w": "proposition",
+   "pos": "danh từ",
+   "ipa": "/ˌprɑːpəˈzɪʃn/",
+   "vi": "lời đề nghị, đề xuất",
+   "line": 8,
+   "ex": "Well, they made an interesting proposition.",
+   "exvi": "Ừm, họ đưa ra một đề nghị thú vị."
+  },
+  {
+   "w": "summarize",
+   "pos": "động từ",
+   "ipa": "/ˈsʌməraɪz/",
+   "vi": "tóm tắt",
+   "line": 9,
+   "ex": "Summarize for me. Give me the quick version.",
+   "exvi": "Tóm tắt cho tôi đi. Nói ngắn gọn thôi."
+  },
+  {
+   "w": "in a nutshell",
+   "pos": "thành ngữ",
+   "ipa": "/ɪn ə ˈnʌtʃel/",
+   "vi": "nói ngắn gọn, tóm lại",
+   "line": 10,
+   "ex": "Well, in a nutshell, they've matched Floyd's loan of 1.5 million.",
+   "exvi": "Nói tóm lại, họ đã đưa ra khoản vay 1,5 triệu giống như của Floyd."
+  },
+  {
+   "w": "match",
+   "pos": "động từ",
+   "ipa": "/mætʃ/",
+   "vi": "bằng với, sánh ngang",
+   "line": 10,
+   "ex": "Well, in a nutshell, they've matched Floyd's loan of 1.5 million.",
+   "exvi": "Nói tóm lại, họ đã đưa ra khoản vay 1,5 triệu giống như của Floyd."
+  },
+  {
+   "w": "loan",
+   "pos": "danh từ",
+   "ipa": "/loʊn/",
+   "vi": "khoản vay",
+   "line": 10,
+   "ex": "Well, in a nutshell, they've matched Floyd's loan of 1.5 million.",
+   "exvi": "Nói tóm lại, họ đã đưa ra khoản vay 1,5 triệu giống như của Floyd."
+  },
+  {
+   "w": "interest rate",
+   "pos": "danh từ",
+   "ipa": "/ˈɪntrəst reɪt/",
+   "vi": "lãi suất",
+   "line": 11,
+   "ex": "but with a minimal 1% interest rate.",
+   "exvi": "nhưng với lãi suất tối thiểu chỉ 1%."
+  },
+  {
+   "w": "too good to be true",
+   "pos": "thành ngữ",
+   "ipa": "/tuː ɡʊd tə bi truː/",
+   "vi": "tốt quá hóa không thật",
+   "line": 12,
+   "ex": "My goodness, that's too good to be true.",
+   "exvi": "Trời ơi, tốt đến mức khó tin."
+  },
+  {
+   "w": "What's the catch?",
+   "pos": "thành ngữ",
+   "ipa": "/wʌts ðə kætʃ/",
+   "vi": "Có điều kiện gì ngầm không?",
+   "line": 13,
+   "ex": "What's the catch?",
+   "exvi": "Vậy điều kiện kèm theo là gì?"
+  },
+  {
+   "w": "ownership",
+   "pos": "danh từ",
+   "ipa": "/ˈoʊnərʃɪp/",
+   "vi": "quyền sở hữu",
+   "line": 14,
+   "ex": "The bank wants 10% ownership",
+   "exvi": "Ngân hàng muốn sở hữu 10%"
+  },
+  {
+   "w": "set up",
+   "pos": "cụm động từ",
+   "ipa": "/set ʌp/",
+   "vi": "thành lập, xây dựng",
+   "line": 25,
+   "ex": "It's incredible that we didn't think of setting up the factory in China earlier.",
+   "exvi": "Thật khó tin là chúng ta không nghĩ đến việc đặt nhà máy ở Trung Quốc sớm hơn."
+  },
+  {
+   "w": "a fraction of",
+   "pos": "cụm từ",
+   "ipa": "/ə ˈfrækʃn əv/",
+   "vi": "một phần nhỏ của",
+   "line": 19,
+   "ex": "China would be a fraction of the cost of setting one up here.",
+   "exvi": "ở Trung Quốc chỉ bằng một phần nhỏ chi phí xây dựng ở đây."
+  },
+  {
+   "w": "obvious",
+   "pos": "tính từ",
+   "ipa": "/ˈɑːbviəs/",
+   "vi": "hiển nhiên, rõ ràng",
+   "line": 26,
+   "ex": "It seems so obvious now.",
+   "exvi": "Giờ thì thấy nó quá hiển nhiên."
+  }
+ ],
+ "076": [
+  {
+   "w": "graduate",
+   "pos": "động từ",
+   "ipa": "/ˈɡrædʒueɪt/",
+   "vi": "tốt nghiệp",
+   "line": 8,
+   "ex": "I've just graduated from university.",
+   "exvi": "Tôi vừa tốt nghiệp đại học."
+  },
+  {
+   "w": "excited",
+   "pos": "tính từ",
+   "ipa": "/ɪkˈsaɪtɪd/",
+   "vi": "hào hứng, phấn khích",
+   "line": 1,
+   "ex": "I'm very excited. I've just graduated from university.",
+   "exvi": "Tôi rất háo hức. Tôi vừa tốt nghiệp đại học."
+  },
+  {
+   "w": "can't wait",
+   "pos": "cụm từ",
+   "ipa": "/kænt weɪt/",
+   "vi": "nóng lòng chờ đợi",
+   "line": 2,
+   "ex": "I can't wait to start working and meet new friends.",
+   "exvi": "Tôi nóng lòng muốn bắt đầu làm việc và gặp những người bạn mới."
+  },
+  {
+   "w": "interview",
+   "pos": "danh từ",
+   "ipa": "/ˈɪntərvjuː/",
+   "vi": "buổi phỏng vấn",
+   "line": 6,
+   "ex": "Do you want to know how I got it? It all started with an interview.",
+   "exvi": "Bạn có muốn biết tôi có được nó như thế nào không? Mọi chuyện bắt đầu từ một buổi phỏng vấn."
+  },
+  {
+   "w": "lift",
+   "pos": "danh từ",
+   "ipa": "/lɪft/",
+   "vi": "thang máy (Anh)",
+   "line": 16,
+   "ex": "Okay, just take the lift to the fifth floor.",
+   "exvi": "Được rồi, bạn cứ đi thang máy lên tầng năm nhé."
+  },
+  {
+   "w": "faculty",
+   "pos": "danh từ",
+   "ipa": "/ˈfæklti/",
+   "vi": "khoa (ở đại học)",
+   "line": 31,
+   "ex": "What faculty were you in?",
+   "exvi": "Bạn học khoa nào?"
+  },
+  {
+   "w": "opportunity",
+   "pos": "danh từ",
+   "ipa": "/ˌɑːpərˈtuːnəti/",
+   "vi": "cơ hội",
+   "line": 28,
+   "ex": "Thank you. I'm very glad for this opportunity.",
+   "exvi": "Cảm ơn ông. Tôi rất biết ơn vì có cơ hội này."
+  },
+  {
+   "w": "resume",
+   "pos": "danh từ",
+   "ipa": "/ˈrezəmeɪ/",
+   "vi": "sơ yếu lý lịch, CV",
+   "line": 42,
+   "ex": "Would you like to see my resume?",
+   "exvi": "Ông có muốn xem sơ yếu lý lịch của tôi không?"
+  },
+  {
+   "w": "challenge",
+   "pos": "danh từ",
+   "ipa": "/ˈtʃælɪndʒ/",
+   "vi": "thử thách",
+   "line": 49,
+   "ex": "Because I was looking for more of a challenge.",
+   "exvi": "Vì tôi muốn tìm một công việc thử thách hơn."
+  },
+  {
+   "w": "secretary",
+   "pos": "danh từ",
+   "ipa": "/ˈsekrəteri/",
+   "vi": "thư ký",
+   "line": 52,
+   "ex": "Well, I am looking for a new secretary.",
+   "exvi": "Ừm, tôi đang tìm một thư ký mới."
+  },
+  {
+   "w": "work hard",
+   "pos": "cụm từ",
+   "ipa": "/wɜːrk hɑːrd/",
+   "vi": "làm việc chăm chỉ",
+   "line": 53,
+   "ex": "If you give me this job, I will work very hard.",
+   "exvi": "Nếu ông giao công việc này cho tôi, tôi sẽ làm việc rất chăm chỉ."
+  },
+  {
+   "w": "as soon as possible",
+   "pos": "cụm từ",
+   "ipa": "/æz suːn æz ˈpɑːsəbl/",
+   "vi": "càng sớm càng tốt",
+   "line": 34,
+   "ex": "I did enjoy studying, but I wanted to start work as soon as possible.",
+   "exvi": "Tôi thích học, nhưng tôi muốn bắt đầu đi làm càng sớm càng tốt."
+  }
+ ],
+ "077": [
+  {
+   "w": "job description",
+   "pos": "danh từ",
+   "ipa": "/dʒɑːb dɪˈskrɪpʃn/",
+   "vi": "bản mô tả công việc",
+   "line": 1,
+   "ex": "So as you can see, I was very excited. After that, we talked about my job description.",
+   "exvi": "Như bạn thấy đấy, tôi đã rất háo hức. Sau đó, chúng tôi nói về mô tả công việc của tôi."
+  },
+  {
+   "w": "strength",
+   "pos": "danh từ",
+   "ipa": "/streŋkθ/",
+   "vi": "điểm mạnh",
+   "line": 5,
+   "ex": "What do you think are your strengths?",
+   "exvi": "Bạn nghĩ điểm mạnh của bạn là gì?"
+  },
+  {
+   "w": "patience",
+   "pos": "danh từ",
+   "ipa": "/ˈpeɪʃns/",
+   "vi": "sự kiên nhẫn",
+   "line": 6,
+   "ex": "I have good patience and English language skills.",
+   "exvi": "Tôi có tính kiên nhẫn và kỹ năng tiếng Anh tốt."
+  },
+  {
+   "w": "computer literate",
+   "pos": "tính từ",
+   "ipa": "/kəmˈpjuːtər ˈlɪtərət/",
+   "vi": "biết sử dụng máy tính",
+   "line": 7,
+   "ex": "Are you computer literate?",
+   "exvi": "Bạn có biết dùng máy tính không?"
+  },
+  {
+   "w": "words per minute",
+   "pos": "cụm từ",
+   "ipa": "/wɜːrdz pɜːr ˈmɪnɪt/",
+   "vi": "từ mỗi phút",
+   "line": 10,
+   "ex": "Yes, 50 words per minute.",
+   "exvi": "Có, 50 từ một phút."
+  },
+  {
+   "w": "be familiar with",
+   "pos": "cụm từ",
+   "ipa": "/bi fəˈmɪliər wɪð/",
+   "vi": "quen thuộc với, rành về",
+   "line": 11,
+   "ex": "Are you familiar with the Internet?",
+   "exvi": "Bạn có quen với Internet không?"
+  },
+  {
+   "w": "surf",
+   "pos": "động từ",
+   "ipa": "/sɜːrf/",
+   "vi": "lướt (web)",
+   "line": 13,
+   "ex": "I like surfing in my free time.",
+   "exvi": "Tôi thích lướt web lúc rảnh."
+  },
+  {
+   "w": "mind",
+   "pos": "động từ",
+   "ipa": "/maɪnd/",
+   "vi": "phiền, ngại",
+   "line": 26,
+   "ex": "Do you mind working on weekends?",
+   "exvi": "Bạn có phiền khi làm việc vào cuối tuần không?"
+  },
+  {
+   "w": "disappoint",
+   "pos": "động từ",
+   "ipa": "/ˌdɪsəˈpɔɪnt/",
+   "vi": "làm thất vọng",
+   "line": 37,
+   "ex": "Thank you very much for this opportunity. I will not disappoint you.",
+   "exvi": "Cảm ơn ông rất nhiều vì cơ hội này. Tôi sẽ không làm ông thất vọng."
+  },
+  {
+   "w": "hardworking",
+   "pos": "tính từ",
+   "ipa": "/ˌhɑːrdˈwɜːrkɪŋ/",
+   "vi": "chăm chỉ",
+   "line": 38,
+   "ex": "Good, because I like hardworking people.",
+   "exvi": "Tốt, vì tôi thích những người chăm chỉ."
+  },
+  {
+   "w": "congratulations",
+   "pos": "danh từ",
+   "ipa": "/kənˌɡrætʃuˈleɪʃnz/",
+   "vi": "lời chúc mừng",
+   "line": 36,
+   "ex": "Okay, so we'll see you next Monday at 9am. Congratulations!",
+   "exvi": "Được rồi, vậy hẹn gặp bạn vào thứ Hai tuần sau lúc 9 giờ sáng. Chúc mừng bạn!"
+  },
+  {
+   "w": "get ready",
+   "pos": "cụm động từ",
+   "ipa": "/ɡet ˈredi/",
+   "vi": "chuẩn bị sẵn sàng",
+   "line": 41,
+   "ex": "I should get ready now, otherwise I'll be late. It would be really bad if I was late",
+   "exvi": "Giờ tôi nên chuẩn bị, nếu không tôi sẽ bị muộn. Sẽ rất tệ nếu tôi đến muộn"
+  }
+ ],
+ "078": [
+  {
+   "w": "settle in",
+   "pos": "cụm động từ",
+   "ipa": "/ˈsetl ɪn/",
+   "vi": "làm quen, ổn định chỗ mới",
+   "line": 6,
+   "ex": "So, Jane, how are you settling in?",
+   "exvi": "Vậy Jane, bạn thích nghi thế nào rồi?"
+  },
+  {
+   "w": "show someone around",
+   "pos": "cụm động từ",
+   "ipa": "/ʃoʊ ˈsʌmwʌn əˈraʊnd/",
+   "vi": "dẫn ai đi tham quan",
+   "line": 11,
+   "ex": "Will she also show me around the office?",
+   "exvi": "Cô ấy cũng sẽ dẫn tôi đi tham quan văn phòng chứ?"
+  },
+  {
+   "w": "stationery",
+   "pos": "danh từ",
+   "ipa": "/ˈsteɪʃəneri/",
+   "vi": "văn phòng phẩm",
+   "line": 9,
+   "ex": "No, not yet. I need to go to the stationary department.",
+   "exvi": "Chưa ạ. Tôi cần đến phòng văn phòng phẩm."
+  },
+  {
+   "w": "contract",
+   "pos": "danh từ",
+   "ipa": "/ˈkɑːntrækt/",
+   "vi": "hợp đồng",
+   "line": 20,
+   "ex": "Have you read and signed your contract yet?",
+   "exvi": "Bạn đã đọc và ký hợp đồng chưa?"
+  },
+  {
+   "w": "terms and conditions",
+   "pos": "cụm từ",
+   "ipa": "/tɜːrmz ənd kənˈdɪʃnz/",
+   "vi": "điều khoản và điều kiện",
+   "line": 22,
+   "ex": "Do you understand the terms and conditions?",
+   "exvi": "Bạn có hiểu các điều khoản và điều kiện không?"
+  },
+  {
+   "w": "probation period",
+   "pos": "danh từ",
+   "ipa": "/proʊˈbeɪʃn ˈpɪriəd/",
+   "vi": "thời gian thử việc",
+   "line": 25,
+   "ex": "Okay. How long does the probation period last?",
+   "exvi": "Vâng. Thời gian thử việc kéo dài bao lâu ạ?"
+  },
+  {
+   "w": "review",
+   "pos": "động từ",
+   "ipa": "/rɪˈvjuː/",
+   "vi": "xem xét, đánh giá",
+   "line": 28,
+   "ex": "What happens is that I will review your performance.",
+   "exvi": "Sau đó tôi sẽ đánh giá hiệu quả làm việc của bạn."
+  },
+  {
+   "w": "punctuality",
+   "pos": "danh từ",
+   "ipa": "/ˌpʌŋktʃuˈæləti/",
+   "vi": "sự đúng giờ",
+   "line": 38,
+   "ex": "Yes, I will look at your punctuality, work performance and your relations with me.",
+   "exvi": "Được, tôi sẽ xem xét tính đúng giờ, hiệu quả công việc và mối quan hệ của bạn với tôi."
+  },
+  {
+   "w": "evaluate",
+   "pos": "động từ",
+   "ipa": "/ɪˈvæljueɪt/",
+   "vi": "đánh giá",
+   "line": 41,
+   "ex": "Every year, I will evaluate your performance.",
+   "exvi": "Mỗi năm, tôi sẽ đánh giá hiệu quả làm việc của bạn."
+  },
+  {
+   "w": "deserve",
+   "pos": "động từ",
+   "ipa": "/dɪˈzɜːrv/",
+   "vi": "xứng đáng",
+   "line": 43,
+   "ex": "Then, I will decide whether or not you deserve a pay raise.",
+   "exvi": "Sau đó, tôi sẽ quyết định bạn có xứng đáng được tăng lương hay không."
+  },
+  {
+   "w": "pay raise",
+   "pos": "danh từ",
+   "ipa": "/peɪ reɪz/",
+   "vi": "tăng lương",
+   "line": 43,
+   "ex": "Then, I will decide whether or not you deserve a pay raise.",
+   "exvi": "Sau đó, tôi sẽ quyết định bạn có xứng đáng được tăng lương hay không."
+  },
+  {
+   "w": "medical insurance",
+   "pos": "danh từ",
+   "ipa": "/ˈmedɪkl ɪnˈʃʊrəns/",
+   "vi": "bảo hiểm y tế",
+   "line": 44,
+   "ex": "Does the company also provide medical insurance?",
+   "exvi": "Công ty có cung cấp bảo hiểm y tế không ạ?"
+  }
+ ],
+ "079": [
+  {
+   "w": "office tour",
+   "pos": "danh từ",
+   "ipa": "/ˈɑːfɪs tʊr/",
+   "vi": "chuyến tham quan văn phòng",
+   "line": 0,
+   "ex": "So Jane, are you ready to go on an office tour?",
+   "exvi": "Vậy Jane, bạn sẵn sàng đi tham quan văn phòng chưa?"
+  },
+  {
+   "w": "can't wait",
+   "pos": "cụm từ",
+   "ipa": "/kænt weɪt/",
+   "vi": "nóng lòng chờ đợi",
+   "line": 1,
+   "ex": "Oh yes, I can't wait.",
+   "exvi": "Ồ vâng, tôi nóng lòng lắm."
+  },
+  {
+   "w": "marketing",
+   "pos": "danh từ",
+   "ipa": "/ˈmɑːrkɪtɪŋ/",
+   "vi": "tiếp thị",
+   "line": 4,
+   "ex": "These people all work on marketing.",
+   "exvi": "Những người này đều làm về marketing."
+  },
+  {
+   "w": "Oh, I see.",
+   "pos": "cụm từ",
+   "ipa": "/oʊ aɪ siː/",
+   "vi": "Ồ, tôi hiểu rồi.",
+   "line": 5,
+   "ex": "Oh, I see.",
+   "exvi": "Ồ, tôi hiểu."
+  },
+  {
+   "w": "Nice to meet you.",
+   "pos": "cụm từ",
+   "ipa": "/naɪs tə miːt juː/",
+   "vi": "Rất vui được gặp bạn.",
+   "line": 7,
+   "ex": "Hello, Joe. Nice to meet you.",
+   "exvi": "Xin chào Joe. Rất vui được gặp anh."
+  },
+  {
+   "w": "new secretary",
+   "pos": "danh từ",
+   "ipa": "/nuː ˈsekrəteri/",
+   "vi": "thư ký mới",
+   "line": 8,
+   "ex": "Meet James. This is David's new secretary.",
+   "exvi": "Đây là James. Đây là thư ký mới của David."
+  },
+  {
+   "w": "What do you do?",
+   "pos": "cụm từ",
+   "ipa": "/wʌt duː juː duː/",
+   "vi": "Bạn làm nghề gì?",
+   "line": 10,
+   "ex": "What do you do, Joe?",
+   "exvi": "Anh làm công việc gì vậy, Joe?"
+  },
+  {
+   "w": "delivery manager",
+   "pos": "danh từ",
+   "ipa": "/dɪˈlɪvəri ˈmænɪdʒər/",
+   "vi": "quản lý giao hàng",
+   "line": 11,
+   "ex": "I'm a delivery manager.",
+   "exvi": "Tôi là quản lý giao hàng."
+  },
+  {
+   "w": "last",
+   "pos": "động từ",
+   "ipa": "/læst/",
+   "vi": "trụ lại, kéo dài",
+   "ex": "I hope this job will last for many years.",
+   "exvi": "Tôi hy vọng công việc này sẽ kéo dài nhiều năm."
+  },
+  {
+   "w": "be only joking",
+   "pos": "cụm từ",
+   "ipa": "/bi ˈoʊnli ˈdʒoʊkɪŋ/",
+   "vi": "chỉ đùa thôi",
+   "ex": "Don't be upset, he is only joking.",
+   "exvi": "Đừng buồn, anh ấy chỉ đùa thôi."
+  }
+ ],
+ "080": [
+  {
+   "w": "schedule",
+   "pos": "động từ",
+   "ipa": "/ˈskedʒuːl/",
+   "vi": "lên lịch, sắp xếp",
+   "line": 20,
+   "ex": "Would you like me to schedule a meeting with him?",
+   "exvi": "Ông có muốn tôi sắp xếp một cuộc họp với ông ấy không?"
+  },
+  {
+   "w": "straight away",
+   "pos": "trạng từ",
+   "ipa": "/streɪt əˈweɪ/",
+   "vi": "ngay lập tức",
+   "line": 19,
+   "ex": "Certainly I will. Straight away.",
+   "exvi": "Dĩ nhiên, tôi sẽ gọi ngay."
+  },
+  {
+   "w": "pricing strategy",
+   "pos": "danh từ",
+   "ipa": "/ˈpraɪsɪŋ ˈstrætədʒi/",
+   "vi": "chiến lược giá",
+   "line": 13,
+   "ex": "It is about our new pricing strategy.",
+   "exvi": "Về chiến lược giá mới của chúng ta."
+  },
+  {
+   "w": "hold the line",
+   "pos": "cụm động từ",
+   "ipa": "/hoʊld ðə laɪn/",
+   "vi": "giữ máy",
+   "line": 17,
+   "ex": "Hold the line, please. Thank you.",
+   "exvi": "Xin vui lòng giữ máy. Cảm ơn."
+  },
+  {
+   "w": "Who is calling?",
+   "pos": "cụm từ",
+   "ipa": "/huː ɪz ˈkɔːlɪŋ/",
+   "vi": "Ai đang gọi đấy ạ?",
+   "line": 15,
+   "ex": "Certainly. Who is calling, please?",
+   "exvi": "Dĩ nhiên. Xin cho biết ai đang gọi ạ?"
+  },
+  {
+   "w": "expect",
+   "pos": "động từ",
+   "ipa": "/ɪkˈspekt/",
+   "vi": "mong đợi, chờ",
+   "line": 26,
+   "ex": "Oh yes, I was expecting your call.",
+   "exvi": "Ồ vâng, tôi đang chờ cuộc gọi của bạn."
+  },
+  {
+   "w": "diary",
+   "pos": "danh từ",
+   "ipa": "/ˈdaɪəri/",
+   "vi": "sổ lịch hẹn, nhật ký",
+   "line": 38,
+   "ex": "All right. Let me check Mr. Johnson's diary first.",
+   "exvi": "Được rồi. Để tôi xem lịch của ông Johnson trước."
+  },
+  {
+   "w": "be free",
+   "pos": "cụm từ",
+   "ipa": "/bi friː/",
+   "vi": "rảnh, có thời gian",
+   "line": 36,
+   "ex": "And what time would he be free?",
+   "exvi": "Và mấy giờ ông ấy rảnh?"
+  },
+  {
+   "w": "be set up",
+   "pos": "cụm động từ",
+   "ipa": "/bi set ʌp/",
+   "vi": "được sắp xếp xong",
+   "line": 43,
+   "ex": "Is everything set up?",
+   "exvi": "Mọi thứ đã được sắp xếp xong chưa?"
+  },
+  {
+   "w": "take notes",
+   "pos": "cụm từ",
+   "ipa": "/teɪk noʊts/",
+   "vi": "ghi chép",
+   "line": 47,
+   "ex": "Good. I need you to take notes at the meeting, okay?",
+   "exvi": "Tốt. Tôi cần bạn ghi chép trong cuộc họp, được không?"
+  },
+  {
+   "w": "get someone's name",
+   "pos": "cụm từ",
+   "ipa": "/ɡet ˈsʌmwʌnz neɪm/",
+   "vi": "nghe được tên ai",
+   "line": 29,
+   "ex": "I didn't get your name.",
+   "exvi": "Tôi chưa nghe rõ tên bạn."
+  },
+  {
+   "w": "memory",
+   "pos": "danh từ",
+   "ipa": "/ˈmeməri/",
+   "vi": "trí nhớ",
+   "line": 32,
+   "ex": "Yes, you have a good memory.",
+   "exvi": "Vâng, bạn nhớ giỏi thật."
+  }
+ ],
+ "081": [
+  {
+   "w": "speak with",
+   "pos": "cụm động từ",
+   "ipa": "/spiːk wɪð/",
+   "vi": "nói chuyện với",
+   "line": 5,
+   "ex": "I'd like to speak with Mr. Smith, please.",
+   "exvi": "Làm ơn cho tôi gặp ông Smith."
+  },
+  {
+   "w": "department",
+   "pos": "danh từ",
+   "ipa": "/dɪˈpɑːrtmənt/",
+   "vi": "phòng ban, bộ phận",
+   "line": 3,
+   "ex": "Hello, is that the sales and marketing department?",
+   "exvi": "Xin chào, đây có phải phòng bán hàng và marketing không?"
+  },
+  {
+   "w": "hold the line",
+   "pos": "cụm động từ",
+   "ipa": "/hoʊld ðə laɪn/",
+   "vi": "giữ máy",
+   "line": 8,
+   "ex": "Okay, Ms. Anderson. Would you mind holding the line a moment?",
+   "exvi": "Vâng, thưa bà Anderson. Bà vui lòng giữ máy một lát được không ạ?"
+  },
+  {
+   "w": "call back",
+   "pos": "cụm động từ",
+   "ipa": "/kɔːl bæk/",
+   "vi": "gọi lại",
+   "line": 21,
+   "ex": "I see. Can you ask him to call me back, please?",
+   "exvi": "Tôi hiểu. Bạn nhờ ông ấy gọi lại cho tôi được không?"
+  },
+  {
+   "w": "I'm afraid...",
+   "pos": "cụm từ",
+   "ipa": "/aɪm əˈfreɪd/",
+   "vi": "Tôi e rằng...",
+   "line": 20,
+   "ex": "I'm afraid Mr. Smith is too busy right now to take your call.",
+   "exvi": "Tôi e là ông Smith đang quá bận nên không nghe điện thoại của bà được."
+  },
+  {
+   "w": "in a meeting",
+   "pos": "cụm từ",
+   "ipa": "/ɪn ə ˈmiːtɪŋ/",
+   "vi": "đang họp",
+   "line": 40,
+   "ex": "I'm sorry. Mr. Smith is in a meeting right now.",
+   "exvi": "Tôi xin lỗi. Ông Smith đang họp."
+  },
+  {
+   "w": "take a message",
+   "pos": "cụm từ",
+   "ipa": "/teɪk ə ˈmesɪdʒ/",
+   "vi": "ghi lại lời nhắn",
+   "ex": "Can I take a message for him?",
+   "exvi": "Tôi ghi lại lời nhắn giúp anh ấy được không?"
+  },
+  {
+   "w": "leave a message",
+   "pos": "cụm từ",
+   "ipa": "/liːv ə ˈmesɪdʒ/",
+   "vi": "để lại lời nhắn",
+   "ex": "Would you like to leave a message?",
+   "exvi": "Bạn có muốn để lại lời nhắn không?"
+  },
+  {
+   "w": "as soon as",
+   "pos": "cụm từ",
+   "ipa": "/æz suːn æz/",
+   "vi": "ngay khi",
+   "line": 48,
+   "ex": "Okay, I'll tell him as soon as he finishes his meeting.",
+   "exvi": "Được rồi, tôi sẽ báo với ông ấy ngay khi ông ấy họp xong."
+  },
+  {
+   "w": "Here you go.",
+   "pos": "cụm từ",
+   "ipa": "/hɪr juː ɡoʊ/",
+   "vi": "Của bạn đây.",
+   "line": 27,
+   "ex": "Here you go.",
+   "exvi": "Của ông đây."
+  },
+  {
+   "w": "How can I help you?",
+   "pos": "cụm từ",
+   "ipa": "/haʊ kæn aɪ help juː/",
+   "vi": "Tôi có thể giúp gì cho bạn?",
+   "line": 4,
+   "ex": "Yes, it is. How can I help you?",
+   "exvi": "Vâng, đúng rồi. Tôi có thể giúp gì cho bạn?"
+  },
+  {
+   "w": "important",
+   "pos": "tính từ",
+   "ipa": "/ɪmˈpɔːrtnt/",
+   "vi": "quan trọng",
+   "line": 41,
+   "ex": "Oh, I see. This is an important call, though.",
+   "exvi": "Ồ, tôi hiểu. Nhưng đây là cuộc gọi quan trọng."
+  }
+ ],
+ "082": [
+  {
+   "w": "appointment",
+   "pos": "danh từ",
+   "ipa": "/əˈpɔɪntmənt/",
+   "vi": "cuộc hẹn",
+   "line": 4,
+   "ex": "Do you have an appointment?",
+   "exvi": "Ông có hẹn trước không ạ?"
+  },
+  {
+   "w": "be here to meet",
+   "pos": "cụm từ",
+   "ipa": "/bi hɪr tə miːt/",
+   "vi": "đến đây để gặp",
+   "line": 3,
+   "ex": "Mr. Smith is here to meet Mr. Johnson.",
+   "exvi": "Ông Smith đến gặp ông Johnson."
+  },
+  {
+   "w": "Good to see you.",
+   "pos": "cụm từ",
+   "ipa": "/ɡʊd tə siː juː/",
+   "vi": "Rất vui được gặp bạn.",
+   "line": 11,
+   "ex": "David, good to see you.",
+   "exvi": "David, rất vui được gặp anh."
+  },
+  {
+   "w": "How have you been?",
+   "pos": "cụm từ",
+   "ipa": "/haʊ həv juː bɪn/",
+   "vi": "Dạo này bạn thế nào?",
+   "line": 14,
+   "ex": "How have you been?",
+   "exvi": "Dạo này anh thế nào?"
+  },
+  {
+   "w": "Nice to finally meet you.",
+   "pos": "cụm từ",
+   "ipa": "/naɪs tə ˈfaɪnəli miːt juː/",
+   "vi": "Cuối cùng cũng được gặp bạn.",
+   "line": 17,
+   "ex": "Nice to finally meet you, Mr. Johnson.",
+   "exvi": "Rất vui cuối cùng cũng được gặp ông, ông Johnson."
+  },
+  {
+   "w": "You as well.",
+   "pos": "cụm từ",
+   "ipa": "/juː æz wel/",
+   "vi": "Bạn cũng vậy.",
+   "line": 18,
+   "ex": "You as well. This is my secretary, Lisa.",
+   "exvi": "Tôi cũng vậy. Đây là thư ký của tôi, Lisa."
+  },
+  {
+   "w": "offer",
+   "pos": "động từ",
+   "ipa": "/ˈɔːfər/",
+   "vi": "mời, đề nghị",
+   "line": 21,
+   "ex": "Can I offer anyone some coffee or tea?",
+   "exvi": "Tôi mời mọi người cà phê hoặc trà nhé?"
+  },
+  {
+   "w": "I'll be right back.",
+   "pos": "cụm từ",
+   "ipa": "/aɪl bi raɪt bæk/",
+   "vi": "Tôi quay lại ngay.",
+   "line": 26,
+   "ex": "Okay, I'll be right back.",
+   "exvi": "Được rồi, tôi sẽ quay lại ngay."
+  },
+  {
+   "w": "get down to business",
+   "pos": "thành ngữ",
+   "ipa": "/ɡet daʊn tə ˈbɪznəs/",
+   "vi": "bắt tay vào việc chính",
+   "line": 27,
+   "ex": "So David, should we get down to business?",
+   "exvi": "Vậy David, chúng ta vào việc chính nhé?"
+  },
+  {
+   "w": "Let's get to work.",
+   "pos": "cụm từ",
+   "ipa": "/lets ɡet tə wɜːrk/",
+   "vi": "Bắt đầu làm việc thôi.",
+   "line": 28,
+   "ex": "Yes, let's get to work.",
+   "exvi": "Vâng, bắt tay vào việc thôi."
+  },
+  {
+   "w": "client",
+   "pos": "danh từ",
+   "ipa": "/ˈklaɪənt/",
+   "vi": "khách hàng",
+   "ex": "The client is waiting in the meeting room.",
+   "exvi": "Khách hàng đang đợi ở phòng họp."
+  }
+ ],
+ "083": [
+  {
+   "w": "make a complaint",
+   "pos": "cụm từ",
+   "ipa": "/meɪk ə kəmˈpleɪnt/",
+   "vi": "khiếu nại, phàn nàn",
+   "line": 9,
+   "ex": "I wish to make a complaint.",
+   "exvi": "Tôi muốn khiếu nại."
+  },
+  {
+   "w": "nature of your call",
+   "pos": "cụm từ",
+   "ipa": "/ˈneɪtʃər əv jɔːr kɔːl/",
+   "vi": "nội dung cuộc gọi của bạn",
+   "line": 8,
+   "ex": "Yes, it is. What is the nature of your call?",
+   "exvi": "Vâng, đúng rồi. Ông gọi có việc gì ạ?"
+  },
+  {
+   "w": "pass on",
+   "pos": "cụm động từ",
+   "ipa": "/pæs ɑːn/",
+   "vi": "chuyển lời, chuyển tiếp",
+   "line": 12,
+   "ex": "Yes, sir. I will pass it on to him.",
+   "exvi": "Vâng, thưa ông. Tôi sẽ chuyển lại cho ông ấy."
+  },
+  {
+   "w": "be more specific",
+   "pos": "cụm từ",
+   "ipa": "/bi mɔːr spəˈsɪfɪk/",
+   "vi": "nói cụ thể hơn",
+   "line": 35,
+   "ex": "Could you be more specific please?",
+   "exvi": "Ông nói cụ thể hơn được không ạ?"
+  },
+  {
+   "w": "damaged",
+   "pos": "tính từ",
+   "ipa": "/ˈdæmɪdʒd/",
+   "vi": "bị hư hỏng",
+   "line": 36,
+   "ex": "Yes. When you send me the product, the packaging around it is damaged.",
+   "exvi": "Vâng. Khi các bạn gửi sản phẩm cho tôi, bao bì bên ngoài bị hư hỏng."
+  },
+  {
+   "w": "packaging",
+   "pos": "danh từ",
+   "ipa": "/ˈpækɪdʒɪŋ/",
+   "vi": "bao bì",
+   "line": 36,
+   "ex": "Yes. When you send me the product, the packaging around it is damaged.",
+   "exvi": "Vâng. Khi các bạn gửi sản phẩm cho tôi, bao bì bên ngoài bị hư hỏng."
+  },
+  {
+   "w": "occasionally",
+   "pos": "trạng từ",
+   "ipa": "/əˈkeɪʒnəli/",
+   "vi": "thỉnh thoảng",
+   "line": 42,
+   "ex": "Yes, occasionally the delivery arrives a day late.",
+   "exvi": "Có, thỉnh thoảng hàng giao đến trễ một ngày."
+  },
+  {
+   "w": "delivery",
+   "pos": "danh từ",
+   "ipa": "/dɪˈlɪvəri/",
+   "vi": "việc giao hàng",
+   "line": 42,
+   "ex": "Yes, occasionally the delivery arrives a day late.",
+   "exvi": "Có, thỉnh thoảng hàng giao đến trễ một ngày."
+  },
+  {
+   "w": "alert",
+   "pos": "động từ",
+   "ipa": "/əˈlɜːrt/",
+   "vi": "báo cho biết, cảnh báo",
+   "line": 53,
+   "ex": "Thank you for alerting us to these problems.",
+   "exvi": "Cảm ơn ông đã báo cho chúng tôi biết những vấn đề này."
+  },
+  {
+   "w": "fix",
+   "pos": "động từ",
+   "ipa": "/fɪks/",
+   "vi": "sửa, khắc phục",
+   "line": 54,
+   "ex": "Well, I hope you can fix them for me.",
+   "exvi": "Ừm, tôi hy vọng các bạn có thể khắc phục giúp tôi."
+  },
+  {
+   "w": "improvement",
+   "pos": "danh từ",
+   "ipa": "/ɪmˈpruːvmənt/",
+   "vi": "sự cải thiện",
+   "line": 56,
+   "ex": "That's okay, but I expect to see an improvement soon.",
+   "exvi": "Không sao, nhưng tôi mong sớm thấy sự cải thiện."
+  },
+  {
+   "w": "be sorry to hear that",
+   "pos": "cụm từ",
+   "ipa": "/bi ˈsɑːri tə hɪr ðæt/",
+   "vi": "rất tiếc khi nghe điều đó",
+   "line": 55,
+   "ex": "Yes, I am very sorry to hear that you've had these difficulties.",
+   "exvi": "Vâng, tôi rất tiếc khi nghe ông gặp những khó khăn này."
+  }
+ ],
+ "084": [
+  {
+   "w": "charge",
+   "pos": "động từ",
+   "ipa": "/tʃɑːrdʒ/",
+   "vi": "tính phí, tính giá",
+   "line": 3,
+   "ex": "Well, it's about the new prices that you charge.",
+   "exvi": "Ừm, về mức giá mới mà anh đang tính."
+  },
+  {
+   "w": "competitor analysis",
+   "pos": "danh từ",
+   "ipa": "/kəmˈpetɪtər əˈnæləsɪs/",
+   "vi": "phân tích đối thủ cạnh tranh",
+   "line": 7,
+   "ex": "Lisa, can you show Mr. Smith the competitor analysis that we did?",
+   "exvi": "Lisa, bạn đưa ông Smith xem bản phân tích đối thủ cạnh tranh mà chúng ta đã làm nhé?"
+  },
+  {
+   "w": "competitor",
+   "pos": "danh từ",
+   "ipa": "/kəmˈpetɪtər/",
+   "vi": "đối thủ cạnh tranh",
+   "line": 24,
+   "ex": "There are three reasons why we cost more than our competitors.",
+   "exvi": "Thứ nhất, chúng tôi dùng nhựa chứ không dùng giấy để làm sản phẩm."
+  },
+  {
+   "w": "be willing to",
+   "pos": "cụm từ",
+   "ipa": "/bi ˈwɪlɪŋ tuː/",
+   "vi": "sẵn lòng",
+   "line": 12,
+   "ex": "Well, I'm willing to listen.",
+   "exvi": "Ừm, tôi sẵn lòng nghe."
+  },
+  {
+   "w": "durable",
+   "pos": "tính từ",
+   "ipa": "/ˈdʊrəbl/",
+   "vi": "bền",
+   "ex": "Plastic bags are cheap and durable.",
+   "exvi": "Túi nhựa vừa rẻ vừa bền."
+  },
+  {
+   "w": "hotline",
+   "pos": "danh từ",
+   "ipa": "/ˈhɑːtlaɪn/",
+   "vi": "đường dây nóng",
+   "line": 26,
+   "ex": "Secondly, we have a 24-hour service hotline should there be any problems.",
+   "exvi": "và thứ ba, chúng tôi có chính sách đổi trả trong 30 ngày và hoàn tiền. Mặc cả, nhưng tôi vẫn"
+  },
+  {
+   "w": "refund policy",
+   "pos": "danh từ",
+   "ipa": "/ˈriːfʌnd ˈpɑːləsi/",
+   "vi": "chính sách hoàn tiền",
+   "ex": "We have a 30-day refund policy.",
+   "exvi": "Chúng tôi có chính sách hoàn tiền trong 30 ngày."
+  },
+  {
+   "w": "afford",
+   "pos": "động từ",
+   "ipa": "/əˈfɔːrd/",
+   "vi": "có đủ khả năng chi trả",
+   "line": 40,
+   "ex": "But I can no longer afford it.",
+   "exvi": "Nhưng tôi không còn đủ khả năng chi trả nữa."
+  },
+  {
+   "w": "expenditure",
+   "pos": "danh từ",
+   "ipa": "/ɪkˈspendɪtʃər/",
+   "vi": "chi tiêu, chi phí",
+   "line": 41,
+   "ex": "Look, I have to lower my expenditure.",
+   "exvi": "Nghe này, tôi phải giảm chi tiêu."
+  },
+  {
+   "w": "discount",
+   "pos": "danh từ",
+   "ipa": "/ˈdɪskaʊnt/",
+   "vi": "giảm giá, chiết khấu",
+   "line": 42,
+   "ex": "Okay, I can give you a 7% discount.",
+   "exvi": "Được rồi, tôi có thể giảm giá cho anh 7%."
+  },
+  {
+   "w": "supplier",
+   "pos": "danh từ",
+   "ipa": "/səˈplaɪər/",
+   "vi": "nhà cung cấp",
+   "line": 43,
+   "ex": "Okay, at least I don't have to change suppliers now.",
+   "exvi": "Được rồi, ít nhất bây giờ tôi không phải đổi nhà cung cấp."
+  },
+  {
+   "w": "look forward to",
+   "pos": "cụm động từ",
+   "ipa": "/lʊk ˈfɔːrwərd tuː/",
+   "vi": "mong chờ",
+   "line": 37,
+   "ex": "I'll look forward to receiving them.",
+   "exvi": "Tôi mong nhận được chúng."
+  }
+ ],
+ "085": [
+  {
+   "w": "make sure",
+   "pos": "cụm từ",
+   "ipa": "/meɪk ʃʊr/",
+   "vi": "đảm bảo, nhớ làm",
+   "line": 3,
+   "ex": "Make sure you join the office marketing meeting today at 3 o'clock.",
+   "exvi": "Nhớ tham gia cuộc họp marketing của văn phòng hôm nay lúc 3 giờ nhé."
+  },
+  {
+   "w": "share ideas",
+   "pos": "cụm từ",
+   "ipa": "/ʃer aɪˈdiːəz/",
+   "vi": "chia sẻ ý tưởng",
+   "line": 7,
+   "ex": "And you can share any ideas you might have with the team.",
+   "exvi": "Và bạn có thể chia sẻ với nhóm bất kỳ ý tưởng nào bạn có."
+  },
+  {
+   "w": "agenda",
+   "pos": "danh từ",
+   "ipa": "/əˈdʒendə/",
+   "vi": "chương trình nghị sự",
+   "line": 27,
+   "ex": "So, what's the agenda for today?",
+   "exvi": "Vậy chương trình hôm nay là gì?"
+  },
+  {
+   "w": "customer complaint",
+   "pos": "danh từ",
+   "ipa": "/ˈkʌstəmər kəmˈpleɪnt/",
+   "vi": "khiếu nại của khách hàng",
+   "line": 28,
+   "ex": "Usually we'll discuss customer complaints and then possible solutions.",
+   "exvi": "Thường thì chúng ta sẽ thảo luận về các khiếu nại của khách hàng rồi đến các giải pháp có thể áp dụng."
+  },
+  {
+   "w": "solution",
+   "pos": "danh từ",
+   "ipa": "/səˈluːʃn/",
+   "vi": "giải pháp",
+   "line": 28,
+   "ex": "Usually we'll discuss customer complaints and then possible solutions.",
+   "exvi": "Thường thì chúng ta sẽ thảo luận về các khiếu nại của khách hàng rồi đến các giải pháp có thể áp dụng."
+  },
+  {
+   "w": "report",
+   "pos": "động từ",
+   "ipa": "/rɪˈpɔːrt/",
+   "vi": "báo cáo, trình báo",
+   "line": 30,
+   "ex": "So does anybody have any complaints to report?",
+   "exvi": "Vậy có ai có khiếu nại nào cần báo cáo không?"
+  },
+  {
+   "w": "upset",
+   "pos": "tính từ",
+   "ipa": "/ʌpˈset/",
+   "vi": "bực bội, không hài lòng",
+   "line": 47,
+   "ex": "Well, I did get a call from an upset customer.",
+   "exvi": "Ừm, tôi có nhận một cuộc gọi từ một khách hàng đang bực bội."
+  },
+  {
+   "w": "look into",
+   "pos": "cụm động từ",
+   "ipa": "/lʊk ˈɪntuː/",
+   "vi": "xem xét, điều tra",
+   "line": 42,
+   "ex": "I'll look into the packaging problem.",
+   "exvi": "Tôi sẽ xem xét vấn đề bao bì."
+  },
+  {
+   "w": "improve",
+   "pos": "động từ",
+   "ipa": "/ɪmˈpruːv/",
+   "vi": "cải thiện",
+   "line": 50,
+   "ex": "Jane, do you have any ideas about how we can improve the office?",
+   "exvi": "Jane, bạn có ý tưởng nào để cải thiện văn phòng không?"
+  },
+  {
+   "w": "filing cabinet",
+   "pos": "danh từ",
+   "ipa": "/ˈfaɪlɪŋ ˈkæbɪnət/",
+   "vi": "tủ đựng hồ sơ",
+   "line": 52,
+   "ex": "Well, maybe we could move the filing cabinets.",
+   "exvi": "Ừm, có lẽ chúng ta có thể dời các tủ hồ sơ đi."
+  },
+  {
+   "w": "out of time",
+   "pos": "cụm từ",
+   "ipa": "/aʊt əv taɪm/",
+   "vi": "hết giờ",
+   "line": 54,
+   "ex": "Okay, I think we're out of time for this week.",
+   "exvi": "Được rồi, tôi nghĩ tuần này chúng ta hết thời gian rồi."
+  },
+  {
+   "w": "Don't be shy.",
+   "pos": "cụm từ",
+   "ipa": "/doʊnt bi ʃaɪ/",
+   "vi": "Đừng ngại.",
+   "line": 51,
+   "ex": "Don't be shy. We want to hear your ideas.",
+   "exvi": "Đừng ngại. Chúng tôi muốn nghe ý tưởng của bạn."
+  }
+ ],
+ "086": [
+  {
+   "w": "performance review",
+   "pos": "danh từ",
+   "ipa": "/pərˈfɔːrməns rɪˈvjuː/",
+   "vi": "đánh giá hiệu suất làm việc",
+   "line": 2,
+   "ex": "Yes, Jane, are you ready for your performance review?",
+   "exvi": "Jane, bạn đã sẵn sàng cho buổi đánh giá hiệu quả làm việc chưa?"
+  },
+  {
+   "w": "nervous",
+   "pos": "tính từ",
+   "ipa": "/ˈnɜːrvəs/",
+   "vi": "lo lắng, hồi hộp",
+   "line": 6,
+   "ex": "I'm a little nervous.",
+   "exvi": "Tôi hơi lo."
+  },
+  {
+   "w": "on time",
+   "pos": "cụm từ",
+   "ipa": "/ɑːn taɪm/",
+   "vi": "đúng giờ",
+   "line": 9,
+   "ex": "I see that you're always here on time in the morning.",
+   "exvi": "Tôi thấy bạn lúc nào cũng đến đúng giờ vào buổi sáng."
+  },
+  {
+   "w": "manage to",
+   "pos": "cụm từ",
+   "ipa": "/ˈmænɪdʒ tuː/",
+   "vi": "xoay xở được, làm được",
+   "line": 11,
+   "ex": "And you've managed to handle all the new work.",
+   "exvi": "Và bạn đã xoay xở xử lý được toàn bộ công việc mới."
+  },
+  {
+   "w": "challenge",
+   "pos": "danh từ",
+   "ipa": "/ˈtʃælɪndʒ/",
+   "vi": "thử thách",
+   "line": 12,
+   "ex": "I do like a challenge.",
+   "exvi": "Tôi thích thử thách."
+  },
+  {
+   "w": "responsibility",
+   "pos": "danh từ",
+   "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+   "vi": "trách nhiệm",
+   "line": 13,
+   "ex": "Would you like more responsibility?",
+   "exvi": "Bạn có muốn nhận thêm trách nhiệm không?"
+  },
+  {
+   "w": "difficult customer",
+   "pos": "danh từ",
+   "ipa": "/ˈdɪfɪkəlt ˈkʌstəmər/",
+   "vi": "khách hàng khó tính",
+   "line": 18,
+   "ex": "I've learned how to handle difficult customers.",
+   "exvi": "Tôi đã học được cách xử lý những khách hàng khó tính."
+  },
+  {
+   "w": "salary",
+   "pos": "danh từ",
+   "ipa": "/ˈsæləri/",
+   "vi": "lương",
+   "line": 19,
+   "ex": "Would you like a better salary?",
+   "exvi": "Bạn có muốn mức lương tốt hơn không?"
+  },
+  {
+   "w": "apply for",
+   "pos": "cụm động từ",
+   "ipa": "/əˈplaɪ fɔːr/",
+   "vi": "xin, đăng ký",
+   "line": 31,
+   "ex": "I would like to apply for some holiday time.",
+   "exvi": "Tôi muốn xin nghỉ phép."
+  },
+  {
+   "w": "fill out",
+   "pos": "cụm động từ",
+   "ipa": "/fɪl aʊt/",
+   "vi": "điền (vào mẫu đơn)",
+   "line": 36,
+   "ex": "Maybe. First you need to fill out an application form.",
+   "exvi": "Có thể. Trước tiên bạn cần điền đơn xin nghỉ."
+  },
+  {
+   "w": "hand back",
+   "pos": "cụm động từ",
+   "ipa": "/hænd bæk/",
+   "vi": "đưa lại, nộp lại",
+   "line": 38,
+   "ex": "Hand the form back to me today and you should know within two days.",
+   "exvi": "Nộp lại đơn cho tôi hôm nay và bạn sẽ biết trong vòng hai ngày."
+  },
+  {
+   "w": "holiday",
+   "pos": "danh từ",
+   "ipa": "/ˈhɑːlədeɪ/",
+   "vi": "kỳ nghỉ, ngày nghỉ",
+   "line": 34,
+   "ex": "That means you can have ten days holiday.",
+   "exvi": "Vậy là bạn được nghỉ mười ngày."
+  }
+ ]
+}

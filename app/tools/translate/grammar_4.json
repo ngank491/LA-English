@@ -1,0 +1,1644 @@
+{
+ "045": {
+  "topic": "Quá khứ đơn và hiện tại hoàn thành – nói về học vấn",
+  "level": "Trung cấp",
+  "summary": "Các đoạn hội thoại phỏng vấn xin việc, hỏi và trả lời về trình độ học vấn. Bạn học cách kể bằng cấp, ngành học và lý do chọn ngành.",
+  "points": [
+   {
+    "title": "Quá khứ đơn kể về bằng cấp, thời điểm",
+    "formula": "S + V2/V-ed + in + năm / ago",
+    "explain": "Dùng quá khứ đơn cho việc đã xảy ra và kết thúc tại một thời điểm xác định (in 1994, two months ago). Động từ có quy tắc thêm -ed, bất quy tắc phải học thuộc (take – took, get – got). Dùng giới từ in với năm, with với loại bằng.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "I graduated from Cornell University in 1994 with a B.A. in computer science."
+     },
+     {
+      "line": 11,
+      "en": "Sure. I received a bachelor's degree in history from Houston University in 1990."
+     },
+     {
+      "line": 19,
+      "en": "Well, I just graduated from Kansas State University two months ago with a bachelor's degree in business administration."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Hiện tại hoàn thành: Have you ever…? / I've studied…",
+    "formula": "Have/Has + S + (ever) + V3/V-ed …?",
+    "explain": "Dùng để hỏi về kinh nghiệm tính đến hiện tại, không nói rõ thời điểm. Trả lời Yes, I have. hoặc Yes, I've + V3. Khi có mốc thời gian cụ thể thì quay lại quá khứ đơn.",
+    "examples": [
+     {
+      "line": 7,
+      "en": "Have you ever studied outside of the university?"
+     },
+     {
+      "line": 8,
+      "en": "Yes, I've studied on my own, and I took an evening course at a small computer school."
+     },
+     {
+      "line": 5,
+      "en": "Well, ever since I've been young, I've been interested in computers."
+     }
+    ],
+    "extra": [
+     {
+      "en": "Have you ever worked abroad?",
+      "vi": "Bạn đã bao giờ làm việc ở nước ngoài chưa?"
+     }
+    ]
+   },
+   {
+    "title": "Câu hỏi Why did you + V …?",
+    "formula": "Why + did + S + V nguyên mẫu …?",
+    "explain": "Hỏi lý do của hành động trong quá khứ. Sau did động từ trở về nguyên mẫu. Trả lời bằng so/because hoặc nêu thẳng lý do.",
+    "examples": [
+     {
+      "line": 4,
+      "en": "Why did you choose computer science?"
+     },
+     {
+      "line": 13,
+      "en": "Why did you choose the University of Texas for your master's degree?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Why did you leave school?",
+      "vi": "Tại sao bạn bỏ học?"
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Please tell me about your educational background.",
+    "vi": "Hãy cho tôi biết về học vấn của bạn.",
+    "use": "Mở đầu câu hỏi phỏng vấn lịch sự."
+   },
+   {
+    "en": "I graduated from … in … with a B.A. in …",
+    "vi": "Tôi tốt nghiệp trường … năm … với bằng cử nhân ngành …",
+    "use": "Giới thiệu bằng cấp."
+   },
+   {
+    "en": "How has your education helped with your work?",
+    "vi": "Học vấn giúp ích gì cho công việc của bạn?",
+    "use": "Hỏi về ứng dụng của việc học."
+   },
+   {
+    "en": "It taught me how to solve problems.",
+    "vi": "Nó dạy tôi cách giải quyết vấn đề.",
+    "use": "Nói về điều học được."
+   },
+   {
+    "en": "How was your experience there?",
+    "vi": "Trải nghiệm của bạn ở đó thế nào?",
+    "use": "Hỏi cảm nhận về một nơi học/làm."
+   }
+  ],
+  "mistakes": [
+   "Không dùng “I have graduated in 1994” – có năm cụ thể thì dùng quá khứ đơn: “I graduated in 1994”.",
+   "Nói “graduate university” là sai; đúng là “graduate from university”.",
+   "Sau did không chia quá khứ: “Why did you choose…?”, không nói “Why did you chose…?”."
+  ]
+ },
+ "046": {
+  "topic": "Kể kinh nghiệm làm việc: quá khứ đơn, hiện tại hoàn thành, for/since",
+  "level": "Trung cấp",
+  "summary": "Hội thoại phỏng vấn về công việc trước đây. Bạn học cách kể quá trình làm việc, lý do nghỉ việc và cảm nhận về công ty.",
+  "points": [
+   {
+    "title": "Quá khứ đơn kể công việc đã qua",
+    "formula": "S + V2/V-ed + (for + khoảng thời gian)",
+    "explain": "Dùng quá khứ đơn cho công việc đã kết thúc. For + khoảng thời gian cho biết thời lượng (for four years). Động từ bất quy tắc thường gặp: become – became, leave – left, go – went.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "Sure. While I studied at university, I worked as an intern at Avery Publishing."
+     },
+     {
+      "line": 5,
+      "en": "After I graduated, I worked in the same place full time."
+     },
+     {
+      "line": 35,
+      "en": "The first company that I worked for, MediaWare, went out of business after I was there just one year."
+     },
+     {
+      "line": 36,
+      "en": "I then went to work for Universal Systems for two years and have just been laid off."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Hiện tại hoàn thành với for / until now",
+    "formula": "S + have/has (been) + V3/V-ing + for + khoảng thời gian",
+    "explain": "Dùng khi công việc bắt đầu trong quá khứ và còn kéo dài đến nay (I've been a secretary for ten years now). Dùng been with / been there until now để nói vẫn đang làm.",
+    "examples": [
+     {
+      "line": 16,
+      "en": "Yes. Well, I've been a secretary for ten years now."
+     },
+     {
+      "line": 25,
+      "en": "I've been with Sanwa Bank up until now."
+     },
+     {
+      "line": 34,
+      "en": "Well, I've been working in sales and marketing for three years now."
+     },
+     {
+      "line": 41,
+      "en": "After that, I worked in hospital administration with the Red Cross, and I've been there until now."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Quá khứ đơn + while (đồng thời)",
+    "formula": "While + S + V2 (quá khứ), S + V2",
+    "explain": "While nối hai hành động cùng diễn ra trong quá khứ. Mệnh đề với while nói bối cảnh, mệnh đề chính nói việc đã làm.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "Sure. While I studied at university, I worked as an intern at Avery Publishing."
+     },
+     {
+      "line": 39,
+      "en": "Yes. While I was studying at University, I volunteered at my local hospital."
+     }
+    ],
+    "extra": [
+     {
+      "en": "While I lived in Hanoi, I worked as a waiter.",
+      "vi": "Khi sống ở Hà Nội, tôi làm phục vụ."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Can you tell me about your previous job experience?",
+    "vi": "Bạn có thể kể về kinh nghiệm làm việc trước đây không?",
+    "use": "Câu hỏi phỏng vấn."
+   },
+   {
+    "en": "I worked as an intern at …",
+    "vi": "Tôi từng làm thực tập sinh tại …",
+    "use": "Nói chức danh đã làm."
+   },
+   {
+    "en": "I've been with this company until now.",
+    "vi": "Tôi làm ở công ty này đến giờ.",
+    "use": "Nói vẫn đang làm."
+   },
+   {
+    "en": "I'm looking for more responsibility and flexibility.",
+    "vi": "Tôi đang tìm công việc có nhiều trách nhiệm và linh hoạt hơn.",
+    "use": "Nêu lý do muốn đổi việc."
+   },
+   {
+    "en": "Were you ever promoted?",
+    "vi": "Bạn đã từng được thăng chức chưa?",
+    "use": "Hỏi về thăng tiến."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I work here since 2010”; đúng là “I've worked here since 2010”.",
+   "Nhầm for và since: for + khoảng thời gian (for four years), since + mốc (since 1991).",
+   "Dùng “work as” cho chức danh: “worked as a nurse”, không dùng “work like”."
+  ]
+ },
+ "047": {
+  "topic": "Kỹ năng đặc biệt: can, have, be good at",
+  "level": "Sơ - Trung cấp",
+  "summary": "Các câu hỏi phỏng vấn về kỹ năng. Bạn học cách nói mình biết làm gì, giỏi gì, nói được ngôn ngữ nào.",
+  "points": [
+   {
+    "title": "Can + động từ nguyên mẫu để nói khả năng",
+    "formula": "S + can + V nguyên mẫu",
+    "explain": "Can diễn tả khả năng. Sau can là động từ nguyên mẫu không to, và can không chia theo ngôi. Phủ định là cannot / can't. Hỏi: How fast can you type?",
+    "examples": [
+     {
+      "line": 3,
+      "en": "I can type about 60 words a minute."
+     },
+     {
+      "line": 5,
+      "en": "Well, I speak fluent Mandarin Chinese, and I can read and write it fairly well."
+     },
+     {
+      "line": 7,
+      "en": "Yes, I have a secretarial experience. I can answer phone calls, use a computer, type 60"
+     },
+     {
+      "line": 23,
+      "en": "I can speak German and some Russian."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Be good at / be familiar with + danh từ/V-ing",
+    "formula": "S + be + good at / familiar with + N / V-ing",
+    "explain": "Dùng để nói mình giỏi hoặc quen thuộc với việc gì. Sau giới từ at, with dùng danh từ hoặc V-ing. Pretty good, fairly well là cách nói giảm mức độ.",
+    "examples": [
+     {
+      "line": 1,
+      "en": "Yes, I'm pretty good with computers. I've used Microsoft Office a lot and I know how to troubleshoot problems."
+     },
+     {
+      "line": 15,
+      "en": "I speak some Japanese and I'm good at sales and networking as well"
+     },
+     {
+      "line": 21,
+      "en": "I'm familiar with Microsoft Office and I've worked with Windows NT."
+     },
+     {
+      "line": 31,
+      "en": "Yes, I'm pretty good with computers."
+     }
+    ],
+    "extra": [
+     {
+      "en": "I'm good at solving problems.",
+      "vi": "Tôi giỏi giải quyết vấn đề."
+     }
+    ]
+   },
+   {
+    "title": "Câu hỏi Do you have / Do you speak…?",
+    "formula": "Do + you + have/speak + N …?",
+    "explain": "Hỏi trực tiếp về kỹ năng, ngôn ngữ. Trả lời Yes, I do. hoặc nêu cụ thể: I can speak German and some Russian. Some đứng trước tên ngôn ngữ nghĩa là biết một ít.",
+    "examples": [
+     {
+      "line": 0,
+      "en": "Do you have any special skills that would help you do this job?"
+     },
+     {
+      "line": 20,
+      "en": "Do you have any computer skills?"
+     },
+     {
+      "line": 22,
+      "en": "Do you speak any other languages?"
+     },
+     {
+      "line": 23,
+      "en": "I can speak German and some Russian."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Do you have any special skills?",
+    "vi": "Bạn có kỹ năng đặc biệt nào không?",
+    "use": "Hỏi về kỹ năng."
+   },
+   {
+    "en": "I'm pretty good with computers.",
+    "vi": "Tôi khá giỏi về máy tính.",
+    "use": "Nói về kỹ năng tin học."
+   },
+   {
+    "en": "I can type 60 words a minute.",
+    "vi": "Tôi gõ được 60 từ một phút.",
+    "use": "Nêu tốc độ."
+   },
+   {
+    "en": "I speak fluent Mandarin Chinese.",
+    "vi": "Tôi nói tiếng Trung phổ thông lưu loát.",
+    "use": "Nói về ngoại ngữ."
+   },
+   {
+    "en": "I have good organizational skills.",
+    "vi": "Tôi có kỹ năng tổ chức tốt.",
+    "use": "Nêu điểm mạnh."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I can to type”; sau can dùng V nguyên mẫu: “I can type”.",
+   "Không nói “good in computers”; đúng là “good with computers” hoặc “good at computing”.",
+   "Không thêm s sau can: “She can speak”, không phải “She cans speak”."
+  ]
+ },
+ "048": {
+  "topic": "Công việc lý tưởng: would like, would prefer",
+  "level": "Trung cấp",
+  "summary": "Hội thoại hỏi về công việc và giờ làm việc lý tưởng. Bạn học cách bày tỏ mong muốn lịch sự bằng would like, would prefer.",
+  "points": [
+   {
+    "title": "Would like to + V: nói điều mình muốn",
+    "formula": "S + would (’d) like + to V / N",
+    "explain": "Would like lịch sự hơn want. Dạng rút gọn I'd like. Hỏi: What kind of hours would you like? Phủ định dùng wouldn't like.",
+    "examples": [
+     {
+      "line": 5,
+      "en": "Well, I'd like to improve my secretarial skills."
+     },
+     {
+      "line": 11,
+      "en": "I would like to be a full-time computer programmer."
+     },
+     {
+      "line": 17,
+      "en": "could you describe your ideal job yeah that's a good question I'd like to work"
+     },
+     {
+      "line": 18,
+      "en": "in a challenging job in marketing I would like to work for an international"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Prefer to V / prefer V-ing",
+    "formula": "S + prefer + to V / V-ing (+ to …)",
+    "explain": "Prefer diễn tả điều thích hơn. Có thể dùng would prefer để nói lịch sự và cụ thể. I prefer working with a team, but I also enjoy working individually.",
+    "examples": [
+     {
+      "line": 12,
+      "en": "I prefer working with a team, but I also enjoy working individually."
+     },
+     {
+      "line": 14,
+      "en": "I'm flexible, but I prefer to have the weekends off."
+     },
+     {
+      "line": 24,
+      "en": "manager at an international school. I prefer to work at a place where I can use my French"
+     }
+    ],
+    "extra": [
+     {
+      "en": "I'd prefer to start at nine.",
+      "vi": "Tôi muốn bắt đầu lúc chín giờ hơn."
+     }
+    ]
+   },
+   {
+    "title": "Would you be willing to + V …?",
+    "formula": "Would + S + be willing to + V …?",
+    "explain": "Câu hỏi lịch sự hỏi sự sẵn lòng. Trả lời Yes, that would be fine. hoặc nêu điều kiện. Cấu trúc My ideal job would be… dùng would để nói giả định mong muốn.",
+    "examples": [
+     {
+      "line": 15,
+      "en": "Would you be willing to work one day during the weekend?"
+     },
+     {
+      "line": 16,
+      "en": "Yes, that would be fine."
+     },
+     {
+      "line": 3,
+      "en": "Yes. My ideal job would be challenging, but secure."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Could you describe your ideal job?",
+    "vi": "Bạn có thể mô tả công việc lý tưởng không?",
+    "use": "Câu hỏi phỏng vấn lịch sự."
+   },
+   {
+    "en": "I'd like to work in a challenging job.",
+    "vi": "Tôi muốn làm công việc nhiều thử thách.",
+    "use": "Nêu mong muốn."
+   },
+   {
+    "en": "What kind of hours would you prefer?",
+    "vi": "Bạn muốn làm giờ nào hơn?",
+    "use": "Hỏi về giờ làm."
+   },
+   {
+    "en": "I'm flexible, but I prefer to have weekends off.",
+    "vi": "Tôi linh hoạt, nhưng muốn nghỉ cuối tuần.",
+    "use": "Nêu điều kiện giờ làm."
+   },
+   {
+    "en": "Would you be willing to work weekends?",
+    "vi": "Bạn có sẵn lòng làm cuối tuần không?",
+    "use": "Hỏi sự sẵn lòng."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I would like working”; đúng là “I would like to work”.",
+   "Prefer … to …: “I prefer tea to coffee”, không dùng “than”.",
+   "Không nói “I want you describe”; dùng “Could you describe…?”."
+  ]
+ },
+ "049": {
+  "topic": "Điểm mạnh, điểm yếu: so sánh nhất, quá khứ đơn, depend on",
+  "level": "Trung cấp",
+  "summary": "Các câu hỏi về điểm mạnh và điểm yếu. Bạn học cách mô tả bản thân và đưa ví dụ cụ thể.",
+  "points": [
+   {
+    "title": "So sánh nhất: greatest strength / weakness",
+    "formula": "my + greatest + danh từ + is + N",
+    "explain": "Greatest là dạng so sánh nhất của great. Dùng the hoặc tính từ sở hữu trước nó. Sau is nêu danh từ (persistence, dependability) hoặc V-ing.",
+    "examples": [
+     {
+      "line": 2,
+      "en": "What is your greatest strength?"
+     },
+     {
+      "line": 3,
+      "en": "My greatest strength is persistence. I work really hard and I don't give up easily."
+     },
+     {
+      "line": 12,
+      "en": "I think my greatest strength is my dependability."
+     },
+     {
+      "line": 21,
+      "en": "What's your greatest strength? I think my greatest strength is my creativity."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Quá khứ đơn kể ví dụ thực tế",
+    "formula": "S + V2 …; S + didn't/wouldn't + V",
+    "explain": "Khi đưa ví dụ cho điểm mạnh, dùng quá khứ đơn. Phủ định dùng didn't + V nguyên mẫu, và wouldn't + V để nói không chịu làm gì trong quá khứ.",
+    "examples": [
+     {
+      "line": 5,
+      "en": "Yes. When I was a student, I had problems with a physics class. I didn't give up, though. I got a tutor and studied really hard. Finally, I passed the class with an A."
+     },
+     {
+      "line": 7,
+      "en": "Yes. When I was manager at Charter Insurance, we had a very important quota deadline. I wouldn't stop working till we met the quota."
+     },
+     {
+      "line": 22,
+      "en": "Sometimes my boss would ask my advice on a project because of my creativity."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "You can depend on me to + V",
+    "formula": "depend on + O + to V",
+    "explain": "Cấu trúc nhấn mạnh sự đáng tin cậy. Sau depend phải có giới từ on. To V chỉ việc bạn cam kết làm.",
+    "examples": [
+     {
+      "line": 13,
+      "en": "You can depend on me to be on time."
+     },
+     {
+      "line": 14,
+      "en": "You can depend on me to get my work finished on time."
+     },
+     {
+      "line": 15,
+      "en": "And you can depend on me to be professional."
+     }
+    ],
+    "extra": [
+     {
+      "en": "You can count on me to help.",
+      "vi": "Bạn có thể tin tôi sẽ giúp."
+     }
+    ]
+   },
+   {
+    "title": "Hiện tại hoàn thành: I've only worked … for two years",
+    "formula": "S + have + (only) + V3 + for + thời gian",
+    "explain": "Dùng để nói kinh nghiệm tính đến nay. Only nhấn mạnh là ít. Dùng cho điểm yếu như thiếu kinh nghiệm.",
+    "examples": [
+     {
+      "line": 18,
+      "en": "I've only worked full time for two years now."
+     },
+     {
+      "line": 45,
+      "en": "I've only worked full time for two years now."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What is your greatest strength?",
+    "vi": "Điểm mạnh nhất của bạn là gì?",
+    "use": "Câu hỏi phỏng vấn."
+   },
+   {
+    "en": "My greatest weakness would be …",
+    "vi": "Điểm yếu lớn nhất của tôi có lẽ là …",
+    "use": "Trả lời điểm yếu một cách mềm mỏng."
+   },
+   {
+    "en": "Can you give me an example?",
+    "vi": "Bạn có thể cho tôi một ví dụ không?",
+    "use": "Yêu cầu minh hoạ."
+   },
+   {
+    "en": "I don't give up easily.",
+    "vi": "Tôi không dễ bỏ cuộc.",
+    "use": "Nói về sự kiên trì."
+   },
+   {
+    "en": "I need more experience.",
+    "vi": "Tôi cần thêm kinh nghiệm.",
+    "use": "Nói điểm yếu một cách tích cực."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I depend you”; đúng là “depend on you”.",
+   "Tránh “more strong”; strong → stronger/strongest, tính từ ngắn thêm -er/-est.",
+   "Sau didn't dùng V nguyên mẫu: “I didn't give up”, không phải “I didn't gave up”."
+  ]
+ },
+ "050": {
+  "topic": "Sở thích: enjoy/like + V-ing, hiện tại hoàn thành",
+  "level": "Sơ - Trung cấp",
+  "summary": "Hội thoại hỏi về sở thích và thời gian rảnh. Bạn học cách nói mình thích làm gì để thư giãn.",
+  "points": [
+   {
+    "title": "Enjoy / love / like + V-ing",
+    "formula": "S + enjoy/love + V-ing; S + like + V-ing/to V",
+    "explain": "Enjoy luôn đi với V-ing. Love và like đi với V-ing hoặc to V. Dùng để nói sở thích chung.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "Well, I've really enjoyed gardening. It helps me relax."
+     },
+     {
+      "line": 4,
+      "en": "I also enjoy learning foreign languages."
+     },
+     {
+      "line": 15,
+      "en": "I like listening to music, and I enjoy playing basketball."
+     },
+     {
+      "line": 20,
+      "en": "I enjoy reading and playing the guitar. I also enjoy surfing the internet and swimming."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Hiện tại đơn và trạng từ tần suất",
+    "formula": "S + usually/sometimes/whenever + V(s)",
+    "explain": "Hiện tại đơn nói thói quen, sở thích. Usually, sometimes đứng trước động từ thường. Whenever I can… nghĩa là mỗi khi có thể.",
+    "examples": [
+     {
+      "line": 9,
+      "en": "Well, I'm usually very busy taking care of my children and doing housework."
+     },
+     {
+      "line": 13,
+      "en": "Sometimes I do programming work for my friends when I have free time."
+     },
+     {
+      "line": 18,
+      "en": "I also like to play tennis. Whenever I can, I play tennis with my friends."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Hiện tại hoàn thành: I've studied / I've taken",
+    "formula": "S + have + V3",
+    "explain": "Dùng để nói kinh nghiệm không rõ thời điểm: I've taken several classes on cooking. In the past, I've studied German cho việc đã học trong quá khứ nhưng liên quan đến hiện tại.",
+    "examples": [
+     {
+      "line": 7,
+      "en": "In the past, I've studied German as well."
+     },
+     {
+      "line": 17,
+      "en": "Well, I love cooking. I've taken several classes on cooking."
+     },
+     {
+      "line": 3,
+      "en": "Well, I've really enjoyed gardening. It helps me relax."
+     }
+    ],
+    "extra": [
+     {
+      "en": "I've played the piano for years.",
+      "vi": "Tôi chơi piano nhiều năm rồi."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What do you do to relax or to have fun?",
+    "vi": "Bạn làm gì để thư giãn hay giải trí?",
+    "use": "Hỏi sở thích."
+   },
+   {
+    "en": "What are some things you do in your free time?",
+    "vi": "Bạn thường làm gì trong thời gian rảnh?",
+    "use": "Hỏi thời gian rảnh."
+   },
+   {
+    "en": "It helps me relax.",
+    "vi": "Nó giúp tôi thư giãn.",
+    "use": "Nêu lợi ích."
+   },
+   {
+    "en": "I like to read and listen to music.",
+    "vi": "Tôi thích đọc sách và nghe nhạc.",
+    "use": "Nói sở thích."
+   },
+   {
+    "en": "Whenever I can, I play tennis with my friends.",
+    "vi": "Mỗi khi có thể, tôi chơi tennis với bạn.",
+    "use": "Nói thói quen."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I enjoy to read”; đúng là “I enjoy reading”.",
+   "Không nói “I am interesting in music”; đúng là “interested in”.",
+   "Sau help + O dùng V nguyên mẫu: “It helps me relax”."
+  ]
+ },
+ "051": {
+  "topic": "Lý do nghỉ việc: quá khứ đơn, bị động, quá khứ hoàn thành",
+  "level": "Trung cấp",
+  "summary": "Hội thoại hỏi vì sao rời công việc cũ hoặc muốn tìm việc mới. Bạn học cách giải thích lý do một cách chuyên nghiệp.",
+  "points": [
+   {
+    "title": "Why did you leave…? / Why are you looking for…?",
+    "formula": "Why + did + S + V …? / Why + be + S + V-ing …?",
+    "explain": "Why did dùng hỏi việc đã xảy ra, Why are you looking dùng hỏi việc đang diễn ra. Trả lời bằng quá khứ đơn hoặc because / so.",
+    "examples": [
+     {
+      "line": 2,
+      "en": "Why did you leave your previous job?"
+     },
+     {
+      "line": 9,
+      "en": "Why are you looking for another job?"
+     },
+     {
+      "line": 18,
+      "en": "Why are you looking for another job?"
+     },
+     {
+      "line": 21,
+      "en": "Why did you leave your previous job?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Câu bị động: I was laid off",
+    "formula": "S + was/were + V3 (+ by …)",
+    "explain": "Bị động dùng khi chủ thể chịu tác động: I was laid off (tôi bị sa thải do cắt giảm). Cấu trúc be + V3. Dùng bị động giúp nói mềm mỏng, không đổ lỗi.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "My company was downsizing because of the economy, so I was laid off."
+     },
+     {
+      "line": 5,
+      "en": "So I was laid off first."
+     },
+     {
+      "line": 22,
+      "en": "My company was downsizing because of the economy, so I was laid off."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Quá khứ hoàn thành: had been there",
+    "formula": "S + had + V3",
+    "explain": "Dùng cho việc đã xảy ra trước một mốc trong quá khứ: Other people had been there for over ten years, and I had only been there for two. So với quá khứ đơn, nó nhấn mạnh thứ tự thời gian.",
+    "examples": [
+     {
+      "line": 4,
+      "en": "Other people had been there for over ten years, and I had only been there for two."
+     }
+    ],
+    "extra": [
+     {
+      "en": "I had worked there before the company closed.",
+      "vi": "Tôi đã làm ở đó trước khi công ty đóng cửa."
+     }
+    ]
+   },
+   {
+    "title": "Mệnh đề so (kết quả) và because of",
+    "formula": "because of + N; S + V, so + S + V",
+    "explain": "Because of + danh từ (because of the economy). So + mệnh đề chỉ kết quả: I couldn't move, so I had to resign. Phân biệt với because + mệnh đề.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "My company was downsizing because of the economy, so I was laid off."
+     },
+     {
+      "line": 17,
+      "en": "My company was opening branches in other parts of the country. My boss told me I had to transfer. I couldn't move, so I had to resign."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Why did you leave your previous job?",
+    "vi": "Vì sao bạn rời công việc trước?",
+    "use": "Câu hỏi phỏng vấn."
+   },
+   {
+    "en": "I was laid off.",
+    "vi": "Tôi bị cho thôi việc.",
+    "use": "Nói bị sa thải do cắt giảm."
+   },
+   {
+    "en": "There is no growth potential.",
+    "vi": "Không có tiềm năng phát triển.",
+    "use": "Nêu lý do muốn đổi việc."
+   },
+   {
+    "en": "I would like to work for a company with more room to grow.",
+    "vi": "Tôi muốn làm ở công ty có nhiều cơ hội phát triển hơn.",
+    "use": "Nêu mong muốn."
+   },
+   {
+    "en": "I had to resign.",
+    "vi": "Tôi buộc phải xin thôi việc.",
+    "use": "Nói lý do bắt buộc."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I am laid off last year”; đúng là “I was laid off last year”.",
+   "Nhầm because và because of: because + mệnh đề, because of + danh từ.",
+   "Không nói “I want to grow more” khi muốn nói về công ty; dùng “room to grow”."
+  ]
+ },
+ "052": {
+  "topic": "Ứng phó áp lực: hiện tại đơn, trạng từ tần suất, câu điều kiện",
+  "level": "Trung cấp",
+  "summary": "Hội thoại về cách xử lý áp lực và tình huống căng thẳng. Bạn học cách mô tả thói quen và đưa ví dụ minh hoạ.",
+  "points": [
+   {
+    "title": "Hiện tại đơn + trạng từ tần suất",
+    "formula": "S + always/usually/never + V",
+    "explain": "Dùng để nói thói quen làm việc. Always, never đứng trước động từ thường: I always try to stay patient. Never dùng với động từ khẳng định để diễn đạt phủ định.",
+    "examples": [
+     {
+      "line": 2,
+      "en": "I prepare for it before it comes."
+     },
+     {
+      "line": 5,
+      "en": "I never waited until the last minute to do my work."
+     },
+     {
+      "line": 6,
+      "en": "I always finished it ahead of time."
+     },
+     {
+      "line": 21,
+      "en": "I always try to stay patient."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Câu điều kiện loại 0/1 với if / whenever",
+    "formula": "If/Whenever + S + V (hiện tại), S + V",
+    "explain": "Dùng if hoặc whenever để nói điều luôn đúng hoặc xảy ra mỗi khi có điều kiện: Whenever I'm feeling stressed, I breathe deeply. Cả hai mệnh đề dùng hiện tại.",
+    "examples": [
+     {
+      "line": 22,
+      "en": "Whenever I'm feeling stressed, I breathe deeply to calm down."
+     },
+     {
+      "line": 25,
+      "en": "If I'm having a problem with a customer, I try to talk politely."
+     },
+     {
+      "line": 42,
+      "en": "Sure. If there are two phones ringing and a customer waiting to be helped, I ask the customer if they can wait for a minute."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Trạng từ chỉ cách thức",
+    "formula": "S + V + (O) + adverb",
+    "explain": "Trạng từ như calmly, politely, quickly, professionally, patiently bổ nghĩa cho động từ, thường tạo từ tính từ + -ly: calm → calmly.",
+    "examples": [
+     {
+      "line": 15,
+      "en": "So I spoke calmly and told him to relax."
+     },
+     {
+      "line": 25,
+      "en": "If I'm having a problem with a customer, I try to talk politely."
+     },
+     {
+      "line": 38,
+      "en": "I handle them professionally and patiently."
+     },
+     {
+      "line": 44,
+      "en": "Next, I try to help the customer quickly and politely."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Try to + V / have to + V",
+    "formula": "try to V; have to V",
+    "explain": "Try to nghĩa là cố gắng làm. Have to nghĩa là bắt buộc phải làm. Cả hai + V nguyên mẫu.",
+    "examples": [
+     {
+      "line": 8,
+      "en": "I try to treat my customers with respect and patience."
+     },
+     {
+      "line": 32,
+      "en": "Yes. As an accountant, I have to meet monthly deadlines."
+     },
+     {
+      "line": 50,
+      "en": "I try to stay as calm as possible."
+     }
+    ],
+    "extra": [
+     {
+      "en": "I try to stay calm.",
+      "vi": "Tôi cố giữ bình tĩnh."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "How do you handle stressful situations?",
+    "vi": "Bạn xử lý tình huống căng thẳng thế nào?",
+    "use": "Câu hỏi phỏng vấn."
+   },
+   {
+    "en": "I try to stay as calm as possible.",
+    "vi": "Tôi cố giữ bình tĩnh hết mức có thể.",
+    "use": "Nêu cách ứng phó."
+   },
+   {
+    "en": "I prepare for it before it comes.",
+    "vi": "Tôi chuẩn bị trước khi nó đến.",
+    "use": "Nói về chủ động."
+   },
+   {
+    "en": "Can you give me an example?",
+    "vi": "Bạn cho tôi một ví dụ nhé?",
+    "use": "Yêu cầu ví dụ."
+   },
+   {
+    "en": "I breathe deeply to calm down.",
+    "vi": "Tôi hít thở sâu để bình tĩnh lại.",
+    "use": "Nêu cách giảm căng thẳng."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I am work under pressure”; đúng là “I work under pressure”.",
+   "Không nói “speak calm”; dùng trạng từ: “speak calmly”.",
+   "Sau try to dùng V nguyên mẫu: “try to talk”, không nói “try to talking”."
+  ]
+ },
+ "053": {
+  "topic": "Hỏi khả năng và sự sẵn lòng: be able to, would be able to",
+  "level": "Trung cấp",
+  "summary": "Hội thoại phỏng vấn các câu hỏi như đi công tác, chuyển nơi làm việc, làm cuối tuần, mức lương. Bạn học cách đáp lại lịch sự.",
+  "points": [
+   {
+    "title": "Are you able to / Would you be able to + V …?",
+    "formula": "Be able to + V nguyên mẫu",
+    "explain": "Be able to tương đương can, nhưng lịch sự và dùng được ở nhiều thì. Would you be able to… lịch sự hơn Are you able to… Trả lời Yes, I am. hoặc nêu điều kiện.",
+    "examples": [
+     {
+      "line": 1,
+      "en": "Are you able to travel?"
+     },
+     {
+      "line": 5,
+      "en": "Would you be able to travel?"
+     },
+     {
+      "line": 7,
+      "en": "Would you be able to relocate?"
+     },
+     {
+      "line": 12,
+      "en": "Are you able to work weekends?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Be willing to / don't mind + V-ing",
+    "formula": "I don't mind + V-ing; Are you willing to + V",
+    "explain": "Don't mind + V-ing nghĩa là không ngại làm gì. Be willing to + V hỏi sự sẵn lòng.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "Are you willing to relocate?"
+     },
+     {
+      "line": 6,
+      "en": "Sure. I don't mind traveling. What about relocating?"
+     },
+     {
+      "line": 15,
+      "en": "I prefer to work in the daytime, but I don't mind doing some odd hours."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Could/would để nói điều kiện nhẹ nhàng",
+    "formula": "S + could/would …, but …",
+    "explain": "Could và would giảm mức chắc chắn, thể hiện lịch sự và thận trọng. Dùng but để nêu điều kiện hoặc khó khăn.",
+    "examples": [
+     {
+      "line": 8,
+      "en": "Relocating would be difficult. You see,"
+     },
+     {
+      "line": 9,
+      "en": "I have a family with three children. I guess I could relocate"
+     },
+     {
+      "line": 10,
+      "en": "but it would not be easy."
+     },
+     {
+      "line": 13,
+      "en": "Well, I can work Saturdays, but not Sundays."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "May/might (không chắc chắn)",
+    "formula": "may/might + V nguyên mẫu",
+    "explain": "We may not be able to let you know… nghĩa là có thể chưa thông báo được. May/might diễn tả khả năng.",
+    "examples": [
+     {
+      "line": 17,
+      "en": "and I'm considering them as well we may not be able to let you know about this"
+     }
+    ],
+    "extra": [
+     {
+      "en": "We might call you next week.",
+      "vi": "Có thể chúng tôi sẽ gọi bạn tuần sau."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Are you able to travel?",
+    "vi": "Bạn có thể đi công tác không?",
+    "use": "Hỏi khả năng."
+   },
+   {
+    "en": "I don't mind traveling.",
+    "vi": "Tôi không ngại đi công tác.",
+    "use": "Nói sẵn lòng."
+   },
+   {
+    "en": "Relocating would be difficult.",
+    "vi": "Chuyển chỗ ở sẽ khó.",
+    "use": "Nói khó khăn nhẹ nhàng."
+   },
+   {
+    "en": "What are your salary requirements?",
+    "vi": "Mức lương bạn mong muốn là bao nhiêu?",
+    "use": "Hỏi lương."
+   },
+   {
+    "en": "Are there opportunities for advancement?",
+    "vi": "Có cơ hội thăng tiến không?",
+    "use": "Hỏi cơ hội."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I am able to travelling”; đúng là “able to travel”.",
+   "Don't mind + V-ing: “I don't mind working late”, không dùng to V.",
+   "Không nói “Relocate is difficult”; làm chủ ngữ thì dùng V-ing: “Relocating is difficult”."
+  ]
+ },
+ "054": {
+  "topic": "Hỏi lý do: Why do you want…? Why should we hire you?",
+  "level": "Trung cấp",
+  "summary": "Hội thoại phỏng vấn trả lời vì sao muốn làm ở công ty và vì sao nên được tuyển. Bạn học cách nêu lý do thuyết phục.",
+  "points": [
+   {
+    "title": "Why do you want / Why should we …?",
+    "formula": "Why + do/should + S + V nguyên mẫu …?",
+    "explain": "Why do you want to work here? hỏi lý do mong muốn. Why should we hire you? hỏi lý do nên chọn bạn; should + V nguyên mẫu.",
+    "examples": [
+     {
+      "line": 2,
+      "en": "Why do you want to work for us?"
+     },
+     {
+      "line": 7,
+      "en": "Why should we hire you?"
+     },
+     {
+      "line": 10,
+      "en": "Why do you want to work here?"
+     },
+     {
+      "line": 15,
+      "en": "Why do you want this job?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Because + mệnh đề / Because of + danh từ",
+    "formula": "Because + S + V; Because of + N",
+    "explain": "Trong trả lời ngắn có thể nói Because I … hoặc Because of my drive and commitment. Phân biệt mệnh đề và danh từ sau because / because of.",
+    "examples": [
+     {
+      "line": 11,
+      "en": "Because this company has a good reputation."
+     },
+     {
+      "line": 16,
+      "en": "Because I know I can do this job well."
+     },
+     {
+      "line": 18,
+      "en": "Because of my drive and commitment."
+     },
+     {
+      "line": 28,
+      "en": "Because I am qualified, and because I have the will to succeed."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Want/love + to V; have + danh từ",
+    "formula": "S + want/love + to V; S + have + N",
+    "explain": "I want the challenge of working…; I love challenges like this; I have experience and motivation. Dùng have + danh từ để nêu phẩm chất.",
+    "examples": [
+     {
+      "line": 8,
+      "en": "Because I have experience and a strong desire to succeed."
+     },
+     {
+      "line": 13,
+      "en": "I think I have the right personality and skills."
+     },
+     {
+      "line": 24,
+      "en": "I'm a very committed worker, and I love challenges like this."
+     },
+     {
+      "line": 26,
+      "en": "I want the challenge of working at a large international firm."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Why do you want to work for us?",
+    "vi": "Vì sao bạn muốn làm việc cho chúng tôi?",
+    "use": "Câu hỏi phỏng vấn."
+   },
+   {
+    "en": "Why should we hire you?",
+    "vi": "Vì sao chúng tôi nên tuyển bạn?",
+    "use": "Câu hỏi phỏng vấn."
+   },
+   {
+    "en": "This company has a good reputation.",
+    "vi": "Công ty này có danh tiếng tốt.",
+    "use": "Nêu lý do chọn công ty."
+   },
+   {
+    "en": "I think I can succeed at it.",
+    "vi": "Tôi nghĩ tôi có thể thành công.",
+    "use": "Thể hiện tự tin."
+   },
+   {
+    "en": "I'm a very committed worker.",
+    "vi": "Tôi là người làm việc tận tâm.",
+    "use": "Nêu phẩm chất."
+   }
+  ],
+  "mistakes": [
+   "Không nói “because I want learn”; đúng là “because I want to learn”.",
+   "Nhầm because và because of: because of + danh từ.",
+   "Không dùng “Why you want…?”; phải có trợ động từ: “Why do you want…?”."
+  ]
+ },
+ "055": {
+  "topic": "Hỏi lại người phỏng vấn: câu hỏi lịch sự và be expected to",
+  "level": "Trung cấp",
+  "summary": "Phần cuối buổi phỏng vấn, ứng viên hỏi về lương, giờ làm, trách nhiệm, công ty. Bạn học cách đặt câu hỏi lịch sự.",
+  "points": [
+   {
+    "title": "Câu hỏi lịch sự: May I ask… / Might I… / Can you tell me…",
+    "formula": "May I ask + wh-clause; Can you tell me about…?",
+    "explain": "May I, Might I, Can you tell me… làm câu hỏi lịch sự hơn. Sau May I ask dùng mệnh đề thường, không đảo: what the responsibilities are.",
+    "examples": [
+     {
+      "line": 12,
+      "en": "May I ask what the specific responsibilities for this position are?"
+     },
+     {
+      "line": 17,
+      "en": "Can you tell me about the history of the company?"
+     },
+     {
+      "line": 45,
+      "en": "Might I be asked to travel or relocate?"
+     },
+     {
+      "line": 47,
+      "en": "And can you describe the corporate culture in this company?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Bị động: You'll be expected to + V",
+    "formula": "S + will be expected to + V",
+    "explain": "Dạng bị động nói về kỳ vọng, quy định công việc. Chủ thể ngầm là công ty. Be expected to + V nguyên mẫu.",
+    "examples": [
+     {
+      "line": 13,
+      "en": "Sure. You'll be expected to be in the office during office hours,"
+     },
+     {
+      "line": 15,
+      "en": "You'll also be expected to answer incoming telephone calls and to help walk in customers."
+     },
+     {
+      "line": 16,
+      "en": "You'll also be expected to work with typing, filing, and some data entry."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Quá khứ đơn và hiện tại hoàn thành: lịch sử công ty",
+    "formula": "We started …; Since then, we've opened …",
+    "explain": "Quá khứ đơn dùng cho mốc cụ thể (started in 1980). Hiện tại hoàn thành với since then nói kết quả kéo dài đến nay.",
+    "examples": [
+     {
+      "line": 19,
+      "en": "We started our company in 1980, and we began in New York."
+     },
+     {
+      "line": 20,
+      "en": "But we moved here in 1990."
+     },
+     {
+      "line": 21,
+      "en": "Since then, we've opened in 10 states across the eastern US."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Giờ giấc: until, around, about",
+    "formula": "from … until …; around + giờ",
+    "explain": "Until chỉ thời điểm kết thúc. Around/about chỉ khoảng: around noon, about 4 p.m. Dùng at với giờ, on với thứ/ngày.",
+    "examples": [
+     {
+      "line": 6,
+      "en": "Well, the office opens at 7 a.m."
+     },
+     {
+      "line": 7,
+      "en": "Most people usually take a one-hour lunch break around noon"
+     },
+     {
+      "line": 8,
+      "en": "and then leave about 4 p.m."
+     },
+     {
+      "line": 14,
+      "en": "which is from 8 a.m. until 5.30 p.m. Monday through Friday."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Do you have any questions for me?",
+    "vi": "Bạn có câu hỏi nào cho tôi không?",
+    "use": "Người phỏng vấn mời hỏi."
+   },
+   {
+    "en": "What is the starting salary?",
+    "vi": "Mức lương khởi điểm là bao nhiêu?",
+    "use": "Hỏi lương."
+   },
+   {
+    "en": "May I ask what the responsibilities are?",
+    "vi": "Cho phép tôi hỏi trách nhiệm cụ thể là gì?",
+    "use": "Hỏi lịch sự."
+   },
+   {
+    "en": "Do you have a dress code?",
+    "vi": "Công ty có quy định về trang phục không?",
+    "use": "Hỏi quy định."
+   },
+   {
+    "en": "Can you describe the corporate culture?",
+    "vi": "Bạn có thể mô tả văn hoá công ty không?",
+    "use": "Hỏi văn hoá."
+   }
+  ],
+  "mistakes": [
+   "Sau May I ask không đảo trật tự: “May I ask what the duties are”, không phải “what are the duties”.",
+   "Không nói “I am expected to working”; đúng là “expected to work”.",
+   "Phân biệt in/on/at: at 7 a.m., on Monday, in 1990."
+  ]
+ },
+ "056": {
+  "topic": "Nhận việc và hẹn ngày bắt đầu: will, can, have to",
+  "level": "Sơ - Trung cấp",
+  "summary": "Hội thoại người phỏng vấn mời nhận việc và hẹn ngày giờ bắt đầu. Bạn học cách đồng ý, hẹn lịch, từ chối lịch sự.",
+  "points": [
+   {
+    "title": "I'd like to offer you the job / Would you like to…?",
+    "formula": "I'd like to + V; Would you like to + V …?",
+    "explain": "I'd like to offer… là cách nói lịch sự khi mời nhận việc. Would you like to work for us? mời đồng ý. Trả lời Yes, I am. hoặc Yes, I'm ready to start.",
+    "examples": [
+     {
+      "line": 0,
+      "en": "I'd like to offer you the job."
+     },
+     {
+      "line": 1,
+      "en": "Are you still interested?"
+     },
+     {
+      "line": 36,
+      "en": "Would you like to work for us?"
+     },
+     {
+      "line": 37,
+      "en": "Yes. I'm ready to start as soon as possible."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Hỏi và hẹn thời gian: When can you start?",
+    "formula": "When + can/could + S + V …?",
+    "explain": "Can/could hỏi khả năng. Trả lời bằng I'll be able to start… hoặc I'll see you Monday at 8 a.m. Will dùng cho quyết định, hẹn tại chỗ.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "When can I start?"
+     },
+     {
+      "line": 13,
+      "en": "When can you start?"
+     },
+     {
+      "line": 15,
+      "en": "I'll be able to start in two weeks time."
+     },
+     {
+      "line": 6,
+      "en": "Okay, then I'll see you Monday at 8 a.m."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Mệnh lệnh lịch sự và please",
+    "formula": "Please + V nguyên mẫu",
+    "explain": "Please remember to bring… là mệnh lệnh lịch sự. Remember to + V nghĩa là nhớ làm. Why don't you come at 9 o'clock? dùng để gợi ý.",
+    "examples": [
+     {
+      "line": 20,
+      "en": "Please remember to bring your ID card and passport."
+     },
+     {
+      "line": 30,
+      "en": "Okay, why don't you come at 9 o'clock? We'll give you a tour and have you fill out some paperwork."
+     },
+     {
+      "line": 32,
+      "en": "Please bring a list of references and two passport photos."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Cấu trúc have to + V",
+    "formula": "S + have to + V",
+    "explain": "Have to diễn tả bắt buộc: I have to give notice at my present job first. Give notice nghĩa là báo nghỉ trước.",
+    "examples": [
+     {
+      "line": 14,
+      "en": "Well, I have to give notice at my present job first."
+     }
+    ],
+    "extra": [
+     {
+      "en": "I have to finish this report first.",
+      "vi": "Tôi phải hoàn thành báo cáo này trước."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Are you still interested?",
+    "vi": "Bạn vẫn còn quan tâm chứ?",
+    "use": "Xác nhận ý định."
+   },
+   {
+    "en": "When can you start?",
+    "vi": "Khi nào bạn có thể bắt đầu?",
+    "use": "Hỏi ngày bắt đầu."
+   },
+   {
+    "en": "I'll see you on Monday at 8 a.m.",
+    "vi": "Hẹn gặp bạn thứ Hai lúc 8 giờ sáng.",
+    "use": "Hẹn lịch."
+   },
+   {
+    "en": "I have to give notice at my present job first.",
+    "vi": "Tôi phải báo nghỉ ở chỗ làm hiện tại trước.",
+    "use": "Nêu điều kiện."
+   },
+   {
+    "en": "Please bring a list of references.",
+    "vi": "Vui lòng mang danh sách người giới thiệu.",
+    "use": "Dặn chuẩn bị giấy tờ."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I will to start”; đúng là “I will start”.",
+   "Remember to + V (nhớ để làm) khác remember + V-ing (nhớ đã làm).",
+   "Giờ dùng at, ngày dùng on: “at 8 a.m. on Monday”."
+  ]
+ },
+ "057": {
+  "topic": "Đề xuất kinh doanh: hiện tại hoàn thành, as long as, although",
+  "level": "Trung - Cao cấp",
+  "summary": "Hai đồng nghiệp nói chuyện về một ý tưởng kinh doanh xuất khẩu túi giấy sang Trung Quốc. Bạn học cách mời nghe đề xuất, hỏi thêm và đánh giá cơ hội.",
+  "points": [
+   {
+    "title": "Hiện tại hoàn thành (tiếp diễn)",
+    "formula": "S + has/have (been) + V3/V-ing",
+    "explain": "Today has been a really busy day: nói về ngày chưa kết thúc. I've been thinking about it for a long time: hành động bắt đầu trong quá khứ và kéo dài đến giờ. They've been experiencing a serious shortage: tình trạng kéo dài.",
+    "examples": [
+     {
+      "line": 2,
+      "en": "Gosh, today has been a really busy day."
+     },
+     {
+      "line": 10,
+      "en": "Well, I've been thinking about it for a long time and I think it could be really profitable to start exporting paper bags to China"
+     },
+     {
+      "line": 15,
+      "en": "they've been experiencing a serious shortage of paper bags."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Cụm lịch sự: How would you like to hear…?",
+    "formula": "How would you like to + V …?",
+    "explain": "Cách mời hoặc gợi ý nhẹ nhàng. I think you need to elaborate là cách yêu cầu giải thích thêm.",
+    "examples": [
+     {
+      "line": 6,
+      "en": "Well, how would you like to hear about my new business proposal? Are you interested or not?"
+     },
+     {
+      "line": 12,
+      "en": "Think you need to elaborate. Well"
+     },
+     {
+      "line": 25,
+      "en": "I think you need to elaborate."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Mệnh đề điều kiện: as long as",
+    "formula": "S + V … as long as + S + V",
+    "explain": "As long as nghĩa là miễn là, nêu điều kiện: …as long as we act quickly. Dùng hiện tại đơn sau as long as dù nói về tương lai.",
+    "examples": [
+     {
+      "line": 17,
+      "en": "I don't see why not. It sounds like a good opportunity to make some serious money as long as we act quickly."
+     },
+     {
+      "line": 28,
+      "en": "It sounds like a good opportunity to make some serious money as long as we act quickly."
+     }
+    ],
+    "extra": [
+     {
+      "en": "You can go as long as you finish the work.",
+      "vi": "Bạn có thể đi miễn là hoàn thành việc."
+     }
+    ]
+   },
+   {
+    "title": "Although và I don't see why not",
+    "formula": "Although + S + V, S + V",
+    "explain": "Although nghĩa là mặc dù, nối hai ý tương phản. I don't see why not là cách nói đồng ý: tôi không thấy lý do gì không làm.",
+    "examples": [
+     {
+      "line": 13,
+      "en": "Although they have an oversupply of production facilities. One thing they do have is a shortage of paper bags. I"
+     },
+     {
+      "line": 27,
+      "en": "I don't see why not."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "How would you like to hear about my new proposal?",
+    "vi": "Bạn có muốn nghe đề xuất mới của tôi không?",
+    "use": "Mời nghe ý tưởng."
+   },
+   {
+    "en": "I think you need to elaborate.",
+    "vi": "Tôi nghĩ bạn cần nói rõ thêm.",
+    "use": "Yêu cầu giải thích."
+   },
+   {
+    "en": "I don't see why not.",
+    "vi": "Tôi không thấy lý do gì mà không.",
+    "use": "Đồng ý."
+   },
+   {
+    "en": "It sounds like a good opportunity.",
+    "vi": "Nghe có vẻ là cơ hội tốt.",
+    "use": "Đánh giá."
+   },
+   {
+    "en": "I'm looking forward to a nice cup of coffee.",
+    "vi": "Tôi đang mong một tách cà phê nóng.",
+    "use": "Nói điều mong chờ."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I look forward to hear”; đúng là “look forward to hearing”.",
+   "Với hành động kéo dài đến giờ: “I've been thinking for a long time”, không nói “I think for a long time”.",
+   "Sau as long as không dùng will: “as long as we act”, không phải “as long as we will act”."
+  ]
+ },
+ "058": {
+  "topic": "Lịch làm việc: nhờ vả lịch sự, hiện tại hoàn thành, would like",
+  "level": "Trung cấp",
+  "summary": "Cuộc trao đổi giữa sếp và thư ký về lịch trong ngày. Bạn học cách hỏi lịch, nhờ vả, giao việc và cảm ơn.",
+  "points": [
+   {
+    "title": "Hỏi lịch: What's on the agenda? / What else is going on?",
+    "formula": "What + be + on the agenda / going on …?",
+    "explain": "Dùng để hỏi lịch trình hoặc chương trình công việc. Đây là mẫu câu quen thuộc trong công sở.",
+    "examples": [
+     {
+      "line": 2,
+      "en": "Oh, good morning, Anna. What's on the agenda for today?"
+     },
+     {
+      "line": 6,
+      "en": "That's fine. And what else is going on today?"
+     },
+     {
+      "line": 28,
+      "en": "And what else is going on today?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Nhờ vả lịch sự: Could you…?",
+    "formula": "Could you + V nguyên mẫu (, please)?",
+    "explain": "Could you take care of that for me, please? là câu nhờ lịch sự. Đáp lại Sure. I can meet with him. hoặc Right, can do.",
+    "examples": [
+     {
+      "line": 17,
+      "en": "Could you take care of that for me, please?"
+     },
+     {
+      "line": 18,
+      "en": "Sure. I can meet with him."
+     },
+     {
+      "line": 31,
+      "en": "Um, could you take care of that for me, please?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Hiện tại hoàn thành đưa tin: have faxed / called",
+    "formula": "S + have/has + V3",
+    "explain": "Dùng khi thông báo tin mới, không nói thời điểm: CS Computer have called, They have faxed us a list. Already nhấn mạnh việc đã xong. Tên công ty/tổ chức trong bài được coi là số nhiều.",
+    "examples": [
+     {
+      "line": 7,
+      "en": "CS Computer have called and the new Macintosh have already arrived."
+     },
+     {
+      "line": 9,
+      "en": "The Chinese Chamber of Commerce have faxed us a list of importers and distributors of packaging materials."
+     },
+     {
+      "line": 21,
+      "en": "Right, can do. Oh, finally, Forbes Magazine called. They would like to interview you for a future article."
+     },
+     {
+      "line": 23,
+      "en": "I already have, Mr. Stewart."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Would like to + V và I give you full authority",
+    "formula": "S + would like to + V; S + give + O + N",
+    "explain": "They would like to interview you: lịch sự báo ý muốn của người khác. I give you full authority…: trao quyền. Schedule + O + for + thời gian: lên lịch.",
+    "examples": [
+     {
+      "line": 13,
+      "en": "At 11.30, a salesman from Office Max would like to meet with you."
+     },
+     {
+      "line": 19,
+      "en": "Thanks, Anna. I give you full authority to make any purchase decisions."
+     },
+     {
+      "line": 22,
+      "en": "Really? That's interesting. Well, schedule them for a lunch next Friday."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What's on the agenda for today?",
+    "vi": "Hôm nay có lịch gì?",
+    "use": "Hỏi lịch."
+   },
+   {
+    "en": "Could you take care of that for me?",
+    "vi": "Bạn xử lý việc đó giúp tôi được không?",
+    "use": "Nhờ giúp."
+   },
+   {
+    "en": "I give you full authority.",
+    "vi": "Tôi trao toàn quyền cho bạn.",
+    "use": "Giao quyền."
+   },
+   {
+    "en": "It's all up to you. I trust you.",
+    "vi": "Tuỳ bạn quyết. Tôi tin bạn.",
+    "use": "Thể hiện tin tưởng."
+   },
+   {
+    "en": "I don't know what I would do without you.",
+    "vi": "Tôi không biết sẽ làm sao nếu thiếu bạn.",
+    "use": "Cảm ơn chân thành."
+   }
+  ],
+  "mistakes": [
+   "Không nói “meeting with he”; sau giới từ dùng tân ngữ: “meeting with him”.",
+   "Sau Could you dùng V nguyên mẫu: “Could you take”, không phải “Could you to take”.",
+   "Không nói “schedule them on lunch”; đúng là “schedule them for lunch”."
+  ]
+ }
+}

@@ -1,0 +1,565 @@
+### 059
+0	Unit 2. Alternatives.
+1	Exporting paper bags to China.
+2	I'm not sure. Sounds too risky.
+3	How much investment would you need?
+4	Well, I did some financial calculations earlier.
+5	and I reckon that I need $500,000 American dollars for the packaging facility and another $250,000 American dollars for the marketing.
+6	Does that include your expenses and overheads?
+7	Packaging factories are very expensive to set up and maintain.
+8	Yes, I know. I figure I can save money by using our existing facilities and retraining the staff.
+9	Oh no. You're not saying what I think you're saying.
+10	That's right James. I'm thinking of giving up the printing business and trying something new.
+11	Why? Things are going so well now. Profits are growing every year. We're the number one firm in
+12	town. Why should we change? I just feel like we've become complacent in our lives and we need a new
+13	Okay, before you close everything down, have you thought about the alternatives?
+14	Well, can you think of a better solution? Because I think this is an opportunity that we definitely should not miss.
+15	How about this? We borrow the money from the bank and we set up a brand new facility.
+16	Go on.
+17	That way, we don't have to directly risk our existing business, and if things don't work out, well, then we have something to fall back on.
+18	Okay, sounds like a better idea. Why don't you work on the new numbers, and we'll discuss it tomorrow morning.
+19	I agree. There has to be another way. Okay, I'll see you tomorrow morning with the new numbers.
+20	Okay.
+21	Does that include your expenses and overheads?
+22	Packaging factories are very expensive to set up and maintain.
+23	I figure I can save money by using our existing facilities and retraining the staff.
+24	Why? Things are going so well now.
+25	Profits are growing every year.
+26	We're the number one firm in town. Why should we change?
+27	Before you close everything down, have you thought about the alternatives?
+28	Well, can you think of a better solution?
+29	Because I think this is an opportunity that we definitely should not miss.
+30	Why don't you work on the new numbers and we'll discuss it tomorrow morning.
+### 060
+0	Unit 5. At the restaurant.
+1	Welcome.
+2	Hello, sir. Are you dining alone?
+3	Yes. Table for one, please.
+4	Smoking or non-smoking?
+5	Non-smoking, please.
+6	I have a table for you. Please follow me.
+7	Would you like a drink with your meal, sir?
+8	Can I see the wine list, please?
+9	I can recommend the House Red. It's a dry wine from the Hunter Valley, here in New South Wales.
+10	Okay. I'll have a bottle of the house red, please.
+11	Certainly, sir. Here is tonight's menu.
+12	A waitress will be with you shortly to take your order.
+13	Okay. Thank you.
+14	Are you dining alone?
+15	Smoking or non-smoking?
+16	Would you like a drink with your meal, sir?
+17	Can I see the wine list, please?
+18	A waitress will be with you shortly to take your order.
+19	Ordering.
+20	Here's the wine that you ordered, sir. Would you like to let it breathe for a little while
+21	or shall I pour it now? I'll have a glass now please.
+22	Are you ready for me to take your order? Yes.
+23	I'll have the t-bone steak please. How would you like it cooked?
+24	Medium rare.
+25	Okay. That is served with seasonal vegetables and your choice of jacket potato or chips.
+26	Jacket potato please. I haven't had a jacket potato in a long time.
+27	Okay. That's one T-bone steak, medium rare, with seasonal vegetables and jacket potato.
+28	Yes. Thank you.
+29	Is everything okay, sir?
+30	Yes.
+31	That was delicious.
+32	Thank you.
+33	Would you like some dessert?
+34	We have cheese and biscuits, fresh apple pie, and chocolate eclairs.
+35	Yes, I'll have a chocolate eclair, please.
+36	Can I get you anything else?
+37	Yes, I'd like a cafe latte, please.
+38	I'll bring it to you in a moment.
+39	Are you ready for me to take your order?
+40	Yes, I'll have the T-bone steak please.
+41	How would you like it cooked?
+42	Is everything okay, sir?
+43	Yes, that was delicious, thank you.
+44	Would you like some dessert?
+45	Can I get you anything else?
+46	Bill.
+47	No.
+48	Could I have the bill, please?
+49	Certainly. I'll get it for you.
+50	Would you like to pay now, or shall I charge it to your room?
+51	I'd rather pay now, please.
+52	I will be back with the bill.
+53	Okay, so you had a teabone steak, a bottle of the house red, a chocolate eclair and a
+54	cup of coffee.
+55	That will be $36.74.
+56	Is service included?
+57	Yes.
+58	That includes tax and 10% service charge.
+59	Here's $40. You can keep the change.
+60	Thank you very much.
+61	Thank you. Goodbye.
+62	Could I have the bill, please?
+63	Would you like to pay now or shall I charge it to your room?
+64	I'd rather pay now please.
+65	Is service included?
+66	You can keep the change.
+### 061
+0	Unit 4. Making a query.
+1	Those numbers can be tricky. Do you want some help?
+2	For me, ratios in percentages cause nothing but headaches and confusion.
+3	That's tough, but I've done this a few times before. If you'd like, you can double check all of my calculations.
+4	Well, okay. I better take a look, because I don't want to make any mistakes and waste time on this.
+5	Plus, I want to have a better understanding of all the costs involved.
+6	Okay, well, take a look at what I have. If you have any questions or comments, please feel free to ask.
+7	Okay, thanks.
+8	Hey James, I have a question for you.
+9	You've entered the legal charges under the fixed cost heading.
+10	Yes, so I have.
+11	Are you sure that's correct?
+12	Shouldn't that be a variable cost?
+13	Technically speaking, yes, it should be a variable cost.
+14	Would you like to explain it to me?
+15	You may not agree.
+16	Well, I don't care. I want you to explain it. This is important.
+17	Okay. By entering certain charges as fixed costs as opposed to variable costs,
+18	Then we can make a bigger deduction on our income tax statements for the first year.
+19	Wait a minute. Is this legal?
+20	Strictly speaking, no. This is not legal.
+21	What? Should I remind you that we are businessmen and not politicians?
+22	We should be doing everything by the book.
+23	Well, if we aren't actually breaking any laws,
+24	All I did was just follow common accounting practices.
+25	Everybody does it this way.
+26	James, I'm not sure. I like the sound of this.
+27	Those numbers can be tricky. Do you want some help?
+28	That's tough, but I've done this a few times before.
+29	If you'd like, you can double check all of my calculations.
+30	Take a look at what I have. If you have any questions or comments, please feel free to ask.
+31	Hey James, I have a question for you.
+32	You've entered the legal charges under the fixed cost heading.
+33	Are you sure that's correct? Shouldn't that be a variable cost?
+34	If we aren't actually breaking any laws, all I did was just follow common accounting practices.
+35	Everybody does it this way.
+36	Okay.
+### 062
+0	Unit 5. Getting help.
+1	James, I'd like to ask you a question.
+2	Sure thing. What?
+3	What do you think if we bring in somebody from outside the company to help with the figures?
+4	What do you mean?
+5	Well, both of us are going to be very busy with the many details of setting up a new factory.
+6	Right.
+7	And I think it's okay for both of us to admit that working with numbers is not our strong point.
+8	Fair enough.
+9	Okay, given that you and I have neither the experience or the expertise for number crunching, wouldn't you agree that it makes sense for both of us to hire an outside consultant to help with the numbers?
+10	I agree. Your reasons are solid.
+11	Well, I'm happy you agree. Can you think of anyone who may be qualified for the position?
+12	Yes, actually. How about Sue?
+13	Sue? Which Sue?
+14	Sue Strobel, the financial consultant, the woman who prepares our corporate taxes every year.
+15	Right, of course. Sue, oh, she's a genius with numbers. Well, why don't we call her to see if she's available?
+16	Well, I'm not sure. As a consultant, she works on a freelance basis.
+17	Okay, I'll have Anna call her to set up a meeting to see if she's available and interested in this project.
+18	James, I'd like to ask you a question.
+19	What do you think if we bring in somebody from outside the company to help with the
+20	figures?
+21	Well, both of us are going to be very busy with the many details of setting up a new
+22	factory.
+23	I agree.
+24	Your reasons are solid.
+25	Can you think of anyone who may be qualified for the position?
+26	Sue Strobel, the financial consultant.
+27	The woman who prepares our corporate taxes every year.
+28	Well, why don't we call her to see if she's available?
+29	Well, I'm not sure. As a consultant, she works on a freelance basis.
+### 063
+0	Unit 6. Making an appointment.
+1	Anna, please set up an appointment with Sue Strobel, the financial consultant. I'd like to meet with her as soon as possible.
+2	Right away, Mr. Stewart.
+3	Hi Sue, this is Anna Baker of Impressive Printing Calling.
+4	Hi Anna, how are you?
+5	Couldn't be better, thanks.
+6	And yourselves?
+7	Be cheap.
+8	This is my slow system for work, so I don't have much to do.
+9	I'm just taking things easy.
+10	what's on your mind? Well, Dave Stewart has asked me to set up an appointment
+11	with you at your earliest convenience. Really? And what would this be about? Well,
+12	Dave and James are working on a new project. They'd like you to go double
+13	check their figures in accounting. Hmm, neither of those guys are good with
+14	numbers. Don't I know it. And you know Sue? Yes. Well, you didn't hear this from me,
+15	but I think that Dave may ask you to be a full-time consultant for this project.
+16	Really? That would be great.
+17	Okay, I am free tomorrow. Anytime is fine.
+18	How about meeting here at 3 p.m.?
+19	Perfect. See you then.
+20	See you. Bye-bye.
+21	Anna, please set up an appointment with Sue Strobel, the financial consultant.
+22	I'd like to meet with her as soon as possible.
+23	What's on your mind?
+24	Well, Dave Stewart has asked me to set up an appointment with you at your earliest convenience.
+25	Well, Dave and James are working on a new project.
+26	They'd like you to go double check their figures and accounting.
+27	How about meeting here at 3 p.m.?
+### 064
+0	Unit 7. Shall we go for lunch?
+1	Do you want to go for lunch?
+2	Yes, I am so hungry I could eat a horse.
+3	A horse, you say? Well why don't we go for French food then?
+4	I was only joking. So what do you fancy?
+5	Well, we can either go for Thai, Italian or Chinese.
+6	Whichever one is cheapest and the quickest because I want to get back here and finish
+7	this paperwork before the end of today.
+8	Well, the Thai restaurant is always the cheapest, but sometimes the food's slow.
+9	And the Italian restaurant has a good set menu, but it's about 30% more expensive.
+10	What about the Chinese?
+11	You know the Chinese. We always regret it every time we go there because we always eat too much.
+12	So many choices. What do you reckon?
+13	Well, I'd quite like to go for Italian.
+14	Why? We just had Italian last week.
+15	Well, I'm in the mood for pizza today.
+16	Okay, then. So shall you drive or I?
+17	Well, I think I'll drive. Your route decision making really scares me.
+18	So where are you going to park?
+19	Well, hopefully we'll be able to park outside the restaurant.
+20	We'll have to wait and see until we get there.
+21	Okay, let's go.
+22	do you want to go for lunch yes I'm so hungry I could eat a horse a horse you
+23	say but why don't we go for French food then I was only joking so what do you
+24	fancy whichever one is cheapest and the quickest well the Thai restaurant is
+25	always the cheapest but sometimes the food slow and the Italian restaurant has
+26	a good set menu but it's about 30% more expensive so many choices what do you
+27	Well, I'd quite like to go for Italian.
+28	I think I'll drive. Your route decision making really scares me.
+### 065
+0	Unit 8. Weighing up the options.
+1	James, we have to make some important decisions regarding the location of the new plant.
+2	I know. I was just thinking about that this morning.
+3	Now we can place it either near to the airport for fast air freight links,
+4	or near to the river for access to the ports in the sea.
+5	Well, in your opinion, what are the benefits of each?
+6	Well, if we're by the airport, then we can obviously use the air freight services
+7	and our response time and delivery speeds will be very impressive.
+8	What if we establish ourselves by the water?
+9	Well, our response times and delivery speeds will be slower,
+10	but we will be able to deliver a much larger quantity of goods at a much cheaper price.
+11	That's right. Not to mention that real estate by the water is much more realistically priced.
+12	I don't think we can afford a large warehouse by the airport.
+13	What I thought might be a good idea was to set up the main facility near the river
+14	and then a small office and storage facility near to the airport.
+15	Good idea. That way we can still ship products by the air and we have the option of expanding in the future in that direction if there's enough demand.
+16	Why don't we get the bill? I want to get back to the office and make some phone calls.
+17	Whose turn is it to pay?
+18	I forgot.
+19	Well, how about this? Either you pay for lunch or for dinner tonight. The choice is yours.
+20	I'll pay for dinner tonight and you can take care of this.
+21	Done deal.
+22	James, we have to make some important decisions regarding the location of the new plant.
+23	I know. I was just thinking about that this morning.
+24	Well in your opinion, what are the benefits of each?
+25	I don't think we could afford a large warehouse by the airport.
+26	Why don't we get the bill?
+27	I want to get back to the office and make some phone calls.
+28	Whose turn is it to pay?
+29	Well, how about this?
+30	Either you pay for lunch or for dinner tonight.
+31	The choice is yours.
+32	I'll pay for dinner tonight and you can take care of this.
+### 066
+0	Unit 9. Check this before we go, will you?
+1	Hey James, what day did we say we were going to the bookstore?
+2	I think I told you that we would go together on Tuesday.
+3	Okay, thanks for reminding me. I nearly forgot.
+4	You do realize that today is Tuesday. Are you still free to go to the bookstore with me?
+5	Yeah, sure. I'm ready to go. I just needed to check with you to see when we plan to go. That's all
+6	Okay
+7	Before we go though, I need you to clarify these numbers with me
+8	Okay, have a look at the third column and tell me if you think the export estimate is right
+9	Yes, they're they seem to be correct
+10	If we are expecting a 20% increase in export volume from 200,000 tons a year,
+11	then your calculation of 240,000 tons a year is right on.
+12	Okay, I thought so. I just wanted you to have a look at it to make sure that I hadn't made any mistakes.
+13	Can you take a look at the car allowance also?
+14	Yeah, these look good too.
+15	Let's see, if we have 7 managers and the allowance is $15,000 a year, then your calculation
+16	of $105,000 a year is right.
+17	Okay, one last one for you.
+18	Our total company social contribution is 1% of our net profit.
+19	That's right.
+20	Do you think we should increase it?
+21	I think there's no need for that.
+22	Okay. Hey, are you feeling okay?
+23	Yeah, I'm fine.
+24	Maybe I'm just a little bit tired.
+25	All these numbers are making me feel very confused.
+26	I'm really afraid that I might make some errors.
+27	If you do look a little pale,
+28	why don't you go take a rest while I meet with Sue?
+29	That would be a good idea.
+30	Then, if this meeting goes well, we won't have to worry about working with numbers so much, and we can focus on more important things.
+31	That would be so nice.
+32	Hey James, what day did we say we were going to the bookstore?
+33	I think I told you that we would go together on Tuesday.
+34	Before we go though, I need you to clarify these numbers with me.
+35	I just wanted you to have a look at it to make sure that I hadn't made any mistakes.
+36	Can you take a look at the car allowance also?
+37	That's right. Do you think we should increase it?
+38	All these numbers are making me feel very confused.
+39	I'm really afraid that I might make some errors.
+40	You do look a little pale.
+41	Why don't you go take a rest while I meet with Sue?
+42	Unit 9. Check this before we go, will you?
+43	Hey James, what day did we say we were going to the bookstore?
+44	I think I told you that we would go together on Tuesday.
+45	Okay, thanks for reminding me. I nearly forgot.
+46	You do realize that today is Tuesday. Are you still free to go to the bookstore with me?
+47	Yeah, sure. I'm ready to go. I just needed to check with you to see when we had planned to go. That's all.
+48	Okay. Before we go, though, I need you to clarify these numbers with me.
+49	Okay.
+50	Have a look at the third column and tell me if you think the export estimate is right.
+51	Yes, they are. They seem to be correct.
+52	If we are expecting a 20% increase in export volume from 200,000 tons a year,
+53	then your calculation of 240,000 tons a year is right on.
+54	Okay, I thought so. I just wanted you to have a look at it to make sure that I hadn't made any mistakes.
+55	Can you take a look at the car allowance also?
+56	Yeah, these look good too.
+57	See, if we have seven managers and the allowance is $15,000 a year,
+58	then your calculation of $105,000 a year is right.
+59	Okay, one last one for you.
+60	Our total company social contribution is 1% of our net profit.
+61	That's right. Do you think we should increase it?
+62	I think there's no need for that.
+63	Okay. Hey, are you feeling okay?
+64	Yeah, I'm fine. Maybe I'm just a little bit tired.
+65	All these numbers are making you feel very confused.
+66	I'm really afraid that I might make some errors.
+67	If you do look a little pale,
+68	why don't you go take a rest while I meet with Sue?
+69	That would be a good idea.
+70	Then, if this meeting goes well,
+71	we won't have to worry about working with numbers so much,
+72	and we can focus on more important things.
+73	That would be so nice.
+74	Hey, James, what day did we say we were going to the bookstore?
+75	I think I told you that we would go together on Tuesday.
+76	Before we go, though, I need you to clarify these numbers with me.
+77	I just wanted you to have a look at it to make sure that I hadn't made any mistake.
+78	Can you take a look at the car allowance also?
+79	That's right. Do you think we should increase it?
+80	All these numbers are making me feel very confused.
+81	I'm really afraid that I might make some errors.
+82	You do look a little pale.
+83	Why don't you go take a rest while I meet with Sue?
+### 067
+0	Unit 10. Meetings.
+1	Hello, Mrs. Stewart.
+2	Hi, Sue. Thank you so much for coming on such short notice.
+3	Thank you.
+4	Please sit.
+5	Well, you usually only call for my services during task time, so I figure it must be important.
+6	Actually, it is kind of important. Very important really.
+7	Really? What is it you would like me to do?
+8	Well, I would like you to look over these calculations that James and I have prepared
+9	and let me know if you think there's anything that's wrong or that you're unsure of.
+10	Would you like me to just look over these figures or actually recalculate everything by myself?
+11	If it's not too much trouble, could you also make your own calculations?
+12	I think that would be a much more thorough way of doing things, don't you?
+13	And also a lot more time consuming.
+14	Time consuming, yes.
+15	So let me tell you what I would like you to do.
+16	Look over these and I think that you'll be able to figure out what we're up to.
+17	Yes, and then?
+18	And then, if you're interested and available,
+19	I'd like to hire you as the financial consultant for this project
+20	So in other words, you would like to offer me a job. That's right. If you'd like
+21	What is it that you're doing or is it a secret? No, it's no secret. We're going to expand our business
+22	Is that so? Yes, that's right paper bags paper bags
+23	paper bags to China
+24	Paper bags to China. Hmm sounds interesting. Okay
+25	Count me in.
+26	Hi, Sue. Thank you so much for coming on such short notice.
+27	What is it you would like me to do?
+28	Well, I would like you to look over these calculations that James and I have prepared.
+29	And let me know if you think there's anything that's wrong or that you're unsure of.
+30	If you're interested and available, I'd like to hire you as the financial consultant for this project.
+31	So in other words, you would like to offer me a job.
+32	What is it that you are doing? Or is it a secret?
+33	Chris!
+### 068
+0	Unit 11. Offering possibilities.
+1	Wake up.
+2	I am awake. What time is it?
+3	It's dinner time. Hey, I've got some good news and some bad news for you.
+4	Give me the good news first.
+5	Okay. Sue is going to join our team.
+6	That is great. What's the bad news?
+7	The bad news is I'm taking her out to dinner to celebrate her joining our team.
+8	I thought you and I were supposed to go shopping.
+9	Well, I'm sorry, but something else has come up and it's late now.
+10	Besides, we can go shopping tomorrow.
+11	I suppose so. Are you expecting me to have dinner with you guys?
+12	Only if you feel like it. Otherwise you can go home or you can stay here and work on the new proposal.
+13	Maybe I'll just stay here and work because there's a lot to be finalized before we can meet with our bank next week.
+14	Okay. Do you want me to bring you anything to eat?
+15	Good idea. Maybe just a hamburger and some french fries.
+16	Okay. Would you like cheese on that?
+17	No thanks. And no mayonnaise either. I hate that stuff.
+18	Hey, I've got some good news and some bad news for you.
+19	Give me the good news first.
+20	The bad news is I'm taking her out to dinner to celebrate her joining her team.
+21	I thought you and I were supposed to go shopping.
+22	Well, I'm sorry, but something else has come up and, well, it's late now.
+23	Besides, we can go shopping tomorrow.
+24	are you expecting me to have dinner with you guys maybe I'll just stay here and
+25	work there's a lot to be finalized before we can meet with our bank next
+26	week do you want me to bring you anything to eat
+### 069
+0	So who from the bank are we supposed to be meeting with?
+1	Well either Mr. Jones, the bank manager, or Mr. Smith, the bank chairman.
+2	Well, who do you think we can get a better deal with?
+3	Do you remember the last time he met with them?
+4	Mr. Jones gave us a $500,000 loan and then the Chairman tempted us in later with a $600,000
+5	loan and a 20% overdraft facility.
+6	That's right.
+7	So why not just make an appointment with Mr. Smith then?
+8	Because Jones says that Smith is out of the country and he doesn't know when to be back.
+9	It seems as though Mr. Jones is intent on making things difficult for us.
+10	It seems so.
+11	Well, we may need to take our business elsewhere.
+12	I'm already one step ahead of you. I've already begun contacting other banks.
+13	Good job. Find out what you can about foreign banks, too.
+14	Maybe I should join you and Sue for dinner.
+15	We could discuss this whole banking matter more.
+16	Okay, but this is a social dinner to welcome Sue, not a business dinner.
+17	All work and no play is not a balanced lifestyle, James.
+18	Perhaps I'd better stay here and work then.
+19	Up to you. Work or relax. You can stay here or go out to dinner as you like.
+20	So, uh, who from the bank are we supposed to be meeting with?
+21	Well, either Mr. Jones, the bank manager, or Mr. Smith, the bank chairman.
+22	Well, who do you think we can get a better deal with?
+23	Do you remember the last time we met with them?
+24	So why not just make an appointment with Mr. Smith then?
+25	Well, we may need to take our business elsewhere.
+26	I'm already one step ahead of you. I've already begun contacting other banks.
+27	Good job. Find out what you can about foreign banks too.
+28	.
+### 070
+0	Unit 13, expressing a wish.
+1	I wish it was Friday.
+2	Why do you wish that?
+3	Because Friday is my favorite day.
+4	It's the day before the weekend and that means I can relax.
+5	Out of all the things in the world to wish for, you wish it could be Friday?
+6	Yeah, sure. What would you wish for?
+7	Well, have you ever heard of the saying, if wishes were horses, then beggars would ride?
+8	That old saying. My father used to tell that to me all the time.
+9	In fact, my grandfather used to say it to my father all the time.
+10	Those are words of wisdom.
+11	Let me tell you, James, I don't wish for anything.
+12	You don't?
+13	No, I don't.
+14	I set goals for myself,
+15	and then I do whatever I have to to achieve that goal.
+16	Whoa.
+17	Yeah. Whoa, James.
+18	I don't wish for things that I can't have.
+19	I set goals, goals for anything,
+20	and in that way, I can achieve anything I want.
+21	That's deep.
+22	So ask yourself, James,
+23	would you rather have wishes that may never come true,
+24	or set goals for yourself that you can achieve.
+25	I like your way of thinking.
+26	Hey, by the way, did you contact our bank manager?
+27	Yes, I did.
+28	And I told him that we would like to arrange a meeting with the bank chairman.
+29	I hope he didn't seem upset that we were going around him.
+30	Did he seem okay?
+31	He probably wasn't expecting this.
+32	I don't think he was overly surprised.
+33	I just hope he doesn't try to block our meeting with the chairman.
+34	Yes, I agree. I hope he doesn't try anything funny with us. I really need this meeting to go forward.
+35	Out of all the things in the world to wish for, you wish it could be Friday?
+36	I set goals for myself, and then I do whatever I have to to achieve that goal.
+37	Would you rather have wishes that may never come true, or set goals for yourself that you can achieve?
+38	I like your way of thinking.
+39	Hey, by the way, did you contact our bank manager?
+40	Yes, I did. And I told him that we would like to arrange a meeting with the bank chairman.
+41	I hope he didn't seem upset that we were going around him.
+42	Did he seem okay? He probably wasn't expecting this.
+### 071
+0	Unit 14, trying to arrange the meeting.
+1	Hello.
+2	Hello, Mr. Brown. Thomas Jones of Floyds Bank is holding for you on Line 3.
+3	Thank you, Anna.
+4	Hello, James Brown speaking.
+5	Hello, Mr. Brown. This is Thomas Jones calling from Floyd's Bank. How are you today?
+6	Well, hello, Mr. Jones. How nice of you to call.
+7	Have you managed to arrange a meeting with Mr. Smith for us yet?
+8	Not yet. Making a meeting with Mr. Smith is easier said than done.
+9	Perhaps you'd find it more convenient to speak with me.
+10	Really?
+11	You do know that we were really hoping to get in to see him before the end of the fiscal year.
+12	Yes, well, as you know, Mr. Smith is a very busy man.
+13	And we are all very busy, running our own businesses, you know.
+14	So both Mr. Stewart and myself really hope that you will find a way to fit us into Mr.
+15	Smith's very busy schedule.
+16	I fully understand how you feel, but I hope that you'd be as comfortable talking to me
+17	as you would with Mr. Smith if you could not see him.
+18	As I'm sure you are aware, impressive printing
+19	have been very good customers of your bank over the years.
+20	And as you know, we always strive to take care of our very best customers.
+21	Consequently, sometimes we would expect to be treated
+22	as loyal customers should be do you know impressive printing has done more than
+23	seven million dollars of business this year alone you know it'd be a real
+24	shame to have to take our business elsewhere wouldn't you agree mr. Jones
+25	okay I will liaise with mr. Smith's secretary later this afternoon and
+26	And we'll see what we can come up with for you.
+27	You do that, Mr. Jones.
+28	It was so nice talking to you.
+29	And I expect to be hearing from you very soon.
+30	Good day, Mr. Brown.
+31	Have you managed to arrange a meeting with Mr. Smith for us yet?
+32	Not yet. Making a meeting with Mr. Smith is easier said than done.
+33	Perhaps you'd find it more convenient to speak with me.
+34	You do know that we were really hoping to get in to see him before the end of the fiscal year.
+35	Yes, well, as you know, Mr. Smith is a very busy man.
+36	You know, it'd be a real shame to have to take our business elsewhere.
+37	Wouldn't you agree, Mr. Jones?
+38	It was so nice talking to you.
+39	And I expect to be hearing from you very soon.
+40	here.
+### 072
+0	Unit 15. How was the phone call?
+1	Come in.
+2	Did you speak to Mr. Jones yet?
+3	Yeah, just got off the phone with him about 20 minutes ago.
+4	Don't tell me. He was difficult, wasn't he?
+5	Let's just say that I made myself perfectly clear to him on this matter.
+6	Did he get your point?
+7	We'll see. He's going to call again.
+8	What if he remains unable to help us?
+9	He's able to help us. The question is, does he want to help us?
+10	We can't really afford to waste too much time with him.
+11	What about the other banks? What have you found out about them?
+12	Well, Barkley and T.S.B. know us by reputation, and they're both interested.
+13	Good.
+14	That's good.
+15	They both said that we could make an appointment with them whenever it's convenient for us.
+16	Great.
+17	Well, I like that.
+18	And what have you found out about the foreign banks?
+19	Well, I found this one bank called China Global.
+20	They have offices in the United States, and they have programs to assist in the
+21	setup of new businesses.
+22	Really? That sounds promising. Have you scheduled an appointment with them?
+23	No, not yet.
+24	Do so. Make it for as soon as possible.
+25	Okay, done.
+26	I've never worked with a foreign bank before. There could be some very exciting opportunities here.
+27	Don't tell me. He was difficult, wasn't he?
+28	Well, let's just say that I made myself perfectly clear to him on this matter.
+29	What if he remains unable to help us?
+30	He's able to help us.
+31	The question is, does he want to help us?
+32	We can't really afford to waste too much time with him.
+33	Barkley and TSB know us by reputation. They're both interested.
+34	And what have you found out about the foreign banks?
+35	Have you scheduled an appointment with them?
+36	I've never worked with a foreign bank before.
+37	There could be some very exciting opportunities here.

@@ -1,0 +1,1350 @@
+{
+ "059": {
+  "topic": "Đưa ra ý kiến, đề xuất và tìm phương án thay thế",
+  "level": "Trung cấp",
+  "summary": "Hai đối tác bàn về kế hoạch xuất khẩu túi giấy sang Trung Quốc và tìm phương án thay thế ít rủi ro hơn. Bài giúp bạn đề xuất, nêu ý kiến cá nhân và dùng 'Why don't you…?'.",
+  "points": [
+   {
+    "title": "Đề xuất với How about / Why don't you",
+    "formula": "How about + this / V-ing …? | Why don't you + V (nguyên mẫu) …?",
+    "explain": "Hai cấu trúc này dùng để gợi ý một cách lịch sự. Sau 'Why don't you' luôn là động từ nguyên mẫu không 'to'. 'How about' theo sau là danh từ, V-ing hoặc 'this'.",
+    "examples": [
+     {
+      "line": 15,
+      "en": "How about this? We borrow the money from the bank and we set up a brand new facility."
+     },
+     {
+      "line": 18,
+      "en": "Okay, sounds like a better idea. Why don't you work on the new numbers, and we'll discuss it tomorrow morning."
+     }
+    ],
+    "extra": [
+     {
+      "en": "How about we try a different supplier?",
+      "vi": "Hay là chúng ta thử một nhà cung cấp khác?"
+     }
+    ]
+   },
+   {
+    "title": "Diễn đạt ý kiến: I reckon / I figure / I think",
+    "formula": "I reckon / I figure / I think + (that) + S + V …",
+    "explain": "Đây là cách nói thân mật để đưa ra nhận định cá nhân, nghĩa gần như 'tôi cho rằng'. Có thể bỏ 'that' phía sau. Dùng nhiều trong hội thoại hằng ngày hơn là văn viết trang trọng.",
+    "examples": [
+     {
+      "line": 5,
+      "en": "and I reckon that I need $500,000 American dollars for the packaging facility and another $250,000 American dollars for the marketing."
+     },
+     {
+      "line": 8,
+      "en": "Yes, I know. I figure I can save money by using our existing facilities and retraining the staff."
+     },
+     {
+      "line": 14,
+      "en": "Well, can you think of a better solution? Because I think this is an opportunity that we definitely should not miss."
+     }
+    ],
+    "extra": [
+     {
+      "en": "I reckon it will take two weeks.",
+      "vi": "Tôi đoán là sẽ mất hai tuần."
+     }
+    ]
+   },
+   {
+    "title": "Should trong câu hỏi: Why should we change?",
+    "formula": "Why should + S + V (nguyên mẫu) …?",
+    "explain": "'Should' nói về điều nên làm hoặc cần thiết. Trong câu hỏi 'Why should…?' người nói thể hiện sự nghi ngờ, muốn biết lý do phải làm điều đó. 'Should not' dùng để khuyên đừng làm.",
+    "examples": [
+     {
+      "line": 26,
+      "en": "We're the number one firm in town. Why should we change?"
+     },
+     {
+      "line": 29,
+      "en": "Because I think this is an opportunity that we definitely should not miss."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "How much investment would you need?",
+    "vi": "Bạn cần bao nhiêu vốn đầu tư?",
+    "use": "Hỏi về số vốn cần có."
+   },
+   {
+    "en": "Have you thought about the alternatives?",
+    "vi": "Bạn đã nghĩ đến các phương án thay thế chưa?",
+    "use": "Nhắc người khác cân nhắc lựa chọn khác."
+   },
+   {
+    "en": "How about this?",
+    "vi": "Thế này thì sao?",
+    "use": "Mở đầu một đề xuất mới."
+   },
+   {
+    "en": "Why don't you work on the new numbers?",
+    "vi": "Sao bạn không làm lại các con số mới?",
+    "use": "Gợi ý nhẹ nhàng."
+   },
+   {
+    "en": "We have something to fall back on.",
+    "vi": "Chúng ta có thứ để dự phòng.",
+    "use": "Nói về phương án dự phòng."
+   }
+  ],
+  "mistakes": [
+   "Sau “Why don't you” dùng động từ nguyên mẫu: nói “Why don't you work…”, không nói “Why don't you to work…”.",
+   "“Alternative” (phương án thay thế) khác “alternate” (luân phiên); đừng dùng lẫn."
+  ]
+ },
+ "060": {
+  "topic": "Gọi món và giao tiếp tại nhà hàng",
+  "level": "Sơ cấp",
+  "summary": "Một thực khách đến nhà hàng, gọi rượu, món chính, tráng miệng rồi thanh toán. Bài giúp bạn nắm các câu lịch sự khi gọi món và trả tiền.",
+  "points": [
+   {
+    "title": "Lời mời và yêu cầu lịch sự với Would you like / Can I / Could I",
+    "formula": "Would you like + danh từ / to V …? | Can/Could I + V …, please?",
+    "explain": "'Would you like…?' dùng để mời hoặc đề nghị một cách lịch sự, trang trọng hơn 'Do you want'. 'Can I' và 'Could I' dùng để xin phép hoặc yêu cầu, 'Could' lịch sự hơn. Thêm 'please' để nghe nhã nhặn.",
+    "examples": [
+     {
+      "line": 7,
+      "en": "Would you like a drink with your meal, sir?"
+     },
+     {
+      "line": 33,
+      "en": "Would you like some dessert?"
+     },
+     {
+      "line": 48,
+      "en": "Could I have the bill, please?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Could I have the menu, please?",
+      "vi": "Cho tôi xem thực đơn được không?"
+     }
+    ]
+   },
+   {
+    "title": "I'll have… – quyết định gọi món ngay lúc nói",
+    "formula": "I'll + V …",
+    "explain": "'I'll' (I will) dùng khi bạn quyết định ngay tại thời điểm nói, rất phổ biến khi gọi món. 'I'll have' nghĩa là 'cho tôi món…'.",
+    "examples": [
+     {
+      "line": 10,
+      "en": "Okay. I'll have a bottle of the house red, please."
+     },
+     {
+      "line": 35,
+      "en": "Yes, I'll have a chocolate eclair, please."
+     }
+    ],
+    "extra": [
+     {
+      "en": "I'll have the soup, please.",
+      "vi": "Cho tôi món súp."
+     }
+    ]
+   },
+   {
+    "title": "Would rather và Shall I …?",
+    "formula": "I'd rather + V (nguyên mẫu) | Shall I + V …?",
+    "explain": "'I'd rather pay now' nghĩa là 'tôi thích trả ngay hơn', sau 'would rather' là động từ nguyên mẫu không 'to'. 'Shall I…?' dùng để đề nghị làm giúp ai đó điều gì.",
+    "examples": [
+     {
+      "line": 51,
+      "en": "I'd rather pay now, please."
+     },
+     {
+      "line": 50,
+      "en": "Would you like to pay now, or shall I charge it to your room?"
+     },
+     {
+      "line": 21,
+      "en": "or shall I pour it now? I'll have a glass now please."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Table for one, please.",
+    "vi": "Cho một bàn cho một người.",
+    "use": "Nói với nhân viên khi vào nhà hàng."
+   },
+   {
+    "en": "How would you like it cooked?",
+    "vi": "Bạn muốn nấu chín mức nào?",
+    "use": "Nhân viên hỏi mức chín của món bít tết."
+   },
+   {
+    "en": "Is everything okay, sir?",
+    "vi": "Mọi thứ ổn chứ ạ?",
+    "use": "Nhân viên hỏi thăm khách."
+   },
+   {
+    "en": "Could I have the bill, please?",
+    "vi": "Cho tôi xin hoá đơn.",
+    "use": "Yêu cầu thanh toán."
+   },
+   {
+    "en": "Is service included?",
+    "vi": "Đã bao gồm phí phục vụ chưa?",
+    "use": "Hỏi về phí dịch vụ."
+   },
+   {
+    "en": "You can keep the change.",
+    "vi": "Bạn cứ giữ tiền thừa.",
+    "use": "Boa cho nhân viên."
+   }
+  ],
+  "mistakes": [
+   "Không nên nói “I want a steak” với nhân viên; nói “I'll have a steak, please” hoặc “I'd like a steak” để lịch sự hơn.",
+   "Sau “I'd rather” không dùng “to”: nói “I'd rather pay now”, không nói “I'd rather to pay now”."
+  ]
+ },
+ "061": {
+  "topic": "Hỏi để làm rõ và nêu nghi vấn một cách lịch sự",
+  "level": "Trung cấp",
+  "summary": "Hai đồng nghiệp rà soát số liệu kế toán và phát hiện một khoản chi có thể bị xếp sai loại. Bài dạy cách hỏi nghi vấn, đưa lời khuyên và dùng câu điều kiện.",
+  "points": [
+   {
+    "title": "Should / Shouldn't để nêu điều nên hoặc không nên",
+    "formula": "Should(n't) + S + V …? | S + should + V …",
+    "explain": "'Shouldn't that be…?' là cách hỏi lịch sự để chỉ ra điều có vẻ sai hoặc chưa đúng. 'Should' diễn tả điều nên làm, còn dạng phủ định dùng khi bạn nghĩ điều đó không hợp lý.",
+    "examples": [
+     {
+      "line": 12,
+      "en": "Shouldn't that be a variable cost?"
+     },
+     {
+      "line": 13,
+      "en": "Technically speaking, yes, it should be a variable cost."
+     },
+     {
+      "line": 22,
+      "en": "We should be doing everything by the book."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Câu điều kiện loại 1 với If",
+    "formula": "If + S + V (hiện tại), S + can/will + V",
+    "explain": "Câu điều kiện loại 1 nói về khả năng có thể xảy ra ở hiện tại hoặc tương lai. Mệnh đề If dùng hiện tại đơn, mệnh đề chính dùng can/will hoặc câu mệnh lệnh. Không dùng 'will' trong mệnh đề If.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "That's tough, but I've done this a few times before. If you'd like, you can double check all of my calculations."
+     },
+     {
+      "line": 6,
+      "en": "Okay, well, take a look at what I have. If you have any questions or comments, please feel free to ask."
+     },
+     {
+      "line": 23,
+      "en": "Well, if we aren't actually breaking any laws,"
+     }
+    ],
+    "extra": [
+     {
+      "en": "If you have any problem, call me.",
+      "vi": "Nếu bạn có vấn đề gì, hãy gọi tôi."
+     }
+    ]
+   },
+   {
+    "title": "Thì hiện tại hoàn thành: I've done / You've entered",
+    "formula": "S + have/has + V3/V-ed",
+    "explain": "Thì hiện tại hoàn thành nói về trải nghiệm hoặc hành động đã xảy ra nhưng còn liên quan đến hiện tại. 'I've done this a few times before' nói về kinh nghiệm. 'You've entered…' nêu kết quả hiện còn thấy.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "That's tough, but I've done this a few times before. If you'd like, you can double check all of my calculations."
+     },
+     {
+      "line": 9,
+      "en": "You've entered the legal charges under the fixed cost heading."
+     },
+     {
+      "line": 28,
+      "en": "That's tough, but I've done this a few times before."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Do you want some help?",
+    "vi": "Bạn có cần giúp không?",
+    "use": "Đề nghị giúp đỡ."
+   },
+   {
+    "en": "If you have any questions, please feel free to ask.",
+    "vi": "Nếu có câu hỏi, cứ hỏi nhé.",
+    "use": "Mời người khác hỏi thêm."
+   },
+   {
+    "en": "Are you sure that's correct?",
+    "vi": "Bạn chắc là đúng chứ?",
+    "use": "Nghi ngờ nhẹ nhàng."
+   },
+   {
+    "en": "Strictly speaking, no.",
+    "vi": "Nói một cách chặt chẽ thì không.",
+    "use": "Nêu sự thật với chút e dè."
+   },
+   {
+    "en": "We should be doing everything by the book.",
+    "vi": "Chúng ta nên làm mọi thứ đúng quy định.",
+    "use": "Nhắc tuân thủ luật lệ."
+   }
+  ],
+  "mistakes": [
+   "Không dùng “will” sau If: nói “If you have questions”, không nói “If you will have questions”.",
+   "Sau “should” dùng động từ nguyên mẫu: “It should be a variable cost”, không nói “should to be”."
+  ]
+ },
+ "062": {
+  "topic": "Xin ý kiến, đồng ý và đề xuất ý tưởng",
+  "level": "Trung cấp",
+  "summary": "Hai người bàn về việc thuê chuyên gia tư vấn bên ngoài để xử lý số liệu. Bài giúp bạn xin ý kiến, bày tỏ đồng ý và gợi ý một người phù hợp.",
+  "points": [
+   {
+    "title": "What do you think if…? và How about…?",
+    "formula": "What do you think if + S + V …? | How about + tên người / V-ing?",
+    "explain": "'What do you think if we…?' dùng để thăm dò ý kiến về một kế hoạch. Mệnh đề sau 'if' ở hiện tại đơn. 'How about Sue?' là cách gợi ý một người hoặc một lựa chọn.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "What do you think if we bring in somebody from outside the company to help with the figures?"
+     },
+     {
+      "line": 12,
+      "en": "Yes, actually. How about Sue?"
+     },
+     {
+      "line": 19,
+      "en": "What do you think if we bring in somebody from outside the company to help with the"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Cách đồng ý: I agree / Fair enough / Your reasons are solid",
+    "formula": "I agree. | Fair enough. | Your reasons are solid.",
+    "explain": "Nên biết nhiều cách đồng ý để hội thoại tự nhiên hơn. 'I agree' là cách chuẩn, 'Fair enough' nghĩa là 'cũng hợp lý', còn 'Your reasons are solid' khen lập luận của đối phương chắc chắn.",
+    "examples": [
+     {
+      "line": 10,
+      "en": "I agree. Your reasons are solid."
+     },
+     {
+      "line": 8,
+      "en": "Fair enough."
+     },
+     {
+      "line": 24,
+      "en": "Your reasons are solid."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Mệnh đề quan hệ: who / which",
+    "formula": "Danh từ + who / which / that + V …",
+    "explain": "'Who' bổ nghĩa cho người, 'which' cho vật. Ví dụ 'the woman who prepares our taxes' là người phụ nữ làm thuế cho chúng ta. Mệnh đề quan hệ giúp xác định rõ đang nói đến ai.",
+    "examples": [
+     {
+      "line": 14,
+      "en": "Sue Strobel, the financial consultant, the woman who prepares our corporate taxes every year."
+     },
+     {
+      "line": 11,
+      "en": "Well, I'm happy you agree. Can you think of anyone who may be qualified for the position?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "The man who called you is my boss.",
+      "vi": "Người đàn ông đã gọi bạn là sếp của tôi."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What do you think if we bring in somebody from outside?",
+    "vi": "Bạn nghĩ sao nếu chúng ta mời người ngoài vào?",
+    "use": "Hỏi ý kiến về kế hoạch."
+   },
+   {
+    "en": "Fair enough.",
+    "vi": "Cũng hợp lý.",
+    "use": "Chấp nhận quan điểm của người khác."
+   },
+   {
+    "en": "Can you think of anyone who may be qualified?",
+    "vi": "Bạn có nghĩ ra ai đủ trình độ không?",
+    "use": "Hỏi gợi ý nhân sự."
+   },
+   {
+    "en": "Why don't we call her to see if she's available?",
+    "vi": "Sao ta không gọi hỏi xem cô ấy rảnh không?",
+    "use": "Đề xuất hành động."
+   },
+   {
+    "en": "She works on a freelance basis.",
+    "vi": "Cô ấy làm việc tự do.",
+    "use": "Nói về hình thức làm việc."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I am agree”; nói “I agree” vì agree là động từ thường.",
+   "Sau “who” trong mệnh đề quan hệ, động từ chia theo danh từ đứng trước: “the woman who prepares”, không dùng “prepare”."
+  ]
+ },
+ "063": {
+  "topic": "Đặt lịch hẹn qua điện thoại",
+  "level": "Sơ cấp",
+  "summary": "Trợ lý gọi điện đặt lịch hẹn với chuyên gia tư vấn tài chính. Bài dạy cách mở đầu cuộc gọi, đề xuất giờ hẹn và nhờ người khác sắp xếp.",
+  "points": [
+   {
+    "title": "Đề nghị lịch sự bằng I'd like to và Please",
+    "formula": "I'd like to + V …. | Please + V …",
+    "explain": "'I'd like to' (I would like to) thể hiện mong muốn một cách lịch sự. Câu mệnh lệnh có 'please' như 'Please set up an appointment' nghe nhã nhặn hơn khi nhờ người khác.",
+    "examples": [
+     {
+      "line": 1,
+      "en": "Anna, please set up an appointment with Sue Strobel, the financial consultant. I'd like to meet with her as soon as possible."
+     },
+     {
+      "line": 22,
+      "en": "I'd like to meet with her as soon as possible."
+     },
+     {
+      "line": 21,
+      "en": "Anna, please set up an appointment with Sue Strobel, the financial consultant."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Thì hiện tại hoàn thành: has asked",
+    "formula": "S + has/have + V3 + O",
+    "explain": "Dùng khi kết quả của hành động còn liên quan hiện tại. 'Dave Stewart has asked me to set up an appointment' cho thấy việc nhờ vừa xảy ra và tôi đang thực hiện. Với ngôi thứ ba số ít dùng 'has'.",
+    "examples": [
+     {
+      "line": 24,
+      "en": "Well, Dave Stewart has asked me to set up an appointment with you at your earliest convenience."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Đề xuất giờ hẹn với How about…?",
+    "formula": "How about + V-ing + địa điểm + at + giờ?",
+    "explain": "'How about meeting here at 3 p.m.?' là cách đề xuất thời gian, địa điểm. Dùng giới từ 'at' cho giờ cụ thể, 'on' cho ngày, 'in' cho buổi hoặc tháng.",
+    "examples": [
+     {
+      "line": 18,
+      "en": "How about meeting here at 3 p.m.?"
+     },
+     {
+      "line": 27,
+      "en": "How about meeting here at 3 p.m.?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "How about meeting on Friday morning?",
+      "vi": "Hay là gặp vào sáng thứ Sáu?"
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Please set up an appointment with her.",
+    "vi": "Hãy đặt lịch hẹn với cô ấy.",
+    "use": "Nhờ trợ lý sắp xếp cuộc hẹn."
+   },
+   {
+    "en": "At your earliest convenience.",
+    "vi": "Vào lúc thuận tiện sớm nhất của bạn.",
+    "use": "Cách nói lịch sự về thời gian."
+   },
+   {
+    "en": "What's on your mind?",
+    "vi": "Bạn đang nghĩ gì vậy?",
+    "use": "Hỏi lý do gọi hoặc điều đang bận tâm."
+   },
+   {
+    "en": "Anytime is fine.",
+    "vi": "Lúc nào cũng được.",
+    "use": "Thể hiện sự linh hoạt."
+   },
+   {
+    "en": "See you then.",
+    "vi": "Hẹn gặp lúc đó nhé.",
+    "use": "Chốt cuộc hẹn."
+   }
+  ],
+  "mistakes": [
+   "Không nói “at Tuesday”; nói “on Tuesday” vì dùng “on” với thứ trong tuần.",
+   "“Appointment” là cuộc hẹn công việc hoặc khám bệnh, đừng nhầm với “date” (hẹn hò)."
+  ]
+ },
+ "064": {
+  "topic": "Rủ ăn trưa và chọn quán",
+  "level": "Sơ cấp",
+  "summary": "Hai đồng nghiệp rủ nhau đi ăn trưa và cân nhắc giữa quán Thái, Ý hoặc Trung. Bài giúp bạn rủ rê, chọn phương án và dùng so sánh nhất.",
+  "points": [
+   {
+    "title": "Rủ rê và đề xuất: Do you want to… / Why don't we… / Shall we…",
+    "formula": "Do you want to + V? | Why don't we + V? | Shall we + V?",
+    "explain": "Dùng để mời hoặc rủ người khác làm gì đó. 'Shall we' khá lịch sự, 'Why don't we' thân mật. Sau 'Why don't we' và 'Shall we' là động từ nguyên mẫu không 'to'.",
+    "examples": [
+     {
+      "line": 1,
+      "en": "Do you want to go for lunch?"
+     },
+     {
+      "line": 3,
+      "en": "A horse, you say? Well why don't we go for French food then?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "So sánh hơn và so sánh nhất",
+    "formula": "the + adj-est / the most + adj | adj-er / more + adj + than",
+    "explain": "Tính từ ngắn thêm -est (cheapest, quickest) khi nói nhất. Tính từ dài dùng 'more' khi so sánh hơn, ví dụ 'more expensive'. 'Whichever one is cheapest' nghĩa là cái nào rẻ nhất cũng được.",
+    "examples": [
+     {
+      "line": 6,
+      "en": "Whichever one is cheapest and the quickest because I want to get back here and finish"
+     },
+     {
+      "line": 8,
+      "en": "Well, the Thai restaurant is always the cheapest, but sometimes the food's slow."
+     },
+     {
+      "line": 9,
+      "en": "And the Italian restaurant has a good set menu, but it's about 30% more expensive."
+     }
+    ],
+    "extra": [
+     {
+      "en": "This hotel is more comfortable than that one.",
+      "vi": "Khách sạn này thoải mái hơn khách sạn kia."
+     }
+    ]
+   },
+   {
+    "title": "Dự định và quyết định: I think I'll / be going to",
+    "formula": "I think I'll + V | S + be going to + V",
+    "explain": "'I think I'll drive' dùng khi bạn vừa quyết định. 'Where are you going to park?' hỏi về kế hoạch hoặc dự định. 'Hopefully we'll be able to…' thể hiện hy vọng.",
+    "examples": [
+     {
+      "line": 17,
+      "en": "Well, I think I'll drive. Your route decision making really scares me."
+     },
+     {
+      "line": 18,
+      "en": "So where are you going to park?"
+     },
+     {
+      "line": 19,
+      "en": "Well, hopefully we'll be able to park outside the restaurant."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Do you want to go for lunch?",
+    "vi": "Bạn muốn đi ăn trưa không?",
+    "use": "Rủ ai đó đi ăn."
+   },
+   {
+    "en": "What do you fancy?",
+    "vi": "Bạn thích món gì?",
+    "use": "Hỏi sở thích ăn uống (Anh-Anh)."
+   },
+   {
+    "en": "I'm in the mood for pizza today.",
+    "vi": "Hôm nay tôi thèm pizza.",
+    "use": "Nói về món muốn ăn."
+   },
+   {
+    "en": "What do you reckon?",
+    "vi": "Bạn thấy sao?",
+    "use": "Hỏi ý kiến thân mật."
+   },
+   {
+    "en": "We'll have to wait and see.",
+    "vi": "Chúng ta cứ chờ xem sao.",
+    "use": "Khi chưa chắc chắn về kết quả."
+   }
+  ],
+  "mistakes": [
+   "Không nói “more cheap”; tính từ ngắn dùng “cheaper”, “cheapest”.",
+   "Không nói “the most cheapest”; chỉ dùng một dạng: “the cheapest”."
+  ]
+ },
+ "065": {
+  "topic": "So sánh lựa chọn và thảo luận ưu nhược điểm",
+  "level": "Trung cấp",
+  "summary": "Hai đối tác cân nhắc đặt nhà máy gần sân bay hay gần sông, rồi chọn giải pháp dung hoà. Bài dùng nhiều câu điều kiện, so sánh và cấu trúc Either…or.",
+  "points": [
+   {
+    "title": "Câu điều kiện loại 1 và What if…?",
+    "formula": "If + S + V (hiện tại), S + will/can + V | What if + S + V?",
+    "explain": "Dùng để nói về kết quả có thể xảy ra nếu một điều kiện được thực hiện. 'What if we establish ourselves by the water?' là cách hỏi 'chuyện gì xảy ra nếu…'. Mệnh đề If dùng hiện tại đơn, không dùng will.",
+    "examples": [
+     {
+      "line": 6,
+      "en": "Well, if we're by the airport, then we can obviously use the air freight services"
+     },
+     {
+      "line": 7,
+      "en": "and our response time and delivery speeds will be very impressive."
+     },
+     {
+      "line": 8,
+      "en": "What if we establish ourselves by the water?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "So sánh hơn: slower, cheaper, much larger",
+    "formula": "adj-er / more + adj + than; much + so sánh hơn",
+    "explain": "Dùng 'much' trước tính từ so sánh để nhấn mạnh sự khác biệt lớn: 'much cheaper', 'much larger'. Tính từ ngắn thêm -er, tính từ dài dùng more.",
+    "examples": [
+     {
+      "line": 9,
+      "en": "Well, our response times and delivery speeds will be slower,"
+     },
+     {
+      "line": 10,
+      "en": "but we will be able to deliver a much larger quantity of goods at a much cheaper price."
+     },
+     {
+      "line": 11,
+      "en": "That's right. Not to mention that real estate by the water is much more realistically priced."
+     }
+    ],
+    "extra": [
+     {
+      "en": "Trains are much faster than buses here.",
+      "vi": "Ở đây tàu nhanh hơn xe buýt nhiều."
+     }
+    ]
+   },
+   {
+    "title": "Either … or … và Not to mention",
+    "formula": "Either + A + or + B | Not to mention + danh từ",
+    "explain": "'Either you pay for lunch or for dinner' nghĩa là một trong hai. Hai phần sau either và or cần cùng dạng ngữ pháp. 'Not to mention' dùng để thêm một ý nữa, nghĩa 'chưa kể'.",
+    "examples": [
+     {
+      "line": 19,
+      "en": "Well, how about this? Either you pay for lunch or for dinner tonight. The choice is yours."
+     },
+     {
+      "line": 30,
+      "en": "Either you pay for lunch or for dinner tonight."
+     },
+     {
+      "line": 11,
+      "en": "That's right. Not to mention that real estate by the water is much more realistically priced."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What are the benefits of each?",
+    "vi": "Lợi ích của từng cái là gì?",
+    "use": "Hỏi ưu điểm khi so sánh."
+   },
+   {
+    "en": "What if we establish ourselves by the water?",
+    "vi": "Nếu chúng ta đặt gần sông thì sao?",
+    "use": "Đặt giả thuyết."
+   },
+   {
+    "en": "Not to mention that…",
+    "vi": "Chưa kể là…",
+    "use": "Thêm một lý do."
+   },
+   {
+    "en": "Whose turn is it to pay?",
+    "vi": "Đến lượt ai trả tiền?",
+    "use": "Hỏi lượt trả tiền."
+   },
+   {
+    "en": "Done deal.",
+    "vi": "Chốt nhé.",
+    "use": "Đồng ý kết thúc thoả thuận."
+   }
+  ],
+  "mistakes": [
+   "Không nói “either you pay for lunch and for dinner”; luôn đi cặp “either … or”.",
+   "Không nói “much more cheaper”; chỉ dùng “much cheaper”."
+  ]
+ },
+ "066": {
+  "topic": "Kiểm tra số liệu, hỏi thăm sức khoẻ và khuyên nghỉ ngơi",
+  "level": "Trung cấp",
+  "summary": "Hai người kiểm tra số liệu xuất khẩu và phụ cấp, sau đó một người thấy mệt và được khuyên nghỉ. Bài dạy cách nhờ xác nhận, hỏi sức khoẻ và khuyên bảo.",
+  "points": [
+   {
+    "title": "Hỏi gián tiếp và nhờ làm rõ",
+    "formula": "tell me if + S + V … | I need you to + V",
+    "explain": "'Tell me if you think the estimate is right' là cách hỏi gián tiếp, trật tự từ như câu khẳng định (S + V) chứ không đảo. 'I need you to + V' dùng để nhờ ai đó làm việc.",
+    "examples": [
+     {
+      "line": 8,
+      "en": "Okay, have a look at the third column and tell me if you think the export estimate is right"
+     },
+     {
+      "line": 34,
+      "en": "Before we go though, I need you to clarify these numbers with me."
+     },
+     {
+      "line": 50,
+      "en": "Have a look at the third column and tell me if you think the export estimate is right."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Why don't you… và nhận xét You look + adj",
+    "formula": "Why don't you + V …? | You look + adj",
+    "explain": "'Why don't you go take a rest?' là lời khuyên thân mật. 'You look a little pale' dùng 'look' + tính từ để nói về vẻ ngoài. Có thể thêm 'a little' để giảm nhẹ mức độ.",
+    "examples": [
+     {
+      "line": 41,
+      "en": "Why don't you go take a rest while I meet with Sue?"
+     },
+     {
+      "line": 40,
+      "en": "You do look a little pale."
+     },
+     {
+      "line": 83,
+      "en": "Why don't you go take a rest while I meet with Sue?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Make + O + V: making me feel confused",
+    "formula": "S + make + O + V (nguyên mẫu) / adj",
+    "explain": "Cấu trúc 'make someone feel…' nghĩa là khiến ai đó cảm thấy. Sau 'make' là tân ngữ rồi động từ nguyên mẫu không 'to'. Ví dụ: 'All these numbers are making me feel very confused.'",
+    "examples": [
+     {
+      "line": 38,
+      "en": "All these numbers are making me feel very confused."
+     },
+     {
+      "line": 80,
+      "en": "All these numbers are making me feel very confused."
+     }
+    ],
+    "extra": [
+     {
+      "en": "This noise makes me feel tired.",
+      "vi": "Tiếng ồn này làm tôi thấy mệt."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I nearly forgot.",
+    "vi": "Tôi suýt quên.",
+    "use": "Khi gần như quên điều gì."
+   },
+   {
+    "en": "Are you feeling okay?",
+    "vi": "Bạn thấy ổn không?",
+    "use": "Hỏi thăm sức khoẻ."
+   },
+   {
+    "en": "You do look a little pale.",
+    "vi": "Trông bạn hơi xanh xao đấy.",
+    "use": "Nhận xét sắc mặt."
+   },
+   {
+    "en": "I just wanted you to have a look at it.",
+    "vi": "Tôi chỉ muốn bạn xem qua nó.",
+    "use": "Nhờ kiểm tra giúp."
+   },
+   {
+    "en": "Why don't you go take a rest?",
+    "vi": "Sao bạn không đi nghỉ một lát?",
+    "use": "Khuyên ai đó nghỉ ngơi."
+   }
+  ],
+  "mistakes": [
+   "Không nói “make me to feel”; sau “make” dùng động từ nguyên mẫu không “to”.",
+   "Nói “make errors” hoặc “make mistakes”, không nói “do errors”."
+  ]
+ },
+ "067": {
+  "topic": "Mở đầu cuộc họp và đề nghị công việc",
+  "level": "Trung cấp",
+  "summary": "Một người đến họp để nhận lời mời làm tư vấn tài chính cho dự án. Bài giúp bạn hỏi yêu cầu công việc, đề nghị và đưa lời mời lịch sự.",
+  "points": [
+   {
+    "title": "Would you like me to… / Could you… – đề nghị và nhờ vả",
+    "formula": "Would you like me to + V …? | Could you (also) + V …?",
+    "explain": "'Would you like me to…?' dùng để hỏi xem người kia có muốn bạn làm gì không. 'Could you…?' dùng để nhờ vả lịch sự. 'If it's not too much trouble' làm lời nhờ nhẹ nhàng hơn.",
+    "examples": [
+     {
+      "line": 10,
+      "en": "Would you like me to just look over these figures or actually recalculate everything by myself?"
+     },
+     {
+      "line": 11,
+      "en": "If it's not too much trouble, could you also make your own calculations?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Mệnh đề If với interested/available",
+    "formula": "If + S + be + adj, S + would like to + V",
+    "explain": "'If you're interested and available, I'd like to hire you' nói về điều kiện thật và kết quả là lời đề nghị. 'I'd like to' dùng để đưa ra lời đề nghị chính thức.",
+    "examples": [
+     {
+      "line": 30,
+      "en": "If you're interested and available, I'd like to hire you as the financial consultant for this project."
+     },
+     {
+      "line": 18,
+      "en": "And then, if you're interested and available,"
+     },
+     {
+      "line": 19,
+      "en": "I'd like to hire you as the financial consultant for this project"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Cấu trúc nhấn mạnh: What is it (that)…?",
+    "formula": "What is it (that) + S + V …?",
+    "explain": "Câu hỏi 'What is it you would like me to do?' nhấn mạnh việc muốn biết đúng điều gì. Có thể bỏ 'that'. Dùng để hỏi trực tiếp hơn nhưng vẫn lịch sự.",
+    "examples": [
+     {
+      "line": 27,
+      "en": "What is it you would like me to do?"
+     },
+     {
+      "line": 32,
+      "en": "What is it that you are doing? Or is it a secret?"
+     },
+     {
+      "line": 7,
+      "en": "Really? What is it you would like me to do?"
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Thank you for coming on such short notice.",
+    "vi": "Cảm ơn bạn đã đến dù báo gấp.",
+    "use": "Cảm ơn khi gặp ai đó đột xuất."
+   },
+   {
+    "en": "Let me know if there's anything wrong.",
+    "vi": "Cho tôi biết nếu có gì sai.",
+    "use": "Nhờ phản hồi."
+   },
+   {
+    "en": "Would you like me to recalculate everything?",
+    "vi": "Bạn có muốn tôi tính lại mọi thứ không?",
+    "use": "Hỏi mức độ công việc."
+   },
+   {
+    "en": "So in other words, you'd like to offer me a job.",
+    "vi": "Nói cách khác, bạn muốn mời tôi làm việc.",
+    "use": "Diễn đạt lại ý."
+   },
+   {
+    "en": "Count me in.",
+    "vi": "Tính tôi vào nhé.",
+    "use": "Đồng ý tham gia."
+   }
+  ],
+  "mistakes": [
+   "Không nói “Would you like that I look”; nói “Would you like me to look”.",
+   "“Short notice” là báo trước ít thời gian; không nói “short time notice”."
+  ]
+ },
+ "068": {
+  "topic": "Đưa ra phương án và đề nghị giúp đỡ",
+  "level": "Sơ cấp",
+  "summary": "Một người báo tin tốt, tin xấu, rồi hai bên sắp xếp việc ăn tối và mua đồ ăn. Bài dạy cách đưa ra lựa chọn và đề nghị bằng 'Do you want me to…?'.",
+  "points": [
+   {
+    "title": "Lời đề nghị: Would you like… / Do you want me to…",
+    "formula": "Would you like + N? | Do you want me to + V?",
+    "explain": "Dùng để đề nghị hoặc hỏi người khác có muốn bạn giúp không. 'Do you want me to bring you anything?' nghĩa là bạn có muốn mình mang gì không. Sau 'want me to' là động từ nguyên mẫu.",
+    "examples": [
+     {
+      "line": 14,
+      "en": "Okay. Do you want me to bring you anything to eat?"
+     },
+     {
+      "line": 16,
+      "en": "Okay. Would you like cheese on that?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Hai phương án với Only if / Otherwise",
+    "formula": "Only if + S + V. Otherwise + S + can + V",
+    "explain": "'Only if you feel like it' có nghĩa chỉ khi bạn muốn. 'Otherwise' đưa ra phương án khác nếu điều trước không xảy ra, tương đương 'nếu không thì'. Giúp người nghe tự do lựa chọn.",
+    "examples": [
+     {
+      "line": 12,
+      "en": "Only if you feel like it. Otherwise you can go home or you can stay here and work on the new proposal."
+     },
+     {
+      "line": 10,
+      "en": "Besides, we can go shopping tomorrow."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "be supposed to / I suppose so",
+    "formula": "S + be supposed to + V | I suppose so",
+    "explain": "'We were supposed to go shopping' nói về kế hoạch ban đầu đã bị thay đổi. 'I suppose so' dùng để đồng ý một cách miễn cưỡng. 'Are you expecting me to…?' hỏi xem người kia có mong đợi mình làm gì.",
+    "examples": [
+     {
+      "line": 8,
+      "en": "I thought you and I were supposed to go shopping."
+     },
+     {
+      "line": 21,
+      "en": "I thought you and I were supposed to go shopping."
+     },
+     {
+      "line": 11,
+      "en": "I suppose so. Are you expecting me to have dinner with you guys?"
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I've got some good news and some bad news.",
+    "vi": "Tôi có tin tốt và tin xấu.",
+    "use": "Mở đầu thông báo."
+   },
+   {
+    "en": "Give me the good news first.",
+    "vi": "Cho tôi nghe tin tốt trước.",
+    "use": "Chọn thứ tự nghe."
+   },
+   {
+    "en": "Something else has come up.",
+    "vi": "Có việc khác phát sinh.",
+    "use": "Xin lỗi vì thay đổi kế hoạch."
+   },
+   {
+    "en": "Only if you feel like it.",
+    "vi": "Chỉ khi bạn muốn.",
+    "use": "Không ép buộc người khác."
+   },
+   {
+    "en": "Would you like cheese on that?",
+    "vi": "Bạn muốn thêm phô mai không?",
+    "use": "Hỏi khi gọi đồ ăn."
+   }
+  ],
+  "mistakes": [
+   "Không nói “I am supposed go”; phải có “to”: “I'm supposed to go”.",
+   "“Hate” là động từ chỉ cảm xúc, thường dùng thì hiện tại đơn: “I hate that stuff”."
+  ]
+ },
+ "069": {
+  "topic": "Bàn chọn đối tác ngân hàng và suy luận",
+  "level": "Trung cấp",
+  "summary": "Hai người bàn xem nên gặp ai trong ngân hàng và tính đến việc đổi sang ngân hàng khác. Bài dạy cách nói 'It seems…', 'Either…or' và đưa lựa chọn.",
+  "points": [
+   {
+    "title": "It seems (as though) … – suy đoán từ dấu hiệu",
+    "formula": "It seems (as though) + S + V … | It seems so.",
+    "explain": "'It seems' dùng để nói điều mình đoán dựa trên dấu hiệu quan sát. 'It seems as though Mr. Jones is…' nghĩa là có vẻ như. 'It seems so' là câu trả lời ngắn nghĩa 'hình như vậy'.",
+    "examples": [
+     {
+      "line": 9,
+      "en": "It seems as though Mr. Jones is intent on making things difficult for us."
+     },
+     {
+      "line": 10,
+      "en": "It seems so."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Thì hiện tại hoàn thành với already",
+    "formula": "S + have + already + V3",
+    "explain": "'Already' đặt giữa have và V3 để nhấn mạnh việc đã xảy ra rồi, thường sớm hơn mong đợi. 'I'm already one step ahead of you' là thành ngữ nghĩa 'tôi đã đi trước bạn một bước'.",
+    "examples": [
+     {
+      "line": 12,
+      "en": "I'm already one step ahead of you. I've already begun contacting other banks."
+     },
+     {
+      "line": 26,
+      "en": "I'm already one step ahead of you. I've already begun contacting other banks."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Why not + V và Maybe/Perhaps I should…",
+    "formula": "Why not + V …? | Maybe/Perhaps + S + should + V",
+    "explain": "'Why not just make an appointment?' là cách đề xuất gọn, không cần 'don't'. 'Maybe I should…' diễn đạt ý định mềm mỏng, dùng khi tự đề xuất hành động cho bản thân.",
+    "examples": [
+     {
+      "line": 7,
+      "en": "So why not just make an appointment with Mr. Smith then?"
+     },
+     {
+      "line": 14,
+      "en": "Maybe I should join you and Sue for dinner."
+     },
+     {
+      "line": 18,
+      "en": "Perhaps I'd better stay here and work then."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Who do you think we can get a better deal with?",
+    "vi": "Bạn nghĩ ta có giao dịch tốt hơn với ai?",
+    "use": "So sánh đối tác."
+   },
+   {
+    "en": "It seems as though…",
+    "vi": "Có vẻ như là…",
+    "use": "Suy đoán."
+   },
+   {
+    "en": "We may need to take our business elsewhere.",
+    "vi": "Có thể ta cần đưa việc kinh doanh đi nơi khác.",
+    "use": "Cảnh báo sẽ chọn đối tác khác."
+   },
+   {
+    "en": "I'm already one step ahead of you.",
+    "vi": "Tôi đã đi trước bạn một bước rồi.",
+    "use": "Cho biết đã làm trước."
+   },
+   {
+    "en": "Up to you.",
+    "vi": "Tuỳ bạn.",
+    "use": "Trao quyền chọn lựa."
+   }
+  ],
+  "mistakes": [
+   "Không nói “It seems that he is intent to make”; nói “intent on making”: giới từ “on” + V-ing.",
+   "Vị trí của “already”: nói “I've already begun”, không nói “I have begun already contacting”."
+  ]
+ },
+ "070": {
+  "topic": "Diễn đạt ước muốn với I wish và đặt mục tiêu",
+  "level": "Trung cấp",
+  "summary": "Hai người nói về điều ước và việc đặt mục tiêu thay vì chỉ ước. Bài dạy cấu trúc 'I wish…', 'would rather' và cách nói về hy vọng.",
+  "points": [
+   {
+    "title": "I wish + S + quá khứ – ước điều không có thật ở hiện tại",
+    "formula": "I wish + S + V2/were/could + V",
+    "explain": "Dùng 'I wish' để nói điều bạn mong khác với thực tế hiện tại. Động từ lùi về quá khứ: 'I wish it was Friday' (thực tế chưa phải thứ Sáu). Có thể dùng 'were' cho mọi ngôi, nhưng 'was' cũng dùng khi nói thân mật.",
+    "examples": [
+     {
+      "line": 1,
+      "en": "I wish it was Friday."
+     },
+     {
+      "line": 5,
+      "en": "Out of all the things in the world to wish for, you wish it could be Friday?"
+     },
+     {
+      "line": 35,
+      "en": "Out of all the things in the world to wish for, you wish it could be Friday?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "I wish I had more free time.",
+      "vi": "Ước gì tôi có nhiều thời gian rảnh hơn."
+     }
+    ]
+   },
+   {
+    "title": "Would rather … or … – chọn lựa",
+    "formula": "Would you rather + V + A or (V) + B?",
+    "explain": "Dùng để hỏi sở thích khi có hai lựa chọn. Sau 'would rather' là động từ nguyên mẫu không 'to'. 'Would you rather have wishes… or set goals…' hỏi bạn thích cái nào hơn.",
+    "examples": [
+     {
+      "line": 23,
+      "en": "would you rather have wishes that may never come true,"
+     },
+     {
+      "line": 37,
+      "en": "Would you rather have wishes that may never come true, or set goals for yourself that you can achieve?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Hope + mệnh đề để nói kỳ vọng",
+    "formula": "I hope (that) + S + V …",
+    "explain": "Sau 'hope' dùng thì hiện tại hoặc quá khứ tuỳ thời điểm sự việc. 'I hope he didn't seem upset' nói về điều đã xảy ra, còn 'I hope he doesn't try…' nói về tương lai gần.",
+    "examples": [
+     {
+      "line": 29,
+      "en": "I hope he didn't seem upset that we were going around him."
+     },
+     {
+      "line": 33,
+      "en": "I just hope he doesn't try to block our meeting with the chairman."
+     },
+     {
+      "line": 41,
+      "en": "I hope he didn't seem upset that we were going around him."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I wish it was Friday.",
+    "vi": "Ước gì hôm nay là thứ Sáu.",
+    "use": "Nói điều ước."
+   },
+   {
+    "en": "I set goals for myself.",
+    "vi": "Tôi đặt mục tiêu cho bản thân.",
+    "use": "Nói về cách làm việc."
+   },
+   {
+    "en": "I like your way of thinking.",
+    "vi": "Tôi thích cách nghĩ của bạn.",
+    "use": "Khen quan điểm."
+   },
+   {
+    "en": "Did he seem okay?",
+    "vi": "Anh ấy trông ổn chứ?",
+    "use": "Hỏi cảm nhận về ai đó."
+   },
+   {
+    "en": "I really need this meeting to go forward.",
+    "vi": "Tôi thực sự cần cuộc họp này diễn ra.",
+    "use": "Nhấn mạnh mong muốn."
+   }
+  ],
+  "mistakes": [
+   "Sau “I wish” dùng thì quá khứ, không dùng hiện tại: nói “I wish it was Friday”, không nói “I wish it is Friday”.",
+   "Dùng “I hope” cho điều có thể xảy ra, “I wish” cho điều không có thật; đừng dùng lẫn."
+  ]
+ },
+ "071": {
+  "topic": "Cuộc gọi thương lượng với ngân hàng",
+  "level": "Trung cấp",
+  "summary": "Một doanh nhân gọi điện cho quản lý ngân hàng để thúc giục sắp xếp cuộc gặp, nhấn mạnh giá trị khách hàng. Bài dạy cách nói lịch sự nhưng kiên quyết.",
+  "points": [
+   {
+    "title": "Thì hiện tại hoàn thành với yet",
+    "formula": "Have you + V3 + yet? | Not yet.",
+    "explain": "'Yet' dùng trong câu hỏi và câu phủ định để hỏi hoặc nói việc đã xảy ra chưa. 'Have you managed to arrange a meeting yet?' hỏi bạn đã sắp xếp được chưa. 'Not yet' là trả lời ngắn.",
+    "examples": [
+     {
+      "line": 31,
+      "en": "Have you managed to arrange a meeting with Mr. Smith for us yet?"
+     },
+     {
+      "line": 32,
+      "en": "Not yet. Making a meeting with Mr. Smith is easier said than done."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "Wouldn't you agree? và You do know that…",
+    "formula": "…, wouldn't you agree? | You do know that + S + V",
+    "explain": "'Wouldn't you agree?' là cách yêu cầu người kia đồng ý một cách lịch sự nhưng có sức ép. 'You do know that…' dùng 'do' để nhấn mạnh, nghĩa là 'bạn biết là… đấy'.",
+    "examples": [
+     {
+      "line": 37,
+      "en": "Wouldn't you agree, Mr. Jones?"
+     },
+     {
+      "line": 34,
+      "en": "You do know that we were really hoping to get in to see him before the end of the fiscal year."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "It'd be a real shame to…",
+    "formula": "It would be a shame/pity to + V …",
+    "explain": "Cấu trúc này là lời đe doạ hoặc cảnh báo khéo léo, nghĩa 'sẽ thật đáng tiếc nếu…'. Dùng 'would' để nói về khả năng giả định, thường trong tình huống thương lượng.",
+    "examples": [
+     {
+      "line": 36,
+      "en": "You know, it'd be a real shame to have to take our business elsewhere."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Have you managed to arrange a meeting yet?",
+    "vi": "Bạn đã sắp xếp được cuộc họp chưa?",
+    "use": "Hỏi tiến độ."
+   },
+   {
+    "en": "Easier said than done.",
+    "vi": "Nói thì dễ, làm mới khó.",
+    "use": "Khi việc khó thực hiện."
+   },
+   {
+    "en": "Perhaps you'd find it more convenient to…",
+    "vi": "Có lẽ bạn thấy tiện hơn nếu…",
+    "use": "Gợi ý lịch sự."
+   },
+   {
+    "en": "It'd be a real shame to take our business elsewhere.",
+    "vi": "Thật đáng tiếc nếu chúng tôi phải đi nơi khác.",
+    "use": "Cảnh báo nhẹ trong đàm phán."
+   },
+   {
+    "en": "I expect to be hearing from you very soon.",
+    "vi": "Tôi mong sớm nhận được tin từ bạn.",
+    "use": "Kết thúc cuộc gọi quyết đoán."
+   }
+  ],
+  "mistakes": [
+   "Nói “hear from you” (nhận tin từ bạn), không nói “hear you” khi chờ liên lạc.",
+   "Dùng “yet” trong câu hỏi và phủ định; câu khẳng định dùng “already”."
+  ]
+ },
+ "072": {
+  "topic": "Báo cáo kết quả cuộc gọi và tìm ngân hàng khác",
+  "level": "Trung cấp",
+  "summary": "Hai người nói về cuộc gọi với ông Jones và việc liên hệ các ngân hàng khác. Bài ôn hiện tại hoàn thành và 'What if…?'.",
+  "points": [
+   {
+    "title": "Hiện tại hoàn thành: Have you scheduled…? / I've never… before",
+    "formula": "Have/Has + S + V3 …? | I've never + V3 + before",
+    "explain": "Thì hiện tại hoàn thành hỏi về kết quả đến hiện tại. 'Have you scheduled an appointment with them?' hỏi việc đã đặt lịch chưa. 'I've never worked with a foreign bank before' nói về kinh nghiệm chưa từng có.",
+    "examples": [
+     {
+      "line": 22,
+      "en": "Really? That sounds promising. Have you scheduled an appointment with them?"
+     },
+     {
+      "line": 35,
+      "en": "Have you scheduled an appointment with them?"
+     },
+     {
+      "line": 36,
+      "en": "I've never worked with a foreign bank before."
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "What if … ? – hỏi về giả định xấu",
+    "formula": "What if + S + V …?",
+    "explain": "'What if he remains unable to help us?' đặt giả thiết để hỏi cách xử lý. Mệnh đề sau 'what if' dùng thì hiện tại đơn khi nói khả năng thật ở tương lai.",
+    "examples": [
+     {
+      "line": 8,
+      "en": "What if he remains unable to help us?"
+     },
+     {
+      "line": 29,
+      "en": "What if he remains unable to help us?"
+     }
+    ],
+    "extra": []
+   },
+   {
+    "title": "can't afford to + V",
+    "formula": "can't (really) afford to + V",
+    "explain": "'Can't afford to waste time' nghĩa là không đủ khả năng, không thể để mất thời gian. 'Really' làm lời nói bớt gay gắt. 'Afford' đi với 'to + V' hoặc danh từ.",
+    "examples": [
+     {
+      "line": 10,
+      "en": "We can't really afford to waste too much time with him."
+     },
+     {
+      "line": 32,
+      "en": "We can't really afford to waste too much time with him."
+     }
+    ],
+    "extra": []
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Don't tell me.",
+    "vi": "Đừng nói là…",
+    "use": "Khi đoán được tin xấu."
+   },
+   {
+    "en": "Did he get your point?",
+    "vi": "Anh ấy hiểu ý bạn chưa?",
+    "use": "Hỏi xem đối phương có hiểu."
+   },
+   {
+    "en": "They know us by reputation.",
+    "vi": "Họ biết chúng ta qua tiếng tăm.",
+    "use": "Nói về danh tiếng."
+   },
+   {
+    "en": "Make it for as soon as possible.",
+    "vi": "Hãy đặt càng sớm càng tốt.",
+    "use": "Giao việc gấp."
+   },
+   {
+    "en": "There could be some very exciting opportunities.",
+    "vi": "Có thể có những cơ hội rất thú vị.",
+    "use": "Bày tỏ sự hào hứng."
+   }
+  ],
+  "mistakes": [
+   "Nói “I've never worked with … before”, không đảo vị trí “before” lên trước tân ngữ.",
+   "Sau “afford to” dùng động từ nguyên mẫu, không nói “afford to wasting”."
+  ]
+ }
+}

@@ -1,0 +1,596 @@
+### 045
+0	Unit 3, educational experience.
+1	Dialogue 1.
+2	Please tell me about your educational background.
+3	I graduated from Cornell University in 1994 with a B.A. in computer science.
+4	Why did you choose computer science?
+5	Well, ever since I've been young, I've been interested in computers.
+6	So, when I entered university, I thought that a career in computers would be a good choice.
+7	Have you ever studied outside of the university?
+8	Yes, I've studied on my own, and I took an evening course at a small computer school.
+9	Dialog 2
+10	Tell me a little about your educational background.
+11	Sure. I received a bachelor's degree in history from Houston University in 1990.
+12	After that, I studied at the University of Texas and received my MBA in 1993.
+13	Why did you choose the University of Texas for your master's degree?
+14	I visited the campus and I met some of the professors and I really liked it.
+15	How will your education help you with this position?
+16	My education has taught me how to work hard and how to succeed.
+17	It also taught me a lot about society and the business environment.
+18	Please tell me about your formal education.
+19	Well, I just graduated from Kansas State University two months ago with a bachelor's degree in business administration.
+20	How was your experience there?
+21	It was a very good experience for me. I learned a lot. It was challenging and rewarding.
+22	can you tell me about your education yes I studied political science at Michigan
+23	State University in Lansing for four years I got my bachelor's degree in
+24	1990 for the past two years I've been attending Union Law School on the
+25	friends, but I haven't finished yet. Do you plan to finish your law degree? I hope to
+26	finish this year.
+27	Dialogue 5.
+28	Tell me about your educational background. I graduated from Texas Christian University
+29	with a bachelor's in accounting. I also minored in business technology.
+30	How has your education helped with your work?
+31	It taught me the basics of accounting and also about business.
+32	It taught me how to solve problems and how to work hard.
+33	Please tell me about your educational background.
+34	I graduated from Cornell University in 1994 with a BA in Computer Science.
+35	How was your experience there?
+36	It was a very good experience for me.
+37	I learned a lot. It was challenging and rewarding.
+38	How has your education helped with your work?
+39	It taught me the basics of accounting and also about business.
+40	It taught me how to solve problems and how to work hard.
+### 046
+0	Unit 4, Previous Job Experience
+1	Dialogue 1
+2	Can you tell me about your previous job experience, please?
+3	Sure. While I studied at university, I worked as an intern at Avery Publishing.
+4	I worked in the main office.
+5	After I graduated, I worked in the same place full time.
+6	I worked in administration at the main office.
+7	I was there for four years.
+8	Tell me about your experience there.
+9	As an office intern, I just helped with office support.
+10	When I became full time, I was an administration assistant.
+11	I helped my boss with her projects.
+12	How did you like the company?
+13	Oh, I liked the company very much.
+14	The people were very nice, and we all worked together very well.
+15	Please tell me about your previous job experience.
+16	Yes. Well, I've been a secretary for ten years now.
+17	I first started in 1991 with Johnson & Johnson.
+18	soon. I worked with them for six years. I left when I got married, and we moved to
+19	Denver. Then I worked with United Parcel Services for four years.
+20	Has your experience been good? Yes. Yes, I've learned a lot about management
+21	and develop my job skills.
+22	Could you please describe your previous job experience?
+23	Yes, I graduated from university in 1990
+24	and started working for Sanwa Bank.
+25	I've been with Sanwa Bank up until now.
+26	Why are you leaving?
+27	I'm looking for a job with more responsibility and flexibility.
+28	I see. Were you ever promoted?
+29	Yes, twice.
+30	And how would you describe your experience there?
+31	It was a good experience. The people were great, the benefits were good.
+32	But I'm still looking for better prospects.
+33	Please tell me about your previous work experience.
+34	Well, I've been working in sales and marketing for three years now.
+35	The first company that I worked for, MediaWare, went out of business after I was there just one year.
+36	I then went to work for Universal Systems for two years and have just been laid off.
+37	Dialogue 5
+38	Can you tell me about your past work history, please?
+39	Yes. While I was studying at University, I volunteered at my local hospital.
+40	After I graduated, I worked at St. Andrews Hospital for about three years as a nurse.
+41	After that, I worked in hospital administration with the Red Cross, and I've been there until now.
+42	Can you tell me about your previous job experience, please?
+43	Sure. While I studied at university, I worked as an intern at Avery Publishing.
+44	I worked in the main office.
+45	After I graduated, I worked in the same place full-time.
+46	I worked in administration at the main office.
+47	I was there for four years.
+48	Could you please describe your previous job experience?
+49	Yes, I graduated from university in 1990 and started working for Sanwa Bank.
+50	I've been with Sanwa Bank up until now.
+51	Why are you leaving?
+52	I'm looking for a job with more responsibility and flexibility.
+53	Has your experience been good?
+54	Yes, I've learned a lot about management and developed my job skills.
+### 047
+0	Do you have any special skills that would help you do this job?
+1	Yes, I'm pretty good with computers. I've used Microsoft Office a lot and I know how to troubleshoot problems.
+2	How fast can you type?
+3	I can type about 60 words a minute.
+4	Any other skills that would help you?
+5	Well, I speak fluent Mandarin Chinese, and I can read and write it fairly well.
+6	Do you have any other skills that might help you on this job?
+7	Yes, I have a secretarial experience. I can answer phone calls, use a computer, type 60
+8	words a minute, and speak French and Japanese. I also have good organizational
+9	skills. How about doing PR? I also have experience with PR. When I worked in
+10	admissions at Carleton College, I dealt with the public daily.
+11	Dialog 3
+12	What scales do you have that would help you on this job?
+13	I have computer experience.
+14	I can use Microsoft NT, Word, and Excel.
+15	I speak some Japanese and I'm good at sales and networking as well
+16	Dialogue four
+17	What special skills do you have for this job I
+18	Have good organizational skills. I worked as head office administrator for a while
+19	I had to organize the staff and the office layout.
+20	Do you have any computer skills?
+21	I'm familiar with Microsoft Office and I've worked with Windows NT.
+22	Do you speak any other languages?
+23	I can speak German and some Russian.
+24	Dialog 5
+25	Do you have any special job skills that would help you do your job?
+26	Well, I have many contacts in the communication sector from my previous job.
+27	I also have knowledge of Japanese culture and language. I used to live in Tokyo.
+28	How are your research skills?
+29	Pretty good. I did a lot of research when I was at the university, and I also did a lot of research on the internet at my previous job.
+30	Do you have any special skills that would help you do this job?
+31	Yes, I'm pretty good with computers.
+32	Any other skills that would help you?
+33	Well, I speak fluent Mandarin Chinese, and I can read and write it fairly well.
+34	Do you have any other skills that might help you on this job?
+35	Yes, I have secretarial experience.
+36	I can answer phone calls, use a computer, type 60 words a minute, and speak French and Japanese.
+37	What special skills do you have for this job?
+38	I have good organizational skills.
+### 048
+0	Unit 6. The ideal job.
+1	Dialogue 1.
+2	Could you describe your ideal job?
+3	Yes. My ideal job would be challenging, but secure.
+4	Tell me more. Why challenging?
+5	Well, I'd like to improve my secretarial skills.
+6	And I'd like to be interested in my work.
+7	What kind of hours are you looking for?
+8	I'm looking for full time work.
+9	I can work weekends, but I'd like to have evenings off.
+10	What's your ideal job?
+11	I would like to be a full-time computer programmer.
+12	I prefer working with a team, but I also enjoy working individually.
+13	What kind of hours would you prefer?
+14	I'm flexible, but I prefer to have the weekends off.
+15	Would you be willing to work one day during the weekend?
+16	Yes, that would be fine.
+17	could you describe your ideal job yeah that's a good question I'd like to work
+18	in a challenging job in marketing I would like to work for an international
+19	financial company. I'd enjoy doing some travel and meeting new people. And what
+20	kind of hours would you like? I'd like regular daytime hours on weekdays and
+21	Saturday hours once in a while.
+22	Dialogue Four.
+23	What kind of job is ideal for you? My ideal job would be working as an office
+24	manager at an international school. I prefer to work at a place where I can use my French
+25	and English schools. I would like to work steady hours without having to travel too much.
+26	What would be your ideal job?
+27	I would be a PR representative for a major international airline.
+28	I'd love to travel around the world and meet all kinds of people.
+29	Could you describe your ideal job?
+30	Yes. My ideal job would be challenging but secure.
+31	Could you describe your ideal job?
+32	I'd like to work in a challenging job in marketing.
+33	I would like to work for an international financial company.
+34	What kind of hours would you prefer?
+35	I'm flexible, but I prefer to have the weekends off.
+### 049
+0	Unit 7. Describe your greatest strengths and weaknesses.
+1	Dialogue 1.
+2	What is your greatest strength?
+3	My greatest strength is persistence. I work really hard and I don't give up easily.
+4	Can you give me an example?
+5	Yes. When I was a student, I had problems with a physics class. I didn't give up, though. I got a tutor and studied really hard. Finally, I passed the class with an A.
+6	Do you have any examples at work?
+7	Yes. When I was manager at Charter Insurance, we had a very important quota deadline. I wouldn't stop working till we met the quota.
+8	them. I talked to the staff and we all worked really hard to meet the deadline.
+9	What about your greatest weakness? My greatest weakness would be that I'm not
+10	trained in accounting. I can still learn though.
+11	How would you describe your greatest strength?
+12	I think my greatest strength is my dependability.
+13	You can depend on me to be on time.
+14	You can depend on me to get my work finished on time.
+15	And you can depend on me to be professional.
+16	And what about your greatest weakness?
+17	This could be my experience.
+18	I've only worked full time for two years now.
+19	I think I need more experience.
+20	Dialogue 3.
+21	What's your greatest strength? I think my greatest strength is my creativity.
+22	Sometimes my boss would ask my advice on a project because of my creativity.
+23	Can you give me an example? Yes. Once my boss was quite upset because we weren't filling our
+24	monthly quotas. He asked my advice and I told him some advertising ideas. We tried them
+25	and soon our monthly quota was filled.
+26	Very good. Now can you please tell me about your greatest weakness?
+27	My greatest weakness would probably be my educational background. I studied music but
+28	But I'm working in business now.
+29	Dialog Four
+30	Can you tell me what your greatest strength is?
+31	I think it's my quick thinking and decision making.
+32	There have been many times when I've been under pressure and made the right decisions.
+33	How about your greatest weakness?
+34	Probably my computer skills.
+35	I know a little bit, but I need to learn a lot more.
+36	Dialogue Five
+37	What's your greatest strength as a manager?
+38	It's my ability to understand and encourage people.
+39	I enjoy working with different kinds of people from all kinds of backgrounds.
+40	What about your greatest weakness?
+41	Now I think this is my experience. I'm still young and gaining experience in management.
+42	What is your greatest strength?
+43	my greatest strength is persistence I work really hard and I don't give up
+44	easily and what about your greatest weakness this could be my experience
+45	I've only worked full time for two years now.
+46	I think I need more experience.
+47	Can you tell me what your greatest strength is?
+48	I think it's my quick thinking and decision making.
+49	There have been many times when I've been under pressure and made the right decisions.
+50	Thanks.
+### 050
+0	Unit 8, Interests and Free Time
+1	Dialogue 1
+2	What are some of your personal interests outside of work?
+3	Well, I've really enjoyed gardening. It helps me relax.
+4	I also enjoy learning foreign languages.
+5	What foreign languages have you studied?
+6	Currently, I'm studying Chinese and Japanese.
+7	In the past, I've studied German as well.
+8	Can you tell me about some of your hobbies or personal interests?
+9	Well, I'm usually very busy taking care of my children and doing housework.
+10	But when I do have free time, I like to read and listen to music.
+11	Please tell me about your interests outside of work.
+12	I love learning about computers.
+13	Sometimes I do programming work for my friends when I have free time.
+14	What do you do to relax or to have fun?
+15	I like listening to music, and I enjoy playing basketball.
+16	What are some things that you do in your free time?
+17	Well, I love cooking. I've taken several classes on cooking.
+18	I also like to play tennis. Whenever I can, I play tennis with my friends.
+19	What are some of your hobbies or personal interests?
+20	I enjoy reading and playing the guitar. I also enjoy surfing the internet and swimming.
+21	What do you do to relax or to have fun?
+22	I like listening to music and I enjoy playing basketball.
+23	What are some of your personal interests outside of work?
+24	Well, I really enjoy gardening, it helps me relax.
+25	I also enjoy learning foreign languages.
+26	Can you tell me about some of your hobbies or personal interests?
+27	Well, I'm usually very busy taking care of my children and doing housework, but when
+28	I do have free time, I like to read and listen to music.
+### 051
+0	Unit 9. Reasons for leaving a previous job.
+1	Dialogue 1.
+2	Why did you leave your previous job?
+3	My company was downsizing because of the economy, so I was laid off.
+4	Other people had been there for over ten years, and I had only been there for two.
+5	So I was laid off first.
+6	What are the reasons for leaving your last job?
+7	They cut my hours. I wanted to work full-time, but they only wanted part-time workers.
+8	Dialog 3
+9	Why are you looking for another job?
+10	There is no growth potential at my current job.
+11	I would like to work for a company that has more room to grow.
+12	Dialog 4
+13	Could you tell me why you've decided to leave your current job?
+14	Well, there are problems inside the company. Some of the managers do not agree with the company policies.
+15	Can you be more specific?
+16	Yes. The company does not want to allow foreign investment and management, but some of us disagree.
+17	My company was opening branches in other parts of the country. My boss told me I had to transfer. I couldn't move, so I had to resign.
+18	Why are you looking for another job?
+19	There is no growth potential at my current job.
+20	I would like to work for a company that has more room to grow.
+21	Why did you leave your previous job?
+22	My company was downsizing because of the economy, so I was laid off.
+### 052
+0	How do you handle pressure?
+1	I work very well with pressure.
+2	I prepare for it before it comes.
+3	Can you give me an example?
+4	When I worked at Citibank, we had many deadlines to meet.
+5	I never waited until the last minute to do my work.
+6	I always finished it ahead of time.
+7	How do you deal with the public?
+8	I try to treat my customers with respect and patience.
+9	Dialog two. How do you handle stressful situations? I try to stay as calm as
+10	possible. When I'm with a customer I like to be respectful and responsible. Can you
+11	Can you give me an example from your personal experience?
+12	An example.
+13	Yes, when I was working with Universal Systems as a secretary,
+14	a customer came in and he was very angry about his bill.
+15	So I spoke calmly and told him to relax.
+16	Once he calmed down, we talked about the problem and solved it.
+17	He walked away happy and so was I.
+18	dialogue 3.
+19	How do you deal with stressful situations at work?
+20	I've had many stressful situations at work.
+21	I always try to stay patient.
+22	Whenever I'm feeling stressed, I breathe deeply to calm down.
+23	Is there anything else that you do?
+24	I try to talk to people to tell them how I feel.
+25	If I'm having a problem with a customer, I try to talk politely.
+26	If I have some other kind of stress at work, I talk to my co-workers or my boss to tell
+27	them how I feel.
+28	That usually helps.
+29	How do you work under pressure?
+30	I'm pretty good with pressure.
+31	Can you give me an example?
+32	Yes. As an accountant, I have to meet monthly deadlines.
+33	This can make my work very stressful.
+34	But I've learned that working hard and staying calm
+35	always allows me to meet these deadlines.
+36	Dialogue 5.
+37	How do you handle stressful situations?
+38	I handle them professionally and patiently.
+39	I have had experience with stressful situations at work.
+40	I always try to prepare myself before the stressful situations happen, then if they happen, I can handle them without any trouble.
+41	Can you give me an example?
+42	Sure. If there are two phones ringing and a customer waiting to be helped, I ask the customer if they can wait for a minute.
+43	Then I answer the phones and put them on hold.
+44	Next, I try to help the customer quickly and politely.
+45	Lastly, I'll take the phone calls.
+46	How do you handle pressure?
+47	I work very well with pressure.
+48	I prepare for it before it comes.
+49	How do you handle stressful situations?
+50	I try to stay as calm as possible.
+51	When I'm with a customer, I like to be respectful and responsible.
+52	How do you deal with stressful situations at work?
+53	I've had many stressful situations at work.
+54	I always try to stay patient.
+55	Whenever I'm feeling stressed, I breathe deeply to calm down.
+### 053
+0	Unit 11. Other questions.
+1	Are you able to travel?
+2	Yes, I enjoy traveling.
+3	Are you willing to relocate?
+4	Yes, I am.
+5	Would you be able to travel?
+6	Sure. I don't mind traveling. What about relocating?
+7	Would you be able to relocate?
+8	Relocating would be difficult. You see,
+9	I have a family with three children. I guess I could relocate
+10	but it would not be easy.
+11	Dialogue 3
+12	Are you able to work weekends?
+13	Well, I can work Saturdays, but not Sundays.
+14	Are you able to work odd hours?
+15	I prefer to work in the daytime, but I don't mind doing some odd hours.
+16	are you considering any other jobs yes I have applied to several other positions
+17	and I'm considering them as well we may not be able to let you know about this
+18	position until next week. Are you still interested? Yes, I'm still very
+19	interested. Okay, we'll be in touch by next week then. Okay, thank you very much.
+20	Thank you for coming.
+21	Dialogue 5. What are your salary requirements? I'm looking for at least
+22	30,000. This position starts at 35,000. Is this okay? Yes, that would be fine. Are there
+23	opportunities for advancement? Yes, you are evaluated for raises and bonuses every year.
+24	See you.
+25	Are you able to travel?
+26	Yes, I enjoy traveling.
+27	What about relocating? Would you be able to relocate?
+28	Relocating would be difficult.
+29	You see, I have a family with three children.
+30	Are you able to work weekends?
+31	Well, I can work Saturdays, but not Sundays.
+### 054
+0	Unit 12. Why do you want this job?
+1	Dialogue 1.
+2	Why do you want to work for us?
+3	When I saw the job advertisement, I became very interested.
+4	I have friends who are customers here.
+5	They said that they like doing business here as well.
+6	I also feel that I'm qualified for the job.
+7	Why should we hire you?
+8	Because I have experience and a strong desire to succeed.
+9	Dialog 2.
+10	Why do you want to work here?
+11	Because this company has a good reputation.
+12	Why should we hire you?
+13	I think I have the right personality and skills.
+14	And I also have experience and motivation.
+15	Why do you want this job?
+16	Because I know I can do this job well.
+17	Why should we hire you?
+18	Because of my drive and commitment.
+19	Dialog 4
+20	Can you tell me why you want this job?
+21	Well, the description sounded very interesting,
+22	And I think I can succeed at it.
+23	Why should we choose you for this job?
+24	I'm a very committed worker, and I love challenges like this.
+25	Why do you want to work here?
+26	I want the challenge of working at a large international firm.
+27	Why should we hire you over another person?
+28	Because I am qualified, and because I have the will to succeed.
+29	Why do you want to work here?
+30	Because this company has a good reputation.
+31	Why should we choose you for this job?
+32	I'm a very committed worker, and I love challenges like this.
+33	Why should we hire you over another person?
+34	Because I am qualified, and because I have the will to succeed.
+35	need.
+### 055
+0	Unit 13, do you have any questions?
+1	Dialogue 1.
+2	Do you have any questions for me?
+3	Yes. What is the starting salary?
+4	The starting salary is $35,000 a year, plus benefits.
+5	And what are the hours of the job?
+6	Well, the office opens at 7 a.m.
+7	Most people usually take a one-hour lunch break around noon
+8	and then leave about 4 p.m.
+9	But the office doesn't close until 6 p.m.
+10	so you can stay later if you'd like.
+11	Do you have any questions?
+12	May I ask what the specific responsibilities for this position are?
+13	Sure. You'll be expected to be in the office during office hours,
+14	which is from 8 a.m. until 5.30 p.m. Monday through Friday.
+15	You'll also be expected to answer incoming telephone calls and to help walk in customers.
+16	You'll also be expected to work with typing, filing, and some data entry.
+17	Can you tell me about the history of the company?
+18	The history. Sure.
+19	We started our company in 1980, and we began in New York.
+20	But we moved here in 1990.
+21	Since then, we've opened in 10 states across the eastern US.
+22	Would you like to ask me any questions?
+23	What kind of person are you looking for?
+24	Well, we're looking for a responsible person who can handle pressure.
+25	Someone with experience and training is good, but not necessary.
+26	Do you offer any kind of educational or training programs for employees?
+27	Yes. We offer free computer training for full-time employees,
+28	and there's also some on-the-job training at the beginning.
+29	So, do you have any questions?
+30	Yes. What is the focus of this company?
+31	The focus of our company is to provide the best service to our customers in this industry.
+32	And what's the starting salary?
+33	The starting annual salary is $26,000. We also provide health insurance for our employees.
+34	Okay. And do you have a dress code?
+35	Yes. Only business attire. Slacks, skirts, or long dresses for women. No t-shirts or shorts.
+36	Sandals are all right, but they must have a strap on the heel.
+37	Dialogue Five
+38	Do you have any questions to ask me?
+39	Yes. Is this a new position?
+40	No, actually it's not. The last person was transferred to a branch in Canada.
+41	We needed to fill this position immediately.
+42	In which countries does this company operate?
+43	We have operations in the U.S. and Canada.
+44	But we also have partners in Europe who do business in Germany and the U.K.
+45	Might I be asked to travel or relocate?
+46	It's possible, but not likely.
+47	And can you describe the corporate culture in this company?
+48	Sure. Most of our employees are from the United States, but we do have some people working here
+49	from Australia, Canada, and the UK. Most of us are young, but we have people working here
+50	who have been here for over 10 years.
+51	We're very hardworking people, but we like to have fun.
+52	Sometimes we get together on the weekends informally.
+53	Do you have any questions for me?
+54	Yes.
+55	What is the starting salary?
+56	Would you like to ask me any questions?
+57	What kind of person are you looking for?
+58	What is the focus of this company?
+59	The focus of our company is to provide the best service to our customers in this industry.
+### 056
+0	I'd like to offer you the job.
+1	Are you still interested?
+2	Yes, I am.
+3	When can I start?
+4	How is Monday?
+5	That would be good.
+6	Okay, then I'll see you Monday at 8 a.m.
+7	Okay, I'll see you then.
+8	Okay, bye-bye.
+9	Bye-bye.
+10	Are you still interested in the job?
+11	Yes, I am.
+12	Good.
+13	When can you start?
+14	Well, I have to give notice at my present job first.
+15	I'll be able to start in two weeks time.
+16	Oh, sounds good.
+17	So, you can start on Monday the 20th then.
+18	Sure, I'll see you then.
+19	Okay. Oh, yeah.
+20	Please remember to bring your ID card and passport.
+21	We need them to make copies for our records.
+22	Sure, no problem. I'll see you on the 20th.
+23	Okay then. Bye-bye.
+24	Goodbye.
+25	Dialog 3
+26	Mr. Smith, I'd like to offer you the job. Are you still interested?
+27	Yes, I am.
+28	Great. Could you start tomorrow?
+29	Tomorrow is fine.
+30	Okay, why don't you come at 9 o'clock? We'll give you a tour and have you fill out some paperwork.
+31	Sure.
+32	Please bring a list of references and two passport photos.
+33	Ok, I'll see you then.
+34	Ok.
+35	Well, I've talked with the others and we've decided to offer you the job.
+36	Would you like to work for us?
+37	Yes. I'm ready to start as soon as possible.
+38	Great. We'd like you to be here at seven o'clock on the morning of the third of next month.
+39	Okay. I'll see you then.
+40	Is there anything else you'd like to know?
+41	Oh, yes. Where can I park my car?
+42	Oh, that's a good question. You can park your car downstairs in the parking lot for free.
+43	Okay. I'll see you on the third.
+44	Okay. See you then.
+45	Okay, thank you. All right
+46	Dialogue five
+47	I'd like to offer you the position. Do you still want it? Thank you, but I've accepted another job already. Oh
+48	Well, that's okay
+49	Good luck to you.
+50	Thank you.
+51	You're welcome.
+52	I'd like to offer you the job. Are you still interested?
+53	Yes, I am. When can I start?
+54	Well, I've talked with the others and we've decided to offer you the job.
+55	Would you like to work for us?
+56	Yes, I'm ready to start as soon as possible.
+57	When can you start?
+58	Well, I have to give notice at my present job first.
+59	I'll be able to start in two weeks time.
+### 057
+0	Unit 1. A new proposal.
+1	Come in.
+2	Gosh, today has been a really busy day.
+3	How about you, James? How's your day been?
+4	I'm a bit busy also.
+5	I'm just now finishing these financial reports. I'm looking forward to a nice cup of hot coffee.
+6	Well, how would you like to hear about my new business proposal? Are you interested or not?
+7	Okay, let's hear it then. But don't take too long. I'm busy with these reports.
+8	Hey, if you don't want to hear about it, that's okay. I don't have to tell you.
+9	Okay, okay. I'm sorry. I was just joking. Alright, please tell me. I'm really interested now.
+10	Well, I've been thinking about it for a long time and I think it could be really profitable to start exporting paper bags to China
+11	Exporting paper bags to China. I
+12	Think you need to elaborate. Well
+13	Although they have an oversupply of production facilities. One thing they do have is a shortage of paper bags. I
+14	Don't believe it. How come well since they retooled their factories for plastic bag
+15	they've been experiencing a serious shortage of paper bags.
+16	And you think we can exploit the situation?
+17	I don't see why not. It sounds like a good opportunity to make some serious money as long as we act quickly.
+18	Gosh, today has been a really busy day.
+19	How about you, James? How's your day been?
+20	Well, I'm a bit busy also.
+21	I'm just now finishing these financial reports.
+22	I'm looking forward to a nice cup of hot coffee.
+23	Well, how would you like to hear about my new business proposal?
+24	Exporting paper bags to China.
+25	I think you need to elaborate.
+26	And you think we can exploit the situation?
+27	I don't see why not.
+28	It sounds like a good opportunity to make some serious money as long as we act quickly.
+### 058
+0	Unit 3. What's on the agenda?
+1	Good morning, Mr. Stewart.
+2	Oh, good morning, Anna. What's on the agenda for today?
+3	Well, this morning you have a meeting with James.
+4	Right. Has he come to the office yet?
+5	No, but he called. He said he'll be here by 10.
+6	That's fine. And what else is going on today?
+7	CS Computer have called and the new Macintosh have already arrived.
+8	Outstanding! That's good news!
+9	The Chinese Chamber of Commerce have faxed us a list of importers and distributors of packaging materials.
+10	Well done!
+11	And here is the information from the Department of Trade regarding quotas and restrictions for the export of paper bags.
+12	My goodness, those people have rules for everything.
+13	At 11.30, a salesman from Office Max would like to meet with you.
+14	About what?
+15	It's about office supplies and furniture.
+16	I don't want to meet with that guy, Anna.
+17	Could you take care of that for me, please?
+18	Sure. I can meet with him.
+19	Thanks, Anna. I give you full authority to make any purchase decisions.
+20	It's all up to you. I trust you.
+21	Right, can do. Oh, finally, Forbes Magazine called. They would like to interview you for a future article.
+22	Really? That's interesting. Well, schedule them for a lunch next Friday.
+23	I already have, Mr. Stewart.
+24	Thank you, Anna. I don't know what I would do without you.
+25	Well, that's why you paid me the big bucks, Mr. Stewart.
+26	Good morning, Anna. What's on the agenda for today?
+27	Well, this morning you have a meeting with James.
+28	And what else is going on today?
+29	The Chinese Chamber of Commerce have faxed us a list of importers and distributors of packaging materials.
+30	I don't want to meet with that guy, Anna.
+31	Um, could you take care of that for me, please?
+32	I give you full authority to make any purchase decisions.
+33	Oh, finally, Forbes Magazine called. They would like to interview you for a feature article.
+34	Really? That's interesting. Well, schedule them for lunch next Friday.

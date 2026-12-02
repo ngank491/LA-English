@@ -1,0 +1,779 @@
+031	0	Bài 20, Đặt chỗ
+031	1	Tôi mừng là họ đã gọi.
+031	2	Vì bạn thích Michelle à?
+031	3	Ừ, đúng vậy, nhưng tôi quên đặt chỗ mất.
+031	4	Ối!
+031	5	Tôi sẽ gọi và đặt chỗ ngay bây giờ.
+031	6	Xin chào. Tôi muốn đặt chỗ.
+031	7	Vâng, thưa ông. Cho ngày nào ạ?
+031	8	Thứ Sáu.
+031	9	Thứ Sáu, vâng thưa ông. Nhóm của ông có bao nhiêu người?
+031	10	Bốn người. Hai nam và hai nữ.
+031	11	Rất tốt, thưa ông. Ông muốn đặt chỗ lúc mấy giờ?
+031	12	Chúng tôi sẽ đến lúc 7 giờ tối.
+031	13	Tôi e là không còn bàn trống lúc 7 giờ tối, thưa ông. Tôi có một bàn
+031	14	trống lúc 7 giờ 30. 7 rưỡi thì tuyệt. Ông muốn khu hút thuốc hay
+031	15	không hút thuốc?
+031	16	Không hút thuốc. Cảm ơn.
+031	17	Xin cho biết tên ông.
+031	18	FALFA. Albert FALFA.
+031	19	Rất tốt, ông FALFA. Ông đã đặt bàn cho 4 người, 7 giờ 30 tối thứ Sáu này, khu không hút thuốc.
+031	20	Tuyệt. Cảm ơn bạn rất nhiều.
+031	21	Rất hân hạnh, thưa ông.
+031	22	Xin chào. Tôi muốn đặt chỗ.
+031	23	Nhóm của ông có bao nhiêu người?
+031	24	Ông muốn đặt chỗ lúc mấy giờ?
+031	25	Tôi e là không còn bàn trống lúc 7 giờ tối, thưa ông.
+031	26	Ông muốn khu hút thuốc hay không hút thuốc?
+032	0	Bài 21, Ở nhà hàng.
+032	1	Đây là một nhà hàng đẹp.
+032	2	Vâng, cảm ơn bạn đã mời chúng tôi.
+032	3	Tôi nghe nói đồ ăn ở đây rất ngon.
+032	4	Đây là nhà hàng đẹp nhất mà tôi từng đến trong đời.
+032	5	Bob, bạn chuẩn bị quà chưa?
+032	6	Rồi, Al, tôi chuẩn bị rồi.
+032	7	Michelle, Juanita, Bob và tôi có quà cho các bạn.
+032	8	Ồ, các bạn không cần phải làm vậy đâu.
+032	9	Ừ, chúng tôi thấy hoa thì chán quá còn sô-cô-la thì làm bạn béo lên.
+032	10	Nên chúng tôi cùng nhau nghĩ ra vài món quà thật thú vị.
+032	11	Các bạn tốt quá.
+032	12	Vâng, hai bạn thật chu đáo.
+032	13	Bob, bạn muốn tặng trước không?
+032	14	Được chứ, Al. Tôi sẵn lòng.
+032	15	Juanita, cái này dành cho bạn.
+032	16	Cá vàng à?
+032	17	Không, không phải cá vàng. Đó là cá Oscar.
+032	18	Ừm, cảm ơn bạn, tôi nghĩ vậy.
+032	19	Và khi nó lớn hơn, nó sẽ ăn cá vàng.
+032	20	Ghê quá! Ồ! Hay thật!
+032	21	Giờ đến bạn, Michelle. Đây này!
+032	22	Cái gì đây? Một loại bảng phóng phi tiêu à?
+032	23	Ồ, Al, bạn trông thật đẹp trai trong bức ảnh.
+032	24	Vậy các bạn thấy sao? Các bạn có thích quà không?
+032	25	Ừm, tôi thật sự thích con cá, Juanita.
+032	26	Ừ. Tôi thật sự thích bức ảnh của bạn, Michelle.
+032	27	Đây là một nhà hàng đẹp.
+032	28	Vâng, cảm ơn bạn đã mời chúng tôi.
+032	29	Tôi nghe nói đồ ăn ở đây rất ngon.
+032	30	Michelle, Juanita, Bob và tôi có quà cho các bạn.
+032	31	Bob, bạn muốn tặng trước không?
+032	32	Các bạn có thích quà không?
+032	33	Ừm, tôi thật sự thích con cá, Juanita.
+032	34	Cảm ơn đã xem!
+033	0	Bài 22. Nâng ly chúc mừng.
+033	1	Bữa tối thật ngon.
+033	2	Và bạn bè thật tuyệt vời.
+033	3	Tôi mừng là bạn thích bức ảnh của mình, Juanita.
+033	4	Vâng, Al, tôi thật sự thích. Cảm ơn bạn.
+033	5	Tôi thích con cá của mình. Tôi nóng lòng muốn cho nó ăn.
+033	6	Vậy bạn đã đặt tên cho nó chưa?
+033	7	Chưa, chưa đâu, nhưng tôi sẽ sớm nghĩ ra một cái tên.
+033	8	Cuộc sống thật buồn cười phải không?
+033	9	Đúng vậy, nhất là chuyện bạn thích Michelle, nhưng tôi lại thích bạn.
+033	10	Và Michelle thích tôi, nhưng tôi lại thích bạn.
+033	11	Chỉ nghĩ đến thôi cũng thấy chóng mặt.
+033	12	Khoan, tôi rối quá. Tôi không biết mình thích Al hay Bob.
+033	13	Tôi nghĩ là tôi thích Al.
+033	14	Bữa tối thật vui. Chúng ta phải làm lại lần nữa.
+033	15	Lần sau, Michelle và tôi sẽ tặng quà cho các bạn.
+033	16	Và đừng quên là trao đổi quà với nhau cũng không sao đâu.
+033	17	Tôi đã có một buổi tối thật vui.
+033	18	Tôi phải cảm ơn tất cả các bạn vì khoảng thời gian tuyệt vời.
+033	19	Nào cùng nâng ly chúc mọi người đều thích nhau và một tình bạn đẹp.
+033	20	Mong nó kéo dài mãi mãi.
+033	21	Mãi mãi và hơn thế nữa.
+033	22	Cạn ly.
+033	23	Bữa tối thật ngon.
+033	24	Và bạn bè thật tuyệt vời.
+033	25	Tôi thích con cá của mình. Tôi nóng lòng muốn cho nó ăn.
+033	26	Vậy bạn đã đặt tên cho nó chưa?
+033	27	Chưa, chưa đâu, nhưng tôi sẽ sớm nghĩ ra một cái tên.
+033	28	Tôi phải cảm ơn tất cả các bạn vì khoảng thời gian tuyệt vời.
+033	29	Cùng nâng ly nào.
+033	30	bạn
+034	0	Bài 1. Ở công ty du lịch.
+034	1	Sắp xếp một chuyến đi.
+034	2	Chào buổi sáng, thưa ông. Tôi có thể giúp gì cho ông?
+034	3	À, tháng sau tôi được nghỉ làm một thời gian, và tôi đang nghĩ đến việc đi Úc.
+034	4	Nghe tuyệt đấy. Kỳ nghỉ của ông kéo dài bao lâu?
+034	5	Chỉ một tuần. Ngày làm việc cuối cùng của tôi là 26 tháng Bảy, và tôi đi làm lại vào ngày 5 tháng Tám.
+034	6	Được rồi. Đây là tờ rơi về Sydney của chúng tôi. Ông xem thử có khách sạn nào ông thích không.
+034	7	Ồ, cái này được đấy. Khách sạn Four Seasons. Đắt, nhưng tôi nghe nói nó rất tốt.
+034	8	Vâng, đó là khách sạn rất cao cấp. Tôi chắc ông sẽ thích thời gian ở đó.
+034	9	Ông có muốn tôi đặt phòng ngay bây giờ không, thưa ông?
+034	10	Vâng, làm ơn.
+034	11	Kỳ nghỉ của ông kéo dài bao lâu?
+034	12	Chỉ một tuần.
+034	13	Đây là tờ rơi về Sydney của chúng tôi.
+034	14	Ông xem thử có khách sạn nào ông thích không.
+034	15	Ông có muốn tôi đặt phòng ngay bây giờ không, thưa ông?
+034	16	Tôi chỉ cần lấy một vài thông tin cá nhân. Họ tên đầy đủ của ông là gì?
+034	17	Martin Andrew White.
+034	18	Và địa chỉ của ông?
+034	19	Vâng.
+034	20	Jelena.
+034	21	Khan.
+034	22	San.
+034	23	Bangkok.
+034	24	Và số điện thoại của ông?
+034	25	Không hai.
+034	26	Sáu hai bốn.
+034	27	Chín bảy ba bốn.
+034	28	Ông có số điện thoại ban ngày để tôi gọi khi cần không?
+034	29	Không hai.
+034	30	Bảy bảy bảy.
+034	31	Một hai một hai.
+034	32	Được rồi.
+034	33	Ông sẽ đi một mình phải không, ông White?
+034	34	Vâng. Chỉ mình tôi.
+034	35	Được rồi. Ông nghỉ làm vào thứ Sáu ngày 26.
+034	36	Vậy tôi thử đặt chuyến bay cho ông vào ngày hôm sau nhé?
+034	37	Vâng, làm ơn.
+034	38	Và chuyến bay về vào thứ Bảy ngày 3 tháng Tám.
+034	39	Tôi chỉ cần lấy một vài thông tin cá nhân.
+034	40	Họ tên đầy đủ của ông là gì?
+034	41	Ông có số điện thoại ban ngày để tôi gọi khi cần không?
+034	42	Được rồi, ông nghỉ làm vào thứ Sáu ngày 26.
+034	43	Vậy tôi thử đặt chuyến bay cho ông vào ngày hôm sau nhé?
+034	44	Vâng, làm ơn. Và một chuyến bay về vào thứ Bảy ngày 3 tháng Tám.
+034	45	Tôi sẽ kiểm tra xem còn chỗ không.
+034	46	Còn ghế trên chuyến bay của Qantas Airways này, nhưng có điểm dừng ba tiếng
+034	47	ở Singapore.
+034	48	Có chuyến bay thẳng nào tôi đi được không?
+034	49	Có, Malaysian Airways.
+034	50	Chuyến đó khởi hành lúc 7 giờ sáng thứ Bảy
+034	51	và đến Sydney lúc 6 giờ 30 chiều theo giờ địa phương.
+034	52	Nghe tốt hơn, nhưng hơi lâu hơn tôi nghĩ.
+034	53	Vâng, đó là chuyến bay dài tám tiếng. Đừng quên chênh lệch múi giờ. Tất cả các giờ đều là giờ địa phương.
+034	54	Ồ, vâng, đúng rồi. Bên đó sớm hơn ba tiếng, phải không? Cho tôi xem chi tiết chuyến bay về được không?
+034	55	Chắc chắn rồi.
+034	56	Chuyến đó khởi hành lúc 6 giờ chiều và đến Bangkok lúc 11 giờ 15 cùng đêm đó.
+034	57	Tôi giữ chỗ cho ông nhé?
+034	58	Vâng, làm ơn.
+034	59	Có chuyến bay thẳng nào tôi đi được không?
+034	60	Nghe tốt hơn, nhưng hơi lâu hơn tôi nghĩ.
+034	61	Vâng, đó là chuyến bay dài tám tiếng.
+034	62	Đừng quên chênh lệch múi giờ.
+034	63	Cho tôi xem chi tiết chuyến bay về được không?
+034	64	Đặt phòng khách sạn
+034	65	Bây giờ hãy đặt phòng cho ông ở Four Seasons. Ông muốn phòng đơn hay phòng đôi?
+034	66	Không. Phòng đơn là được, cảm ơn. Phòng có nhìn ra bến cảng không?
+034	67	Ồ có. Tất cả các phòng đều nhìn ra bến cảng.
+034	68	Họ còn một phòng trống. Tôi xác nhận đặt phòng nhé?
+034	69	Vâng, cứ đặt đi.
+034	70	Được rồi, vậy ông có phòng ở Four Seasons từ thứ Bảy ngày 27 tháng Bảy đến thứ Bảy ngày 3 tháng Tám.
+034	71	Tuyệt quá. Tôi trả bằng thẻ tín dụng được không?
+034	72	Không vấn đề gì.
+034	73	Vậy tổng cộng là 62.000 baht, bao gồm cả vé máy bay.
+034	74	Thẻ của tôi đây.
+034	75	Khi nào tôi có thể lấy vé?
+034	76	Vé sẽ sẵn sàng trong vài ngày.
+034	77	Tôi có thể gọi cho ông ở chỗ làm nếu ông muốn.
+034	78	Cảm ơn bạn rất nhiều.
+034	79	Ông muốn phòng đơn hay phòng đôi?
+034	80	Phòng đơn là được, cảm ơn.
+034	81	Phòng có nhìn ra bến cảng không?
+034	82	Họ còn một phòng trống.
+034	83	Tôi xác nhận đặt phòng nhé?
+034	84	Tôi trả bằng thẻ tín dụng được không?
+034	85	Khi nào tôi có thể lấy vé?
+035	0	Bài 2, Ở sân bay.
+035	1	Làm thủ tục.
+035	2	Chào buổi sáng, thưa ông. Cho tôi xem vé và hộ chiếu của ông được không?
+035	3	Được chứ. Của bạn đây.
+035	4	Cảm ơn ông.
+035	5	Vâng, ông sẽ ký gửi mấy vali?
+035	6	Chỉ một vali. Ông tự đóng gói hành lý chứ?
+035	7	Vâng, đúng vậy. Được rồi. Ông có đồ điện nào không?
+035	8	Tôi có một máy cạo râu điện trong hành lý xách tay. Vậy có được không?
+035	9	Được ạ. Vậy trong vali không có gì chứ?
+035	10	Không. Được rồi.
+035	11	Ông muốn ngồi cạnh cửa sổ hay cạnh lối đi?
+035	12	Cho tôi ghế cạnh cửa sổ.
+035	13	Được rồi.
+035	14	Xin chờ một chút.
+035	15	Và đây là số ghế và cổng khởi hành của ông.
+035	16	Ông có thể đi thẳng vào phòng chờ khởi hành.
+035	17	Chúc ông có chuyến bay vui vẻ.
+035	18	Mấy giờ chúng tôi lên máy bay?
+035	19	Chúng tôi bắt đầu cho lên máy bay lúc bảy giờ.
+035	20	Được rồi, cảm ơn bạn.
+035	21	Cho tôi xem vé và hộ chiếu của ông được không?
+035	22	Được chứ. Của bạn đây.
+035	23	Ông muốn ngồi cạnh cửa sổ hay cạnh lối đi?
+035	24	Đây là số ghế và cổng khởi hành của ông.
+035	25	mấy giờ chúng tôi lên máy bay, ông có muốn một tờ báo để đọc không
+035	26	thưa ông, không, cảm ơn, ông có muốn một tờ báo để đọc không thưa ông, thưa ông, ồ
+035	27	Ông có muốn một tờ báo để đọc không, thưa ông?
+035	28	Có. Tôi lấy tờ Daily Mail.
+035	29	Của ông đây.
+035	30	Cảm ơn. Nó sẽ giúp tôi bớt nghĩ ngợi.
+035	31	Tôi luôn hơi lo trước khi bay.
+035	32	Ồ, cố đừng lo quá nhé.
+035	33	Ông biết đấy, đi máy bay là phương tiện an toàn nhất.
+035	34	Tôi biết. Tôi chắc là sẽ khá hơn sau khi cất cánh.
+035	35	Ông biết không, chúng tôi cũng có chương trình giải trí trên chuyến bay cho ông.
+035	36	Ông sẽ thấy danh mục phim ở túi trước mặt hoặc trong tạp chí chuyến bay.
+035	37	Ồ, tốt quá. Một bộ phim hay sẽ giúp tôi thư giãn.
+035	38	Các chương trình sẽ bắt đầu ngay sau khi cất cánh.
+035	39	Nếu ông cần gì, cứ gọi để được hỗ trợ.
+035	40	Khi nào thì phục vụ bữa tối?
+035	41	Khoảng một tiếng nữa.
+035	42	Chúng tôi có cá, bít tết và món chay. Ông muốn món nào?
+035	43	Cho tôi cá.
+035	44	Được rồi. Lát nữa tôi sẽ quay lại.
+035	45	Bây giờ xin ông cứ thư giãn và tận hưởng chuyến bay.
+035	46	Ông có muốn một tờ báo để đọc không, thưa ông?
+035	47	Ông biết không, chúng tôi cũng có chương trình giải trí trên chuyến bay cho ông.
+035	48	Ông sẽ thấy danh mục phim ở túi trước mặt.
+035	49	Nếu ông cần gì, cứ gọi để được hỗ trợ.
+035	50	Khi nào thì phục vụ bữa tối?
+035	51	HÀNG MIỄN THUẾ
+035	52	Thưa ông, ông đã xem catalog cửa hàng trên chuyến bay của chúng tôi chưa?
+035	53	Cái này phải không?
+035	54	Đúng rồi. Ông có muốn đặt hàng miễn thuế nào không?
+035	55	Có. Tôi trả bằng thẻ tín dụng được không?
+035	56	Được. Chúng tôi nhận các loại thẻ tín dụng chính, nhưng giá trị mua hàng không được vượt quá 500 đô la Mỹ.
+035	57	Được rồi. Tôi muốn chai rượu whisky Scotch này. Giá 34 đô phải không?
+035	58	Đúng. Vậy là một chai whisky mạch nha Johnnie Walker. Ông còn muốn gì nữa không?
+035	59	Có. Tôi muốn cái kính râm titan này.
+035	60	Vâng. Giá 145 đô la Mỹ. Vậy là hết rồi chứ, thưa ông?
+035	61	Vâng. Hết rồi. Cảm ơn.
+035	62	Tổng hóa đơn là 179 đô la Mỹ. Cho tôi xin thẻ tín dụng của ông được không?
+035	63	Được.
+035	64	Của bạn đây.
+035	65	Cảm ơn ông. Xin ông chờ trong khi tôi lấy hàng miễn thuế cho ông.
+035	66	Cảm ơn.
+035	67	Ông có muốn đặt hàng miễn thuế nào không?
+035	68	Có. Tôi trả bằng thẻ tín dụng được không?
+035	69	ông còn muốn gì nữa không thưa ông, vậy là hết rồi chứ thưa ông, vâng, hết
+035	70	rồi, xin chờ trong khi tôi lấy hàng miễn thuế cho ông
+035	71	Kiểm soát hộ chiếu
+035	72	Chào buổi tối, thưa ông. Cho tôi xem hộ chiếu và thẻ nhập cảnh của ông được không?
+035	73	Được. Của bạn đây.
+035	74	Cảm ơn ông.
+035	75	Ông có gì cần khai báo không?
+035	76	Không, tôi chỉ có mấy món miễn thuế mua trên máy bay.
+035	77	Được rồi. Chào mừng ông đến Úc. Đây là chuyến đi đầu tiên của ông đến đây phải không?
+035	78	Không, tôi đã đến đây công tác vài năm trước, nhưng tôi không ở lại lâu được.
+035	79	Lần này ông đến đây công tác hay du lịch?
+035	80	Lần này hoàn toàn là du lịch.
+035	81	Tốt. Ông có dự định đi nhiều nơi trong thời gian ở đây không?
+035	82	À, tôi chỉ có một tuần, nên tôi định ở lại Sydney.
+035	83	Vâng. Nước Úc rất rộng. Ông sẽ cần một tuần để xem hết.
+035	84	Có lẽ để lần sau. Lần này, tôi sẽ cố gắng xem tất cả các khu du lịch của Sydney.
+035	85	Tốt. Tôi hy vọng ông có thời gian ở đây thật vui.
+035	86	Cảm ơn ông.
+035	87	Ông có gì cần khai báo không?
+035	88	Không, tôi chỉ có mấy
+035	89	món miễn thuế mua trên máy bay.
+035	90	Đây là chuyến đi đầu tiên của ông đến đây phải không?
+035	91	Không, tôi đã đến đây
+035	92	công tác vài năm trước, nhưng tôi không ở lại lâu được.
+035	93	Lần này ông đến đây công tác hay du lịch?
+035	94	Lần này hoàn toàn là du lịch.
+036	0	Bài 3. Nhờ giúp đỡ.
+036	1	Gọi ai đó lại.
+036	2	Xin lỗi. Tôi vừa đến đây và đã đợi ở băng chuyền hành lý để lấy vali của mình.
+036	3	Tôi nghĩ nó bị thất lạc rồi.
+036	4	Được rồi, thưa ông. Đừng lo. Tôi chắc chúng tôi sẽ tìm được. Ông đi chuyến bay nào?
+036	5	Chuyến bay MA201 từ Bangkok.
+036	6	Vâng, hành lý của ông phải ở băng chuyền số 8.
+036	7	Thì, tôi đã đợi ở đây mà nó không có ở đây.
+036	8	Hành lý của ông trông thế nào? Ông có thể mô tả được không?
+036	9	À, nó màu xanh lá.
+036	10	Trên đó có ghi tên ông không?
+036	11	Có, tôi đã viết tên mình trên nhãn. Là Martin Andrew White.
+036	12	Tôi sẽ gọi nhanh một cuộc xem có tìm được không.
+036	13	A lô, tổng đài? Vâng. Mã 17. Martin Andrew White. Vâng.
+036	14	Thưa ông, hành lý của ông đang bị hải quan giữ. Ông có thể đến lấy ở đó.
+036	15	Có vấn đề gì không?
+036	16	Tôi chắc là không có gì đáng lo đâu. Họ sẽ giải thích cho ông ở sảnh hải quan.
+036	17	Ông cứ đi theo hành lang này, bên tay trái.
+036	18	Được rồi. Cảm ơn bạn đã giúp. Không có gì.
+036	19	Ông đi chuyến bay nào?
+036	20	Hành lý của ông trông thế nào?
+036	21	Ông có thể mô tả được không?
+036	22	Trên đó có ghi tên ông không?
+036	23	Có, tôi đã viết tên mình trên nhãn.
+036	24	Thưa ông, hành lý của ông đang bị hải quan giữ.
+036	25	Có vấn đề gì không?
+036	26	...hải quan.
+036	27	Xin lỗi.
+036	28	Vali của tôi bị mất và tôi được báo là có thể đến lấy ở đây.
+036	29	Ông có nhận ra cái nào là của ông không?
+036	30	Có, là cái màu xanh lá này.
+036	31	Tên ông là gì?
+036	32	Tên tôi là Martin Andrew White.
+036	33	Được rồi, đây là hành lý của ông phải không?
+036	34	Vâng, tất nhiên. Có vấn đề gì không, thưa nhân viên?
+036	35	Chỉ là chó nghiệp vụ đã ngửi thấy thứ gì đó trong hành lý của ông.
+036	36	Tôi e là tôi phải nhờ ông mở nó ra.
+036	37	Vâng, tất nhiên. Mời anh cứ kiểm tra.
+036	38	À, đây là thứ chó nghiệp vụ tìm thấy.
+036	39	Tôi e là ông đang mang một gói bánh quy, và gói bị rách.
+036	40	Ồ, tôi quên mất mấy cái đó. Chắc chúng bị vỡ trong chuyến bay.
+036	41	Được rồi, tôi không thấy gì khác, nên ông được đi rồi.
+036	42	Cảm ơn anh.
+036	43	Cảm ơn ông.
+036	44	Tạm biệt.
+036	45	Tạm biệt.
+036	46	Ông có nhận ra cái nào là của ông không?
+036	47	Có vấn đề gì không, thưa nhân viên?
+036	48	Tôi e là tôi phải nhờ ông mở nó ra.
+036	49	Vâng, tất nhiên. Mời anh cứ kiểm tra.
+036	50	Tôi không thấy gì khác, nên ông được đi rồi.
+036	51	Quầy thông tin.
+036	52	Không có gì.
+036	53	Xin lỗi. Tôi đang tìm đường vào trung tâm thành phố. Tôi bắt xe buýt ở đâu?
+036	54	Ông có thể bắt xe buýt ngay bên ngoài. Ông đi qua cửa ra, rẽ trái, rồi trạm xe buýt sẽ ở ngay trước mặt ông.
+036	55	Được rồi, cảm ơn bạn.
+036	56	Và ông đi đâu?
+036	57	Tôi ở khách sạn Four Seasons.
+036	58	Ồ, nó gần bến cảng phải không?
+036	59	Vâng, đúng vậy.
+036	60	Vậy thì ông nên đi xe số 63. Đó là xe buýt màu xanh, và nó khởi hành từ bến số hai.
+036	61	Ồ, được rồi. Cảm ơn bạn đã giúp.
+036	62	Không có gì. Chúc ông tham quan vui vẻ. Chào ông.
+036	63	Chào bạn.
+036	64	Tôi đang tìm đường vào trung tâm thành phố.
+036	65	Tôi bắt xe buýt ở đâu?
+036	66	Ông có thể bắt xe buýt ngay bên ngoài.
+036	67	Ông đi đâu?
+036	68	Chúc ông tham quan vui vẻ. Chào ông.
+037	0	Bài 4. Ở khách sạn.
+037	1	Quầy lễ tân.
+037	2	Chào buổi tối, thưa ông.
+037	3	Chào buổi tối. Tôi muốn nhận phòng.
+037	4	Vâng, thưa ông. Ông đã đặt phòng chưa?
+037	5	Rồi, đặt dưới tên Martin Andrew White.
+037	6	Đúng rồi. Ông đã đặt phòng nhìn ra bến cảng.
+037	7	Xin ông ký tên vào sổ đăng ký.
+037	8	Đây là thẻ chìa khóa của ông. Ông ở phòng số 1004, trên tầng 30. Từ đó ông sẽ có tầm nhìn ra bến cảng rất đẹp.
+037	9	Cảm ơn. Tôi có thể ăn gì ở đâu?
+037	10	Nhà hàng của chúng tôi ở tầng ba. Bữa tối phục vụ từ bảy giờ.
+037	11	Tuyệt. Buổi sáng bữa sáng phục vụ lúc mấy giờ?
+037	12	Bữa sáng phục vụ từ sáu giờ đến mười giờ.
+037	13	Được rồi. Cảm ơn bạn đã giúp.
+037	14	Không có gì, thưa ông. Tôi sẽ gọi nhân viên hành lý đưa ông lên phòng. Chúc ông ở đây vui vẻ.
+037	15	Tôi muốn nhận phòng.
+037	16	Vâng, thưa ông. Ông đã đặt phòng chưa?
+037	17	Xin ông ký tên vào sổ đăng ký.
+037	18	Tôi có thể ăn gì ở đâu?
+037	19	Nhà hàng của chúng tôi ở tầng ba.
+037	20	Hỏi thông tin địa phương.
+037	21	Gần đây có gì thú vị để xem không?
+037	22	Có, khách sạn nằm trong khu vực gọi là The Rocks. Đó là khu cổ nhất của thành phố.
+037	23	Gần đây có nhiều quán cà phê và nhà hàng.
+037	24	Trong khu vực này có cửa hàng nào không?
+037	25	Có vài cửa hàng thủ công nhỏ, và chúng tôi có chợ buổi sáng vào mỗi thứ Bảy và Chủ nhật.
+037	26	Chợ buổi sáng nghe thú vị đấy. Có nhiều quầy không?
+037	27	Có, chợ rất lớn. Ông có thể mua quà lưu niệm, đồ thủ công, trang sức, quần áo. Rất tốt.
+037	28	Các cửa hàng khác ở đâu?
+037	29	Hầu hết các cửa hàng ở trung tâm thành phố. Đi bộ một đoạn ngắn là tới.
+037	30	Và bến cảng cũng ở gần đây phải không?
+037	31	Đúng vậy. Ông sẽ có tầm nhìn đẹp ra đó từ cửa sổ phòng ngủ.
+037	32	Gần đây có gì thú vị để xem không?
+037	33	Gần đây có nhiều quán cà phê và nhà hàng.
+037	34	Trong khu vực này có cửa hàng nào không?
+037	35	Các cửa hàng khác ở đâu?
+037	36	Hầu hết các cửa hàng ở trung tâm thành phố.
+037	37	Đi bộ một đoạn ngắn là tới.
+038	0	Bài 5. Ở nhà hàng.
+038	1	Xin chào quý khách.
+038	2	Xin chào, thưa ông. Ông dùng bữa một mình ạ?
+038	3	Vâng. Cho tôi bàn một người.
+038	4	Khu hút thuốc hay không hút thuốc?
+038	5	Không hút thuốc, làm ơn.
+038	6	Tôi có một bàn cho ông. Xin mời đi theo tôi.
+038	7	Ông có muốn uống gì với bữa ăn không, thưa ông?
+038	8	Cho tôi xem danh sách rượu vang được không?
+038	9	Tôi xin giới thiệu rượu House Red. Đó là rượu vang khô từ Hunter Valley, ngay ở New South Wales này.
+038	10	Được rồi. Cho tôi một chai House Red.
+038	11	Vâng, thưa ông. Đây là thực đơn tối nay.
+038	12	Một nữ phục vụ sẽ đến ngay để ghi món cho ông.
+038	13	Được rồi. Cảm ơn bạn.
+038	14	Ông dùng bữa một mình ạ?
+038	15	Khu hút thuốc hay không hút thuốc?
+038	16	Ông có muốn uống gì với bữa ăn không, thưa ông?
+038	17	Cho tôi xem danh sách rượu vang được không?
+038	18	Một nữ phục vụ sẽ đến ngay để ghi món cho ông.
+038	19	Gọi món.
+038	20	Đây là rượu vang ông đã gọi, thưa ông. Ông muốn để rượu thở một lúc
+038	21	hay tôi rót ngay bây giờ? Cho tôi một ly ngay bây giờ.
+038	22	Ông sẵn sàng gọi món chưa ạ? Rồi.
+038	23	Cho tôi bít tết xương chữ T. Ông muốn nấu chín thế nào?
+038	24	Tái vừa.
+038	25	Được rồi. Món này đi kèm rau theo mùa và khoai tây nướng nguyên củ hoặc khoai tây chiên, tùy ông chọn.
+038	26	Cho tôi khoai tây nướng. Lâu lắm rồi tôi chưa ăn khoai tây nướng.
+038	27	Được rồi. Vậy là một bít tết xương chữ T tái vừa, kèm rau theo mùa và khoai tây nướng.
+038	28	Vâng. Cảm ơn.
+038	29	Mọi thứ ổn chứ, thưa ông?
+038	30	Vâng.
+038	31	Ngon lắm.
+038	32	Cảm ơn ông.
+038	33	Ông có muốn tráng miệng không?
+038	34	Chúng tôi có phô mai và bánh quy, bánh táo tươi, và bánh éclair sô-cô-la.
+038	35	Có, cho tôi một bánh éclair sô-cô-la.
+038	36	Ông cần gì thêm không?
+038	37	Có, cho tôi một ly cà phê latte.
+038	38	Tôi sẽ mang ra cho ông ngay.
+038	39	Ông sẵn sàng gọi món chưa ạ?
+038	40	Rồi, cho tôi bít tết xương chữ T.
+038	41	Ông muốn nấu chín thế nào?
+038	42	Mọi thứ ổn chứ, thưa ông?
+038	43	Vâng, ngon lắm, cảm ơn.
+038	44	Ông có muốn tráng miệng không?
+038	45	Ông cần gì thêm không?
+038	46	Hóa đơn.
+038	47	Không.
+038	48	Cho tôi xin hóa đơn được không?
+038	49	Được ạ. Tôi sẽ lấy cho ông.
+038	50	Ông muốn thanh toán ngay bây giờ hay tôi ghi vào phòng của ông?
+038	51	Tôi muốn thanh toán ngay bây giờ.
+038	52	Tôi sẽ quay lại với hóa đơn.
+038	53	Được rồi, ông đã dùng một bít tết xương chữ T, một chai House Red, một bánh éclair sô-cô-la và một
+038	54	tách cà phê.
+038	55	Tổng cộng là 36,74 đô la.
+038	56	Đã bao gồm phí phục vụ chưa?
+038	57	Rồi.
+038	58	Đã bao gồm thuế và 10% phí phục vụ.
+038	59	Đây là 40 đô. Bạn cứ giữ tiền thừa.
+038	60	Cảm ơn ông rất nhiều.
+038	61	Cảm ơn. Tạm biệt.
+038	62	Cho tôi xin hóa đơn được không?
+038	63	Ông muốn thanh toán ngay bây giờ hay tôi ghi vào phòng của ông?
+038	64	Tôi muốn thanh toán ngay bây giờ.
+038	65	Đã bao gồm phí phục vụ chưa?
+038	66	Bạn cứ giữ tiền thừa.
+039	0	Bài 7. Sử dụng các loại dịch vụ khác nhau.
+039	1	Dịch vụ phòng.
+039	2	Chào buổi sáng. Dịch vụ phòng đây. Tôi có thể giúp gì cho ông?
+039	3	Chào buổi sáng. Tôi muốn gọi bữa sáng.
+039	4	Vâng. Ông muốn dùng gì, thưa ông?
+039	5	Bên bạn có những loại ngũ cốc nào?
+039	6	À, chúng tôi có bánh ngô, ngũ cốc muesli, Weet-Bix và All-Bran.
+039	7	Cho tôi một bát bánh ngô.
+039	8	Ông còn muốn gì nữa không, thưa ông?
+039	9	Có, cho tôi hai quả trứng chần trên bánh mì nướng.
+039	10	Được rồi, vậy là một bát bánh ngô và hai quả trứng chần trên bánh mì nướng.
+039	11	Ông có muốn uống gì với bữa sáng không?
+039	12	Có, cho tôi một tách cà phê và một ít nước cam được không?
+039	13	Được ạ, 15 phút nữa sẽ mang đến cho ông.
+039	14	Hóa đơn sẽ được ghi vào phòng của ông.
+039	15	Cảm ơn bạn, tạm biệt.
+039	16	Tạm biệt. Tạm biệt nhé.
+039	17	Tôi muốn gọi bữa sáng.
+039	18	Vâng. Ông muốn dùng gì, thưa ông?
+039	19	Bên bạn có những loại ngũ cốc nào?
+039	20	Ông có muốn uống gì với bữa sáng không?
+039	21	Có. Cho tôi một tách cà phê và một ít nước cam được không?
+039	22	Được ạ. 15 phút nữa sẽ mang đến cho ông.
+039	23	Đổi tiền
+039	24	Chào buổi sáng, thưa ông. Tôi có thể giúp gì cho ông?
+039	25	Tôi muốn đổi ít tiền. Gần đây có ngân hàng không?
+039	26	Tôi e là chủ nhật họ đều đóng cửa.
+039	27	Vâng, tôi quên mất là hôm nay chủ nhật.
+039	28	Tuy nhiên, ở đây chúng tôi có dịch vụ thu ngân. Ông muốn đổi loại tiền nào?
+039	29	Tôi muốn đổi baht Thái sang đô la Úc.
+039	30	Được ạ. Tỷ giá của chúng tôi là 22,62 baht ăn một đô la. Và phí hoa hồng là 2%.
+039	31	Được rồi. Tôi muốn đổi 10.000 baht.
+039	32	Được ạ. Vậy là 442,08 đô trừ 8,84 đô tiền hoa hồng.
+039	33	Tôi muốn đổi ít tiền.
+039	34	Gần đây có ngân hàng không?
+039	35	Tôi e là chủ nhật họ đều đóng cửa.
+039	36	Ông muốn đổi loại tiền nào?
+039	37	Tôi muốn đổi 10.000 baht.
+039	38	Tôi muốn gửi vài tấm bưu thiếp cho bạn bè.
+039	39	Tôi có thể mua bưu thiếp và tem ở đâu?
+039	40	Cửa hàng của khách sạn có nhiều bưu thiếp đẹp.
+039	41	và ông cũng có thể mua tem ở đó. Được rồi, làm sao tôi biết nên mua loại tem nào?
+039	42	Nhân viên cửa hàng sẽ có một bảng giá. Cô ấy sẽ cho ông biết nên mua loại tem nào.
+039	43	Được rồi, gần đây có hòm thư không? Chúng tôi có thể gửi giúp ông ở đây, thưa ông. Có một hòm
+039	44	thư ở cuối quầy lễ tân. Tuyệt, tuyệt vời. Còn một việc nữa. Hôm nay là
+039	45	ngày đầu tiên tôi đi tham quan ở đây. Bạn có thể gợi ý nên đi đâu đầu tiên không?
+039	46	À, khách sạn có nhân viên hỗ trợ khách. Bàn của anh ấy ở đằng kia, cạnh cửa. Anh ấy sẽ
+039	47	tư vấn cho ông về các điểm du lịch và thậm chí đặt tour giúp
+039	48	ông. Ồ, được rồi. Vậy tôi sẽ đi gặp anh ấy ngay. Cảm ơn lần nữa. Tạm biệt. Tạm biệt
+039	49	Tôi muốn gửi vài tấm bưu thiếp cho bạn bè
+039	50	Tôi có thể mua bưu thiếp và tem ở đâu?
+039	51	Gần đây có hòm thư không?
+039	52	Chúng tôi có thể gửi giúp ông ở đây, thưa ông.
+039	53	Bạn có thể gợi ý nên đi đâu đầu tiên không?
+040	0	Bài 8, Nhân viên hỗ trợ khách.
+040	1	Đặt một tour.
+040	2	Xin chào. Không biết bạn có thể giúp tôi không.
+040	3	Tôi chắc chắn sẽ cố gắng. Tôi có thể giúp gì cho ông?
+040	4	À, hôm nay là ngày đầu tiên của tôi ở Sydney,
+040	5	và tôi muốn được tư vấn về các điểm du lịch địa phương. Chúng tôi có nhiều
+040	6	tour khác nhau. Ông xem các tờ rơi này và xem có tour nào ông thích không.
+040	7	Công viên động vật hoang dã thế nào? Ồ, nó rất tuyệt. Nếu ông không có thời gian đi
+040	8	xem động vật hoang dã trong môi trường tự nhiên. Ông nên thử. Ở đó có những con
+040	9	vật nào? Ồ để tôi xem. Có chuột túi, gấu koala, thú possum,
+040	10	gấu túi wombat và đà điểu emu. Có rất nhiều. Tôi thích động vật hoang dã nên đó là nơi
+040	11	tôi nên ghé thăm. Không biết bạn có thể giúp tôi không. Tôi chắc chắn sẽ cố gắng. Tôi có thể giúp gì cho ông?
+040	12	Chúng tôi có nhiều tour khác nhau. Ông xem các tờ rơi này và xem có
+040	13	tour nào ông thích không.
+040	14	Ở đó có những con vật nào?
+040	15	Động vật hoang dã của Úc.
+040	16	Tờ rơi nói nơi đó cũng là khu bảo tồn gấu koala phải không?
+040	17	Vâng, New South Wales có rất nhiều vụ cháy rừng vào mùa hè.
+040	18	Vâng.
+040	19	Vâng. Tôi nhớ đã đọc về một vụ trên báo cách đây chưa lâu.
+040	20	Rất nhiều gấu koala mất nhà khi rừng bị cháy. Khu bảo tồn sẽ tìm nơi ở mới cho chúng.
+040	21	Ừm, thật vui khi biết tiền được dùng cho mục đích tốt.
+040	22	Rõ ràng không chỉ có koala. Rất nhiều loài vật khác cũng bị chết hoặc bị thương trong các vụ cháy.
+040	23	Ừm, được rồi. Đây là một nơi nữa trong danh sách các nơi tôi muốn đến. Có một xe buýt
+040	24	đi đến đó mỗi sáng lúc 9 giờ. Ông có muốn tôi đặt một chỗ cho
+040	25	ông không? Có, tôi sẽ đi vào ngày mai. Xe buýt có đón tôi ở khách sạn không? Có, ông chỉ cần đợi
+040	26	ở lễ tân và họ sẽ gọi ông.
+040	27	Tờ rơi nói nơi đó cũng là khu bảo tồn gấu koala phải không?
+040	28	Vâng. New South Wales có rất nhiều vụ cháy rừng vào mùa hè.
+040	29	Được rồi. Đây là một nơi nữa trong danh sách các nơi tôi muốn đến.
+040	30	Ông có muốn tôi đặt một chỗ cho ông không?
+040	31	Có, tôi sẽ đi vào ngày mai.
+040	32	Xe buýt có đón tôi ở khách sạn không?
+040	33	Có, ông chỉ cần đợi ở lễ tân và họ sẽ gọi ông.
+040	34	Gần khách sạn hơn có nhiều thứ để xem không?
+040	35	Có.
+040	36	Đây là bản đồ khu vực.
+040	37	Ông cứ giữ lấy.
+040	38	Cảm ơn bạn.
+040	39	Tôi muốn đi dạo loanh quanh.
+040	40	Tôi nên bắt đầu từ đâu?
+040	41	À, khách sạn nằm ở đây, ngay gần bến thuyền. Quanh góc kia là chợ cuối tuần. Bây giờ chợ đang mở, ông có thể bắt đầu từ đó.
+040	42	Ồ vâng, cảm ơn, tôi sẽ đi. Và sau đó thì sao?
+040	43	Ngay đối diện bến thuyền là Nhà hát Opera. Ông có thể tham quan toàn bộ khu phức hợp.
+040	44	Ừm, nghe cũng hay đấy. Hiện giờ có những buổi diễn nào?
+040	45	À, đây là tờ rơi có tất cả các buổi biểu diễn trong tháng này. Khi ở đó ông có thể kiểm tra còn ghế không tại phòng bán vé.
+040	46	Cảm ơn bạn rất nhiều vì đã giúp. Tôi nên đi ngay trước khi chợ đóng cửa.
+040	47	Không có gì, thưa ông. Ngày nào tôi cũng ở bàn này, nếu ông cần tư vấn thêm. Tạm biệt và chúc ông một ngày tốt lành.
+040	48	Gần khách sạn hơn có nhiều thứ để xem không?
+040	49	Có, đây là bản đồ khu vực. Ông cứ giữ lấy.
+040	50	Tôi muốn đi dạo loanh quanh.
+040	51	Tôi nên bắt đầu từ đâu?
+040	52	Hiện giờ có những buổi diễn nào?
+040	53	Đây là tờ rơi có tất cả các buổi biểu diễn trong tháng này.
+041	0	Bài 9, Tham quan.
+041	1	Mua quà lưu niệm.
+041	2	Những chiếc áo thun này giá bao nhiêu?
+041	3	Cỡ người lớn mười đô một chiếc và cỡ trẻ em sáu đô.
+041	4	Tôi có thể mua vài cái cho cháu gái và các cháu trai của tôi.
+041	5	Tôi có thể giảm giá cho ông. Ba cái áo mười lăm đô, được không?
+041	6	Được, nghe có vẻ là món hời.
+041	7	Ông muốn cỡ nào?
+041	8	Cháu gái tôi tám tuổi và hai cháu sinh đôi năm tuổi.
+041	9	Ông muốn mẫu nào?
+041	10	À, cháu gái tôi sẽ thích chiếc áo koala này, nhưng tôi không chắc về hai cháu trai.
+041	11	Ừ, có lẽ là chuột túi.
+041	12	Ông muốn màu nào?
+041	13	Được rồi, tôi lấy một áo koala màu cam và một áo chuột túi màu xanh dương và một màu đỏ.
+041	14	Vậy là mười lăm đô.
+041	15	Mười lăm đô. Của bạn đây. Cảm ơn.
+041	16	Cảm ơn ông.
+041	17	Những chiếc áo thun này giá bao nhiêu?
+041	18	Cỡ người lớn 10 đô một chiếc và cỡ trẻ em 6 đô.
+041	19	Ông muốn cỡ nào?
+041	20	Ông muốn mẫu nào?
+041	21	Ông muốn màu nào?
+041	22	Đặt vé.
+041	23	Xin chào. Tôi muốn xem một buổi biểu diễn ba lê.
+041	24	Ồ. Hiện giờ chúng tôi đang chiếu vở Mirror Mirror.
+041	25	Đó là buổi biểu diễn dựa trên câu chuyện Bạch Tuyết.
+041	26	Nghe hay đấy. Bạn cho tôi biết giờ diễn được không?
+041	27	Được. Để xem nào, các buổi tối trong tuần diễn lúc 7 giờ và cuối tuần có buổi chiều bắt đầu lúc 4 giờ.
+041	28	Bạn còn ghế cho một buổi tối trong tuần này không?
+041	29	Tuần này, để tôi kiểm tra. Còn, ông muốn ngày nào?
+041	30	Thứ Ba.
+041	31	Được rồi, ông muốn ngồi ở khu ghế tầng dưới hay ban công?
+041	32	Ban công.
+041	33	Được rồi, vậy là một vé cho buổi diễn Mirror Mirror vào thứ Ba.
+041	34	Ông có một ghế ở ban công,
+041	35	và tôi sẽ xem có thể xếp cho ông gần phía trước nhất có thể không.
+041	36	Được rồi, vậy là 78 đô.
+041	37	đô la, được rồi và đây là vé của ông, chúc ông xem vui vẻ, cảm ơn, ồ bạn
+041	38	chỉ đường cho tôi đến Bảo tàng Nghệ thuật được không, được, ông cứ đi ra cửa, rẽ phải, đi
+041	39	vòng qua Vườn Bách thảo, và ông sẽ thấy Bảo tàng Nghệ thuật ngay trước mặt.
+041	40	Được rồi, cảm ơn. Tôi hy vọng mình không bị lạc.
+041	41	Đừng lo, dọc đường có biển chỉ dẫn.
+041	42	Tốt, chắc tôi sẽ cần đến chúng. Cảm ơn, tạm biệt.
+041	43	Tạm biệt.
+041	44	Bạn cho tôi biết giờ diễn được không?
+041	45	Bạn còn ghế cho một buổi tối trong tuần này không?
+041	46	Ông muốn ngày nào?
+041	47	Và ông muốn ngồi ở khu ghế tầng dưới hay ban công?
+041	48	Bạn chỉ đường cho tôi đến Bảo tàng Nghệ thuật được không?
+041	49	Tôi hy vọng mình không bị lạc.
+041	50	Đừng lo.
+041	51	Dọc đường có biển chỉ dẫn.
+042	0	Vậy, hãy kể cho tôi nghe một chút về bản thân bạn.
+042	1	Vâng, tên tôi là Joy Brown. Tôi 27 tuổi và còn độc thân.
+042	2	Bạn mô tả tính cách của mình thế nào?
+042	3	Tôi chăm chỉ và ham học hỏi.
+042	4	Tôi thích làm việc với người khác, và tôi yêu thích thử thách.
+042	5	Hội thoại 2
+042	6	Bạn có thể kể cho tôi nghe đôi điều về bản thân không?
+042	7	Vâng, tên tôi là Julie Thompson. Tôi đã kết hôn.
+042	8	Tôi có ba đứa con, một trai và hai gái.
+042	9	Bạn mô tả bản thân thế nào?
+042	10	Tôi thích ở bên mọi người và giúp đỡ mọi người.
+042	11	Tôi thích giải quyết vấn đề và công việc đầy thử thách.
+042	12	Tôi nghiêm túc với công việc, nhưng tôi cũng thích vui vẻ.
+042	13	Hội thoại 3
+042	14	Hãy kể cho tôi nghe một chút về bản thân bạn.
+042	15	Tên tôi là Annette Johnson, nhưng hầu hết mọi người gọi tôi là Anne.
+042	16	Tôi gốc Boston, nhưng tôi đã sống ở Seattle được tám năm rồi.
+042	17	Tôi có thể hỏi bạn bao nhiêu tuổi không?
+042	18	Tôi 24 tuổi.
+042	19	Bạn đã học xong chưa?
+042	20	Tôi đã tốt nghiệp Đại học Washington vào tháng Sáu,
+042	21	và bây giờ tôi hy vọng tìm được một công việc toàn thời gian.
+042	22	Bạn có thể mô tả ngắn gọn về bản thân không?
+042	23	Được. Tên tôi là Andrew Wilson. Tôi 30 tuổi và còn độc thân.
+042	24	Bạn gốc Los Angeles phải không?
+042	25	Không, tôi gốc San Francisco. Tôi chuyển đến Los Angeles hơn 10 năm trước khi còn là sinh viên.
+042	26	Hãy mô tả tính cách của bạn cho tôi nghe.
+042	27	À, tôi là người làm việc tận tâm và hòa đồng.
+042	28	Tôi thích làm việc nhóm.
+042	29	Tôi cũng thích tiếp xúc với công chúng.
+042	30	Hội thoại 5.
+042	31	Bạn có thể kể cho tôi nghe đôi điều về bản thân không?
+042	32	Vâng.
+042	33	Tôi tốt nghiệp Đại học Stanford
+042	34	với bằng cử nhân Quản trị.
+042	35	Sau khi tốt nghiệp, tôi làm quản lý khách sạn
+042	36	sáu năm ở thành phố New York và tôi cũng thích làm công tác PR và chăm sóc khách
+042	37	hàng. Bạn có nghĩa vụ gia đình nào không? Có, tôi đã kết hôn và có một cô con gái hai
+042	38	tuổi, và tôi cũng giúp nuôi cha mẹ.
+042	39	Vậy hãy kể cho tôi nghe một chút về bản thân bạn.
+042	40	Vâng, tên tôi là Joy Brown. Tôi 27 tuổi và còn độc thân.
+042	41	Hãy mô tả tính cách của bạn cho tôi nghe.
+042	42	À, tôi là người làm việc tận tâm và hòa đồng.
+042	43	Tôi thích làm việc nhóm.
+042	44	Tôi cũng thích tiếp xúc với công chúng.
+042	45	Bạn đã học xong chưa?
+042	46	Tôi đã tốt nghiệp Đại học Washington vào tháng Sáu, và bây giờ tôi hy vọng tìm được một công việc toàn thời gian.
+043	0	Bài 10. Hỏi người đi đường.
+043	1	Tôi bị lạc.
+043	2	Xin lỗi.
+043	3	Tôi nghĩ tôi bị lạc. Bạn giúp tôi được không?
+043	4	Được chứ. Bạn muốn đi đâu?
+043	5	À, tôi đang tìm đường về khách sạn. Tôi ở Four Seasons. Bạn có biết nó không?
+043	6	Có, tôi biết. Bạn đang ở khá xa đấy.
+043	7	Tôi cũng nghĩ vậy.
+043	8	Bạn sẽ phải đi bộ về trung tâm thành phố. Tôi có thể chỉ đường, nhưng hơi phức tạp.
+043	9	Có lẽ tôi nên bắt taxi.
+043	10	Tôi nghĩ đó có thể là ý hay. Bạn có thể bắt xe ở cuối đường.
+043	11	Được rồi. Cảm ơn bạn đã giúp. Tạm biệt.
+043	12	Xin lỗi. Tôi nghĩ tôi bị lạc.
+043	13	Bạn giúp tôi được không?
+043	14	được chứ bạn muốn đi đâu tôi ở Four Seasons bạn có biết nó không có, tôi
+043	15	biết bạn đang ở khá xa đấy tôi có thể chỉ đường nhưng hơi phức tạp có lẽ tôi
+043	16	nên bắt taxi.
+043	17	Trở về khách sạn.
+043	18	Chào buổi tối, thưa ông. Chào mừng ông trở lại.
+043	19	Cảm ơn bạn.
+043	20	Ông có một ngày vui vẻ chứ?
+043	21	Có, cảm ơn.
+043	22	Tôi đã đến chợ, Nhà hát Opera và Bảo tàng Nghệ thuật.
+043	23	Nhưng trên đường về tôi bị lạc.
+043	24	Ôi trời, tôi chắc ông sẽ sớm quen đường thôi.
+043	25	Thôi, tôi nghĩ thế là đủ cho một ngày rồi.
+043	26	Tôi sẽ đi ăn tối rồi về phòng.
+043	27	Được rồi, chúc ông ngủ ngon.
+043	28	Cảm ơn bạn.
+043	29	Tôi định vậy.
+043	30	Ngày mai tôi còn nhiều nơi phải xem nữa.
+043	31	Ông có một ngày vui vẻ chứ?
+043	32	Nhưng trên đường về tôi bị lạc.
+043	33	Thôi, tôi nghĩ thế là đủ cho một ngày rồi.
+043	34	Được rồi, chúc ông ngủ ngon.
+044	0	Bài 1. Giới thiệu
+044	1	Hội thoại 1.
+044	2	Hội thoại 2
+044	3	Chào buổi sáng, cô Anderson. Hôm nay cô khỏe không?
+044	4	Khỏe, cảm ơn, còn bạn?
+044	5	Tôi khỏe, cảm ơn cô. Mời cô đi theo tôi. Chúng ta sẽ gặp nhau trong phòng họp.
+044	6	Được.
+044	7	Hội thoại 3
+044	8	Ông là ông Thomas phải không?
+044	9	Vâng, đúng vậy.
+044	10	Cảm ơn ông đã đến.
+044	11	Không có gì.
+044	12	Ông có muốn một ly nước hay một tách cà phê trước khi chúng ta bắt đầu không?
+044	13	Không, cảm ơn. Tôi ổn.
+044	14	Được rồi. Vậy mời ông đi cùng tôi.
+044	15	Vâng.
+044	16	Hội thoại 4.
+044	17	Xin chào, bà Dewey. Vâng. Bà chờ tôi một phút được không? Tôi sẽ có mặt ngay. Được. Cảm ơn.
+044	18	Được rồi, cảm ơn bà đã chờ. Mời bà đi theo tôi.
+044	19	Xin mời ngồi.
+044	20	Sáng nay bà thế nào?
+044	21	Tôi khỏe, cảm ơn.
+044	22	Cảm ơn bà đã kiên nhẫn. Ở đây đang khá bận.
+044	23	Không sao đâu.
+044	24	Hội thoại 5.
+044	25	Xin chào.
+044	26	Vâng, xin chào. Tôi có thể giúp gì cho bạn?
+044	27	Vâng, tôi đến gặp ông Davis về vị trí kế toán.
+044	28	Đúng rồi. Tôi là ông Davis. Rất vui được gặp bạn.
+044	29	Rất vui được gặp ông.
+044	30	Mời ngồi.
+044	31	Bạn điền vào mẫu đơn xin việc này được không?
+044	32	Được.
+044	33	Cứ thong thả. Điền xong thì báo cho tôi biết nhé.
+044	34	Chào buổi sáng, cô Anderson. Hôm nay cô khỏe không?
+044	35	Khỏe, cảm ơn, còn bạn?
+044	36	Tôi khỏe, cảm ơn cô.
+044	37	Xin mời ngồi.
+044	38	Sáng nay bà thế nào?
+044	39	Tôi khỏe, cảm ơn.
+044	40	Bà có muốn một ly nước hay một tách cà phê trước khi chúng ta bắt đầu không?
+044	41	Không, cảm ơn, tôi ổn.
+044	42	Bài 1. Giới thiệu.
+044	43	Hội thoại 1.
+044	44	Xin chào, bà Smith.
+044	45	Chào. Bà khỏe không?
+044	46	Khỏe, cảm ơn bà.
+044	47	Xin mời ngồi.
+044	48	Cảm ơn.
+044	49	Bà có muốn cà phê hay trà không?
+044	50	Không, cảm ơn. Tôi ổn.
+044	51	Chào buổi sáng, cô Anderson. Hôm nay cô khỏe không?
+044	52	Khỏe. Cảm ơn. Còn bạn?
+044	53	Tôi khỏe. Cảm ơn cô. Mời cô đi theo tôi. Chúng ta sẽ gặp nhau trong phòng họp.
+044	54	Hội thoại 3
+044	55	Ông là ông Thomas phải không?
+044	56	Vâng, đúng vậy.
+044	57	Cảm ơn ông đã đến.
+044	58	Không có gì.
+044	59	Ông có muốn một ly nước hay một tách cà phê trước khi chúng ta bắt đầu không?
+044	60	Không, cảm ơn, tôi ổn.
+044	61	Được rồi, vậy mời ông đi cùng tôi.
+044	62	Vâng.
+044	63	Xin chào, bà Dewey. Vâng.
+044	64	Bà chờ tôi một phút được không? Tôi sẽ có mặt ngay. Được. Cảm ơn.
+044	65	Được rồi, cảm ơn bà đã chờ. Mời bà đi theo tôi.
+044	66	Xin mời ngồi.
+044	67	Sáng nay bà thế nào?
+044	68	Tôi khỏe, cảm ơn.
+044	69	Cảm ơn bà đã kiên nhẫn. Ở đây đang khá bận.
+044	70	Không sao đâu.
+044	71	Hội thoại 5.
+044	72	Xin chào.
+044	73	Vâng, xin chào. Tôi có thể giúp gì cho bạn?
+044	74	Vâng, tôi đến gặp ông Davis về vị trí kế toán.
+044	75	Đúng rồi. Tôi là ông Davis. Rất vui được gặp bạn.
+044	76	Rất vui được gặp ông.
+044	77	Mời ngồi.
+044	78	Bạn điền vào mẫu đơn xin việc này được không?
+044	79	Được.
+044	80	Cứ thong thả. Điền xong thì báo cho tôi biết nhé.
+044	81	Chào buổi sáng, cô Anderson. Hôm nay cô khỏe không?
+044	82	Khỏe, cảm ơn, còn bạn?
+044	83	Ừ, tôi khỏe, cảm ơn cô.
+044	84	Xin mời ngồi.
+044	85	Sáng nay bà thế nào?
+044	86	Tôi khỏe, cảm ơn.
+044	87	Bà có muốn một ly nước hay một tách cà phê trước khi chúng ta bắt đầu không?
+044	88	Không, cảm ơn, tôi ổn.

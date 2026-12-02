@@ -1,0 +1,1533 @@
+{
+ "045": [
+  {
+   "w": "graduate from",
+   "pos": "cụm động từ",
+   "ipa": "/ˈɡrædʒuət frʌm/",
+   "vi": "tốt nghiệp (trường)",
+   "line": 3,
+   "ex": "I graduated from Cornell University in 1994 with a B.A. in computer science.",
+   "exvi": "Tôi tốt nghiệp Đại học Cornell năm 1994 với bằng cử nhân khoa học máy tính."
+  },
+  {
+   "w": "bachelor's degree",
+   "pos": "cụm từ",
+   "ipa": "/ˈbætʃələrz dɪˈɡriː/",
+   "vi": "bằng cử nhân",
+   "line": 11,
+   "ex": "Sure. I received a bachelor's degree in history from Houston University in 1990.",
+   "exvi": "Vâng. Tôi nhận bằng cử nhân lịch sử tại Đại học Houston năm 1990."
+  },
+  {
+   "w": "master's degree",
+   "pos": "cụm từ",
+   "ipa": "/ˈmæstərz dɪˈɡriː/",
+   "vi": "bằng thạc sĩ",
+   "line": 13,
+   "ex": "Why did you choose the University of Texas for your master's degree?",
+   "exvi": "Tại sao bạn chọn Đại học Texas cho bằng thạc sĩ?"
+  },
+  {
+   "w": "career",
+   "pos": "danh từ",
+   "ipa": "/kəˈrɪr/",
+   "vi": "sự nghiệp",
+   "line": 6,
+   "ex": "So, when I entered university, I thought that a career in computers would be a good choice.",
+   "exvi": "Vì vậy, khi vào đại học, tôi nghĩ sự nghiệp trong lĩnh vực máy tính sẽ là một lựa chọn tốt."
+  },
+  {
+   "w": "evening course",
+   "pos": "cụm từ",
+   "ipa": "/ˈiːvnɪŋ kɔːrs/",
+   "vi": "khóa học buổi tối",
+   "line": 8,
+   "ex": "Yes, I've studied on my own, and I took an evening course at a small computer school.",
+   "exvi": "Rồi, tôi đã tự học, và tôi cũng học một khóa buổi tối ở một trường máy tính nhỏ."
+  },
+  {
+   "w": "campus",
+   "pos": "danh từ",
+   "ipa": "/ˈkæmpəs/",
+   "vi": "khuôn viên trường",
+   "line": 14,
+   "ex": "I visited the campus and I met some of the professors and I really liked it.",
+   "exvi": "Tôi đã đến thăm khuôn viên trường, gặp một số giáo sư và tôi thực sự thích nơi đó."
+  },
+  {
+   "w": "business environment",
+   "pos": "cụm từ",
+   "ipa": "/ˈbɪznəs ɪnˈvaɪrənmənt/",
+   "vi": "môi trường kinh doanh",
+   "line": 17,
+   "ex": "It also taught me a lot about society and the business environment.",
+   "exvi": "Nó cũng dạy tôi rất nhiều về xã hội và môi trường kinh doanh."
+  },
+  {
+   "w": "formal education",
+   "pos": "cụm từ",
+   "ipa": "/ˈfɔːrml ˌedʒuˈkeɪʃn/",
+   "vi": "nền giáo dục chính quy",
+   "line": 18,
+   "ex": "Please tell me about your formal education.",
+   "exvi": "Xin bạn hãy cho tôi biết về nền giáo dục chính quy của bạn."
+  },
+  {
+   "w": "business administration",
+   "pos": "cụm từ",
+   "ipa": "/ˈbɪznəs ədˌmɪnɪˈstreɪʃn/",
+   "vi": "quản trị kinh doanh",
+   "line": 19,
+   "ex": "Well, I just graduated from Kansas State University two months ago with a bachelor's degree in business administration.",
+   "exvi": "Ừm, tôi mới tốt nghiệp Đại học Kansas State hai tháng trước với bằng cử nhân quản trị kinh doanh."
+  },
+  {
+   "w": "challenging",
+   "pos": "tính từ",
+   "ipa": "/ˈtʃælɪndʒɪŋ/",
+   "vi": "nhiều thử thách",
+   "line": 21,
+   "ex": "It was a very good experience for me. I learned a lot. It was challenging and rewarding.",
+   "exvi": "Đó là một trải nghiệm rất tốt đối với tôi. Tôi học được rất nhiều. Nó vừa nhiều thử thách vừa đáng giá."
+  },
+  {
+   "w": "rewarding",
+   "pos": "tính từ",
+   "ipa": "/rɪˈwɔːrdɪŋ/",
+   "vi": "đáng giá, đem lại thỏa mãn",
+   "line": 21,
+   "ex": "It was a very good experience for me. I learned a lot. It was challenging and rewarding.",
+   "exvi": "Đó là một trải nghiệm rất tốt đối với tôi. Tôi học được rất nhiều. Nó vừa nhiều thử thách vừa đáng giá."
+  },
+  {
+   "w": "minor in",
+   "pos": "cụm động từ",
+   "ipa": "/ˈmaɪnər ɪn/",
+   "vi": "học phụ ngành",
+   "line": 29,
+   "ex": "with a bachelor's in accounting. I also minored in business technology.",
+   "exvi": "với bằng cử nhân kế toán. Tôi cũng học phụ ngành công nghệ kinh doanh."
+  }
+ ],
+ "046": [
+  {
+   "w": "intern",
+   "pos": "danh từ",
+   "ipa": "/ˈɪntɜːrn/",
+   "vi": "thực tập sinh",
+   "line": 3,
+   "ex": "Sure. While I studied at university, I worked as an intern at Avery Publishing.",
+   "exvi": "Vâng. Trong khi học đại học, tôi làm thực tập sinh tại Avery Publishing."
+  },
+  {
+   "w": "full time",
+   "pos": "cụm từ",
+   "ipa": "/fʊl taɪm/",
+   "vi": "toàn thời gian",
+   "line": 5,
+   "ex": "After I graduated, I worked in the same place full time.",
+   "exvi": "Sau khi tốt nghiệp, tôi làm toàn thời gian ở cùng nơi đó."
+  },
+  {
+   "w": "administration assistant",
+   "pos": "cụm từ",
+   "ipa": "/ədˌmɪnɪˈstreɪʃn əˈsɪstənt/",
+   "vi": "trợ lý hành chính",
+   "line": 10,
+   "ex": "When I became full time, I was an administration assistant.",
+   "exvi": "Khi làm toàn thời gian, tôi là trợ lý hành chính."
+  },
+  {
+   "w": "previous job experience",
+   "pos": "cụm từ",
+   "ipa": "/ˈpriːviəs dʒɑːb ɪkˈspɪriəns/",
+   "vi": "kinh nghiệm làm việc trước đây",
+   "line": 2,
+   "ex": "Can you tell me about your previous job experience, please?",
+   "exvi": "Bạn có thể kể cho tôi nghe về kinh nghiệm làm việc trước đây của bạn không?"
+  },
+  {
+   "w": "be promoted",
+   "pos": "cụm từ",
+   "ipa": "/bi prəˈmoʊtɪd/",
+   "vi": "được thăng chức",
+   "line": 28,
+   "ex": "I see. Were you ever promoted?",
+   "exvi": "Tôi hiểu. Bạn đã bao giờ được thăng chức chưa?"
+  },
+  {
+   "w": "responsibility",
+   "pos": "danh từ",
+   "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+   "vi": "trách nhiệm",
+   "line": 27,
+   "ex": "I'm looking for a job with more responsibility and flexibility.",
+   "exvi": "Tôi đang tìm một công việc có nhiều trách nhiệm và sự linh hoạt hơn."
+  },
+  {
+   "w": "flexibility",
+   "pos": "danh từ",
+   "ipa": "/ˌfleksəˈbɪləti/",
+   "vi": "sự linh hoạt",
+   "line": 27,
+   "ex": "I'm looking for a job with more responsibility and flexibility.",
+   "exvi": "Tôi đang tìm một công việc có nhiều trách nhiệm và sự linh hoạt hơn."
+  },
+  {
+   "w": "benefits",
+   "pos": "danh từ",
+   "ipa": "/ˈbenɪfɪts/",
+   "vi": "phúc lợi",
+   "line": 31,
+   "ex": "It was a good experience. The people were great, the benefits were good.",
+   "exvi": "Đó là một trải nghiệm tốt. Mọi người rất tuyệt, phúc lợi cũng tốt."
+  },
+  {
+   "w": "prospect",
+   "pos": "danh từ",
+   "ipa": "/ˈprɑːspekt/",
+   "vi": "triển vọng",
+   "line": 32,
+   "ex": "But I'm still looking for better prospects.",
+   "exvi": "Nhưng tôi vẫn đang tìm kiếm triển vọng tốt hơn."
+  },
+  {
+   "w": "go out of business",
+   "pos": "cụm động từ",
+   "ipa": "/ɡoʊ aʊt əv ˈbɪznəs/",
+   "vi": "phá sản, ngừng kinh doanh",
+   "line": 35,
+   "ex": "The first company that I worked for, MediaWare, went out of business after I was there just one year.",
+   "exvi": "Công ty đầu tiên tôi làm việc, MediaWare, đã phá sản sau khi tôi làm ở đó chỉ một năm."
+  },
+  {
+   "w": "be laid off",
+   "pos": "cụm động từ",
+   "ipa": "/bi leɪd ɔːf/",
+   "vi": "bị cho nghỉ việc",
+   "line": 36,
+   "ex": "I then went to work for Universal Systems for two years and have just been laid off.",
+   "exvi": "Sau đó tôi làm cho Universal Systems hai năm và vừa mới bị cho nghỉ việc."
+  },
+  {
+   "w": "volunteer",
+   "pos": "động từ",
+   "ipa": "/ˌvɑːlənˈtɪr/",
+   "vi": "làm tình nguyện",
+   "line": 39,
+   "ex": "Yes. While I was studying at University, I volunteered at my local hospital.",
+   "exvi": "Vâng. Trong khi học đại học, tôi làm tình nguyện tại bệnh viện địa phương."
+  }
+ ],
+ "047": [
+  {
+   "w": "troubleshoot",
+   "pos": "động từ",
+   "ipa": "/ˈtrʌblʃuːt/",
+   "vi": "khắc phục sự cố",
+   "line": 1,
+   "ex": "Yes, I'm pretty good with computers. I've used Microsoft Office a lot and I know how to troubleshoot problems.",
+   "exvi": "Có, tôi khá giỏi về máy tính. Tôi dùng Microsoft Office rất nhiều và biết cách khắc phục sự cố."
+  },
+  {
+   "w": "type",
+   "pos": "động từ",
+   "ipa": "/taɪp/",
+   "vi": "đánh máy",
+   "line": 3,
+   "ex": "I can type about 60 words a minute.",
+   "exvi": "Tôi có thể đánh máy khoảng 60 từ một phút."
+  },
+  {
+   "w": "fluent",
+   "pos": "tính từ",
+   "ipa": "/ˈfluːənt/",
+   "vi": "lưu loát",
+   "line": 5,
+   "ex": "Well, I speak fluent Mandarin Chinese, and I can read and write it fairly well.",
+   "exvi": "Ừm, tôi nói tiếng Quan Thoại lưu loát, và tôi đọc viết khá tốt."
+  },
+  {
+   "w": "secretarial experience",
+   "pos": "cụm từ",
+   "ipa": "/ˌsekrəˈteriəl ɪkˈspɪriəns/",
+   "vi": "kinh nghiệm làm thư ký",
+   "line": 35,
+   "ex": "Yes, I have secretarial experience.",
+   "exvi": "Có, tôi có kinh nghiệm làm thư ký."
+  },
+  {
+   "w": "organizational skills",
+   "pos": "cụm từ",
+   "ipa": "/ˌɔːrɡənəˈzeɪʃənl skɪlz/",
+   "vi": "kỹ năng tổ chức",
+   "line": 38,
+   "ex": "I have good organizational skills.",
+   "exvi": "Tôi có kỹ năng tổ chức tốt."
+  },
+  {
+   "w": "public relations",
+   "pos": "cụm từ",
+   "ipa": "/ˈpʌblɪk rɪˈleɪʃnz/",
+   "vi": "quan hệ công chúng (PR)",
+   "ex": "She works in public relations for a large company.",
+   "exvi": "Cô ấy làm quan hệ công chúng cho một công ty lớn."
+  },
+  {
+   "w": "deal with",
+   "pos": "cụm động từ",
+   "ipa": "/diːl wɪð/",
+   "vi": "tiếp xúc, giải quyết, ứng xử với",
+   "line": 10,
+   "ex": "admissions at Carleton College, I dealt with the public daily.",
+   "exvi": "phòng tuyển sinh của Đại học Carleton, tôi tiếp xúc với công chúng hằng ngày."
+  },
+  {
+   "w": "networking",
+   "pos": "danh từ",
+   "ipa": "/ˈnetwɜːrkɪŋ/",
+   "vi": "xây dựng mạng lưới quan hệ",
+   "line": 15,
+   "ex": "I speak some Japanese and I'm good at sales and networking as well",
+   "exvi": "Tôi nói được một ít tiếng Nhật và cũng giỏi bán hàng và xây dựng mạng lưới quan hệ"
+  },
+  {
+   "w": "organize",
+   "pos": "động từ",
+   "ipa": "/ˈɔːrɡənaɪz/",
+   "vi": "sắp xếp, tổ chức",
+   "line": 19,
+   "ex": "I had to organize the staff and the office layout.",
+   "exvi": "Tôi phải sắp xếp nhân viên và bố trí văn phòng."
+  },
+  {
+   "w": "be familiar with",
+   "pos": "cụm từ",
+   "ipa": "/bi fəˈmɪliər wɪð/",
+   "vi": "quen thuộc với",
+   "line": 21,
+   "ex": "I'm familiar with Microsoft Office and I've worked with Windows NT.",
+   "exvi": "Tôi quen thuộc với Microsoft Office và đã làm việc với Windows NT."
+  },
+  {
+   "w": "contact",
+   "pos": "danh từ",
+   "ipa": "/ˈkɑːntækt/",
+   "vi": "mối quan hệ, người liên hệ",
+   "line": 26,
+   "ex": "Well, I have many contacts in the communication sector from my previous job.",
+   "exvi": "Ừm, tôi có nhiều mối quan hệ trong lĩnh vực truyền thông từ công việc trước."
+  },
+  {
+   "w": "research",
+   "pos": "danh từ",
+   "ipa": "/ˈriːsɜːrtʃ/",
+   "vi": "nghiên cứu",
+   "line": 29,
+   "ex": "Pretty good. I did a lot of research when I was at the university, and I also did a lot of research on the internet at my previous job.",
+   "exvi": "Khá tốt. Tôi đã nghiên cứu rất nhiều khi học đại học, và tôi cũng nghiên cứu nhiều trên internet ở công việc trước."
+  }
+ ],
+ "048": [
+  {
+   "w": "ideal job",
+   "pos": "cụm từ",
+   "ipa": "/aɪˈdiːəl dʒɑːb/",
+   "vi": "công việc lý tưởng",
+   "line": 2,
+   "ex": "Could you describe your ideal job?",
+   "exvi": "Bạn có thể mô tả công việc lý tưởng của bạn không?"
+  },
+  {
+   "w": "secure",
+   "pos": "tính từ",
+   "ipa": "/sɪˈkjʊr/",
+   "vi": "ổn định, an toàn",
+   "line": 3,
+   "ex": "Yes. My ideal job would be challenging, but secure.",
+   "exvi": "Vâng. Công việc lý tưởng của tôi sẽ có nhiều thử thách, nhưng ổn định."
+  },
+  {
+   "w": "improve",
+   "pos": "động từ",
+   "ipa": "/ɪmˈpruːv/",
+   "vi": "cải thiện",
+   "line": 5,
+   "ex": "Well, I'd like to improve my secretarial skills.",
+   "exvi": "Ừm, tôi muốn cải thiện kỹ năng thư ký của mình."
+  },
+  {
+   "w": "computer programmer",
+   "pos": "cụm từ",
+   "ipa": "/kəmˈpjuːtər ˈproʊɡræmər/",
+   "vi": "lập trình viên máy tính",
+   "line": 11,
+   "ex": "I would like to be a full-time computer programmer.",
+   "exvi": "Tôi muốn trở thành lập trình viên máy tính toàn thời gian."
+  },
+  {
+   "w": "prefer",
+   "pos": "động từ",
+   "ipa": "/prɪˈfɜːr/",
+   "vi": "thích hơn",
+   "line": 12,
+   "ex": "I prefer working with a team, but I also enjoy working individually.",
+   "exvi": "Tôi thích làm việc nhóm hơn, nhưng tôi cũng thích làm việc một mình."
+  },
+  {
+   "w": "individually",
+   "pos": "trạng từ",
+   "ipa": "/ˌɪndɪˈvɪdʒuəli/",
+   "vi": "một cách riêng lẻ, làm một mình",
+   "line": 12,
+   "ex": "I prefer working with a team, but I also enjoy working individually.",
+   "exvi": "Tôi thích làm việc nhóm hơn, nhưng tôi cũng thích làm việc một mình."
+  },
+  {
+   "w": "flexible",
+   "pos": "tính từ",
+   "ipa": "/ˈfleksəbl/",
+   "vi": "linh hoạt",
+   "line": 14,
+   "ex": "I'm flexible, but I prefer to have the weekends off.",
+   "exvi": "Tôi linh hoạt, nhưng tôi thích được nghỉ cuối tuần hơn."
+  },
+  {
+   "w": "be willing to",
+   "pos": "cụm từ",
+   "ipa": "/bi ˈwɪlɪŋ tuː/",
+   "vi": "sẵn lòng làm gì",
+   "line": 15,
+   "ex": "Would you be willing to work one day during the weekend?",
+   "exvi": "Bạn có sẵn lòng làm một ngày vào cuối tuần không?"
+  },
+  {
+   "w": "regular hours",
+   "pos": "cụm từ",
+   "ipa": "/ˈreɡjələr aʊərz/",
+   "vi": "giờ làm việc đều đặn",
+   "ex": "I'd like regular hours on weekdays.",
+   "exvi": "Tôi muốn giờ làm việc đều đặn vào các ngày trong tuần."
+  },
+  {
+   "w": "steady hours",
+   "pos": "cụm từ",
+   "ipa": "/ˈstedi aʊərz/",
+   "vi": "giờ giấc ổn định",
+   "line": 25,
+   "ex": "and English schools. I would like to work steady hours without having to travel too much.",
+   "exvi": "và tiếng Anh của mình. Tôi muốn làm giờ giấc ổn định mà không phải đi lại quá nhiều."
+  },
+  {
+   "w": "PR representative",
+   "pos": "cụm từ",
+   "ipa": "/ˌpiː ˈɑːr ˌreprɪˈzentətɪv/",
+   "vi": "đại diện quan hệ công chúng",
+   "line": 27,
+   "ex": "I would be a PR representative for a major international airline.",
+   "exvi": "Tôi muốn làm đại diện PR cho một hãng hàng không quốc tế lớn."
+  },
+  {
+   "w": "international",
+   "pos": "tính từ",
+   "ipa": "/ˌɪntərˈnæʃnəl/",
+   "vi": "quốc tế",
+   "line": 33,
+   "ex": "I would like to work for an international financial company.",
+   "exvi": "Tôi muốn làm cho một công ty tài chính quốc tế."
+  }
+ ],
+ "049": [
+  {
+   "w": "strength",
+   "pos": "danh từ",
+   "ipa": "/streŋkθ/",
+   "vi": "điểm mạnh",
+   "line": 2,
+   "ex": "What is your greatest strength?",
+   "exvi": "Điểm mạnh lớn nhất của bạn là gì?"
+  },
+  {
+   "w": "weakness",
+   "pos": "danh từ",
+   "ipa": "/ˈwiːknəs/",
+   "vi": "điểm yếu",
+   "line": 16,
+   "ex": "And what about your greatest weakness?",
+   "exvi": "Còn điểm yếu lớn nhất của bạn thì sao?"
+  },
+  {
+   "w": "persistence",
+   "pos": "danh từ",
+   "ipa": "/pərˈsɪstəns/",
+   "vi": "sự kiên trì",
+   "line": 3,
+   "ex": "My greatest strength is persistence. I work really hard and I don't give up easily.",
+   "exvi": "Điểm mạnh lớn nhất của tôi là sự kiên trì. Tôi làm việc rất chăm chỉ và không dễ bỏ cuộc."
+  },
+  {
+   "w": "give up",
+   "pos": "cụm động từ",
+   "ipa": "/ɡɪv ʌp/",
+   "vi": "bỏ cuộc",
+   "line": 3,
+   "ex": "My greatest strength is persistence. I work really hard and I don't give up easily.",
+   "exvi": "Điểm mạnh lớn nhất của tôi là sự kiên trì. Tôi làm việc rất chăm chỉ và không dễ bỏ cuộc."
+  },
+  {
+   "w": "quota",
+   "pos": "danh từ",
+   "ipa": "/ˈkwoʊtə/",
+   "vi": "chỉ tiêu, hạn ngạch",
+   "line": 7,
+   "ex": "Yes. When I was manager at Charter Insurance, we had a very important quota deadline. I wouldn't stop working till we met the quota.",
+   "exvi": "Có. Khi tôi làm quản lý ở Charter Insurance, chúng tôi có một hạn chót chỉ tiêu rất quan trọng. Tôi không ngừng làm việc cho đến khi chúng tôi đạt chỉ tiêu."
+  },
+  {
+   "w": "deadline",
+   "pos": "danh từ",
+   "ipa": "/ˈdedlaɪn/",
+   "vi": "hạn chót",
+   "line": 8,
+   "ex": "them. I talked to the staff and we all worked really hard to meet the deadline.",
+   "exvi": "họ. Tôi nói chuyện với nhân viên và tất cả chúng tôi đã làm việc rất chăm chỉ để kịp hạn chót."
+  },
+  {
+   "w": "dependability",
+   "pos": "danh từ",
+   "ipa": "/dɪˌpendəˈbɪləti/",
+   "vi": "sự đáng tin cậy",
+   "line": 12,
+   "ex": "I think my greatest strength is my dependability.",
+   "exvi": "Tôi nghĩ điểm mạnh lớn nhất của tôi là sự đáng tin cậy."
+  },
+  {
+   "w": "depend on",
+   "pos": "cụm động từ",
+   "ipa": "/dɪˈpend ɑːn/",
+   "vi": "tin cậy, dựa vào",
+   "line": 13,
+   "ex": "You can depend on me to be on time.",
+   "exvi": "Bạn có thể tin tưởng tôi sẽ đến đúng giờ."
+  },
+  {
+   "w": "creativity",
+   "pos": "danh từ",
+   "ipa": "/ˌkriːeɪˈtɪvəti/",
+   "vi": "sự sáng tạo",
+   "line": 22,
+   "ex": "Sometimes my boss would ask my advice on a project because of my creativity.",
+   "exvi": "Đôi khi sếp xin lời khuyên của tôi về một dự án nhờ sự sáng tạo của tôi."
+  },
+  {
+   "w": "under pressure",
+   "pos": "cụm từ",
+   "ipa": "/ˈʌndər ˈpreʃər/",
+   "vi": "dưới áp lực",
+   "line": 32,
+   "ex": "There have been many times when I've been under pressure and made the right decisions.",
+   "exvi": "Đã có nhiều lần tôi chịu áp lực mà vẫn đưa ra quyết định đúng."
+  },
+  {
+   "w": "encourage",
+   "pos": "động từ",
+   "ipa": "/ɪnˈkɜːrɪdʒ/",
+   "vi": "khích lệ",
+   "line": 38,
+   "ex": "It's my ability to understand and encourage people.",
+   "exvi": "Đó là khả năng thấu hiểu và khích lệ mọi người."
+  },
+  {
+   "w": "gain experience",
+   "pos": "cụm từ",
+   "ipa": "/ɡeɪn ɪkˈspɪriəns/",
+   "vi": "tích lũy kinh nghiệm",
+   "line": 41,
+   "ex": "Now I think this is my experience. I'm still young and gaining experience in management.",
+   "exvi": "Bây giờ tôi nghĩ đó là kinh nghiệm. Tôi vẫn còn trẻ và đang tích lũy kinh nghiệm quản lý."
+  }
+ ],
+ "050": [
+  {
+   "w": "personal interests",
+   "pos": "cụm từ",
+   "ipa": "/ˈpɜːrsənl ˈɪntrəsts/",
+   "vi": "sở thích cá nhân",
+   "line": 2,
+   "ex": "What are some of your personal interests outside of work?",
+   "exvi": "Ngoài công việc, bạn có những sở thích cá nhân nào?"
+  },
+  {
+   "w": "gardening",
+   "pos": "danh từ",
+   "ipa": "/ˈɡɑːrdnɪŋ/",
+   "vi": "việc làm vườn",
+   "line": 3,
+   "ex": "Well, I've really enjoyed gardening. It helps me relax.",
+   "exvi": "Ừm, tôi rất thích làm vườn. Nó giúp tôi thư giãn."
+  },
+  {
+   "w": "relax",
+   "pos": "động từ",
+   "ipa": "/rɪˈlæks/",
+   "vi": "thư giãn",
+   "line": 3,
+   "ex": "Well, I've really enjoyed gardening. It helps me relax.",
+   "exvi": "Ừm, tôi rất thích làm vườn. Nó giúp tôi thư giãn."
+  },
+  {
+   "w": "foreign language",
+   "pos": "cụm từ",
+   "ipa": "/ˈfɔːrən ˈlæŋɡwɪdʒ/",
+   "vi": "ngoại ngữ",
+   "line": 4,
+   "ex": "I also enjoy learning foreign languages.",
+   "exvi": "Tôi cũng thích học ngoại ngữ."
+  },
+  {
+   "w": "hobby",
+   "pos": "danh từ",
+   "ipa": "/ˈhɑːbi/",
+   "vi": "sở thích",
+   "line": 8,
+   "ex": "Can you tell me about some of your hobbies or personal interests?",
+   "exvi": "Bạn có thể kể cho tôi nghe về một số sở thích của bạn không?"
+  },
+  {
+   "w": "housework",
+   "pos": "danh từ",
+   "ipa": "/ˈhaʊswɜːrk/",
+   "vi": "việc nhà",
+   "line": 9,
+   "ex": "Well, I'm usually very busy taking care of my children and doing housework.",
+   "exvi": "Ừm, tôi thường rất bận chăm sóc các con và làm việc nhà."
+  },
+  {
+   "w": "take care of",
+   "pos": "cụm động từ",
+   "ipa": "/teɪk ker əv/",
+   "vi": "chăm sóc",
+   "line": 9,
+   "ex": "Well, I'm usually very busy taking care of my children and doing housework.",
+   "exvi": "Ừm, tôi thường rất bận chăm sóc các con và làm việc nhà."
+  },
+  {
+   "w": "free time",
+   "pos": "cụm từ",
+   "ipa": "/friː taɪm/",
+   "vi": "thời gian rảnh",
+   "line": 10,
+   "ex": "But when I do have free time, I like to read and listen to music.",
+   "exvi": "Nhưng khi có thời gian rảnh, tôi thích đọc sách và nghe nhạc."
+  },
+  {
+   "w": "programming",
+   "pos": "danh từ",
+   "ipa": "/ˈproʊɡræmɪŋ/",
+   "vi": "lập trình",
+   "line": 13,
+   "ex": "Sometimes I do programming work for my friends when I have free time.",
+   "exvi": "Đôi khi tôi làm lập trình giúp bạn bè khi có thời gian rảnh."
+  },
+  {
+   "w": "have fun",
+   "pos": "cụm từ",
+   "ipa": "/hæv fʌn/",
+   "vi": "vui chơi, giải trí",
+   "line": 14,
+   "ex": "What do you do to relax or to have fun?",
+   "exvi": "Bạn làm gì để thư giãn hoặc vui chơi?"
+  },
+  {
+   "w": "surf the internet",
+   "pos": "cụm từ",
+   "ipa": "/sɜːrf ði ˈɪntərnet/",
+   "vi": "lướt mạng",
+   "line": 20,
+   "ex": "I enjoy reading and playing the guitar. I also enjoy surfing the internet and swimming.",
+   "exvi": "Tôi thích đọc sách và chơi guitar. Tôi cũng thích lướt internet và bơi lội."
+  },
+  {
+   "w": "whenever",
+   "pos": "trạng từ",
+   "ipa": "/wenˈevər/",
+   "vi": "hễ khi nào, bất cứ khi nào",
+   "line": 18,
+   "ex": "I also like to play tennis. Whenever I can, I play tennis with my friends.",
+   "exvi": "Tôi cũng thích chơi quần vợt. Hễ có thể là tôi chơi quần vợt với bạn bè."
+  }
+ ],
+ "051": [
+  {
+   "w": "downsize",
+   "pos": "động từ",
+   "ipa": "/ˈdaʊnsaɪz/",
+   "vi": "cắt giảm nhân sự, thu nhỏ quy mô",
+   "line": 3,
+   "ex": "My company was downsizing because of the economy, so I was laid off.",
+   "exvi": "Công ty tôi cắt giảm nhân sự vì kinh tế, nên tôi bị cho nghỉ việc."
+  },
+  {
+   "w": "economy",
+   "pos": "danh từ",
+   "ipa": "/ɪˈkɑːnəmi/",
+   "vi": "nền kinh tế",
+   "line": 3,
+   "ex": "My company was downsizing because of the economy, so I was laid off.",
+   "exvi": "Công ty tôi cắt giảm nhân sự vì kinh tế, nên tôi bị cho nghỉ việc."
+  },
+  {
+   "w": "be laid off",
+   "pos": "cụm động từ",
+   "ipa": "/bi leɪd ɔːf/",
+   "vi": "bị cho nghỉ việc",
+   "line": 3,
+   "ex": "My company was downsizing because of the economy, so I was laid off.",
+   "exvi": "Công ty tôi cắt giảm nhân sự vì kinh tế, nên tôi bị cho nghỉ việc."
+  },
+  {
+   "w": "cut hours",
+   "pos": "cụm từ",
+   "ipa": "/kʌt aʊərz/",
+   "vi": "cắt giảm giờ làm",
+   "line": 7,
+   "ex": "They cut my hours. I wanted to work full-time, but they only wanted part-time workers.",
+   "exvi": "Họ cắt giờ làm của tôi. Tôi muốn làm toàn thời gian, nhưng họ chỉ muốn nhân viên bán thời gian."
+  },
+  {
+   "w": "part-time",
+   "pos": "tính từ",
+   "ipa": "/ˌpɑːrt ˈtaɪm/",
+   "vi": "bán thời gian",
+   "line": 7,
+   "ex": "They cut my hours. I wanted to work full-time, but they only wanted part-time workers.",
+   "exvi": "Họ cắt giờ làm của tôi. Tôi muốn làm toàn thời gian, nhưng họ chỉ muốn nhân viên bán thời gian."
+  },
+  {
+   "w": "growth potential",
+   "pos": "cụm từ",
+   "ipa": "/ɡroʊθ pəˈtenʃl/",
+   "vi": "tiềm năng phát triển",
+   "line": 10,
+   "ex": "There is no growth potential at my current job.",
+   "exvi": "Công việc hiện tại của tôi không có tiềm năng phát triển."
+  },
+  {
+   "w": "room to grow",
+   "pos": "cụm từ",
+   "ipa": "/ruːm tuː ɡroʊ/",
+   "vi": "chỗ để phát triển",
+   "line": 11,
+   "ex": "I would like to work for a company that has more room to grow.",
+   "exvi": "Tôi muốn làm cho một công ty có nhiều chỗ để phát triển hơn."
+  },
+  {
+   "w": "company policy",
+   "pos": "cụm từ",
+   "ipa": "/ˈkʌmpəni ˈpɑːləsi/",
+   "vi": "chính sách công ty",
+   "line": 14,
+   "ex": "Well, there are problems inside the company. Some of the managers do not agree with the company policies.",
+   "exvi": "Ừm, có những vấn đề trong nội bộ công ty. Một số quản lý không đồng ý với chính sách của công ty."
+  },
+  {
+   "w": "investment",
+   "pos": "danh từ",
+   "ipa": "/ɪnˈvestmənt/",
+   "vi": "sự đầu tư",
+   "line": 16,
+   "ex": "Yes. The company does not want to allow foreign investment and management, but some of us disagree.",
+   "exvi": "Vâng. Công ty không muốn cho phép đầu tư và quản lý nước ngoài, nhưng một số người trong chúng tôi không đồng ý."
+  },
+  {
+   "w": "branch",
+   "pos": "danh từ",
+   "ipa": "/bræntʃ/",
+   "vi": "chi nhánh",
+   "line": 17,
+   "ex": "My company was opening branches in other parts of the country. My boss told me I had to transfer. I couldn't move, so I had to resign.",
+   "exvi": "Công ty tôi mở chi nhánh ở các vùng khác của đất nước. Sếp bảo tôi phải chuyển công tác. Tôi không thể chuyển đi, nên tôi phải xin nghỉ."
+  },
+  {
+   "w": "transfer",
+   "pos": "động từ",
+   "ipa": "/trænsˈfɜːr/",
+   "vi": "chuyển công tác",
+   "line": 17,
+   "ex": "My company was opening branches in other parts of the country. My boss told me I had to transfer. I couldn't move, so I had to resign.",
+   "exvi": "Công ty tôi mở chi nhánh ở các vùng khác của đất nước. Sếp bảo tôi phải chuyển công tác. Tôi không thể chuyển đi, nên tôi phải xin nghỉ."
+  },
+  {
+   "w": "resign",
+   "pos": "động từ",
+   "ipa": "/rɪˈzaɪn/",
+   "vi": "xin nghỉ việc, từ chức",
+   "line": 17,
+   "ex": "My company was opening branches in other parts of the country. My boss told me I had to transfer. I couldn't move, so I had to resign.",
+   "exvi": "Công ty tôi mở chi nhánh ở các vùng khác của đất nước. Sếp bảo tôi phải chuyển công tác. Tôi không thể chuyển đi, nên tôi phải xin nghỉ."
+  }
+ ],
+ "052": [
+  {
+   "w": "handle pressure",
+   "pos": "cụm từ",
+   "ipa": "/ˈhændl ˈpreʃər/",
+   "vi": "xử lý áp lực",
+   "line": 0,
+   "ex": "How do you handle pressure?",
+   "exvi": "Bạn xử lý áp lực như thế nào?"
+  },
+  {
+   "w": "deadline",
+   "pos": "danh từ",
+   "ipa": "/ˈdedlaɪn/",
+   "vi": "hạn chót",
+   "line": 4,
+   "ex": "When I worked at Citibank, we had many deadlines to meet.",
+   "exvi": "Khi tôi làm ở Citibank, chúng tôi có rất nhiều hạn chót phải đáp ứng."
+  },
+  {
+   "w": "the last minute",
+   "pos": "cụm từ",
+   "ipa": "/ðə læst ˈmɪnɪt/",
+   "vi": "phút cuối",
+   "line": 5,
+   "ex": "I never waited until the last minute to do my work.",
+   "exvi": "Tôi không bao giờ chờ đến phút cuối mới làm việc."
+  },
+  {
+   "w": "ahead of time",
+   "pos": "cụm từ",
+   "ipa": "/əˈhed əv taɪm/",
+   "vi": "trước thời hạn",
+   "line": 6,
+   "ex": "I always finished it ahead of time.",
+   "exvi": "Tôi luôn hoàn thành trước thời hạn."
+  },
+  {
+   "w": "patience",
+   "pos": "danh từ",
+   "ipa": "/ˈpeɪʃns/",
+   "vi": "sự kiên nhẫn",
+   "line": 8,
+   "ex": "I try to treat my customers with respect and patience.",
+   "exvi": "Tôi cố gắng đối xử với khách hàng bằng sự tôn trọng và kiên nhẫn."
+  },
+  {
+   "w": "stressful",
+   "pos": "tính từ",
+   "ipa": "/ˈstresfl/",
+   "vi": "căng thẳng",
+   "line": 19,
+   "ex": "How do you deal with stressful situations at work?",
+   "exvi": "Bạn đối phó với những tình huống căng thẳng ở nơi làm việc như thế nào?"
+  },
+  {
+   "w": "breathe deeply",
+   "pos": "cụm từ",
+   "ipa": "/briːð ˈdiːpli/",
+   "vi": "hít thở sâu",
+   "line": 22,
+   "ex": "Whenever I'm feeling stressed, I breathe deeply to calm down.",
+   "exvi": "Mỗi khi cảm thấy căng thẳng, tôi hít thở sâu để bình tĩnh lại."
+  },
+  {
+   "w": "polite",
+   "pos": "tính từ",
+   "ipa": "/pəˈlaɪt/",
+   "vi": "lịch sự",
+   "line": 25,
+   "ex": "If I'm having a problem with a customer, I try to talk politely.",
+   "exvi": "Nếu tôi gặp vấn đề với khách hàng, tôi cố nói chuyện lịch sự."
+  },
+  {
+   "w": "co-worker",
+   "pos": "danh từ",
+   "ipa": "/ˈkoʊ wɜːrkər/",
+   "vi": "đồng nghiệp",
+   "line": 26,
+   "ex": "If I have some other kind of stress at work, I talk to my co-workers or my boss to tell",
+   "exvi": "Nếu tôi có kiểu căng thẳng nào khác trong công việc, tôi nói chuyện với đồng nghiệp hoặc sếp để cho"
+  },
+  {
+   "w": "put on hold",
+   "pos": "cụm động từ",
+   "ipa": "/pʊt ɑːn hoʊld/",
+   "vi": "cho chờ máy, tạm hoãn",
+   "line": 43,
+   "ex": "Then I answer the phones and put them on hold.",
+   "exvi": "Sau đó tôi trả lời điện thoại và cho các cuộc gọi chờ máy."
+  },
+  {
+   "w": "stay calm",
+   "pos": "cụm từ",
+   "ipa": "/steɪ kɑːm/",
+   "vi": "giữ bình tĩnh",
+   "line": 50,
+   "ex": "I try to stay as calm as possible.",
+   "exvi": "Tôi cố giữ bình tĩnh hết mức có thể."
+  },
+  {
+   "w": "respectful",
+   "pos": "tính từ",
+   "ipa": "/rɪˈspektfl/",
+   "vi": "tôn trọng, lễ phép",
+   "line": 51,
+   "ex": "When I'm with a customer, I like to be respectful and responsible.",
+   "exvi": "Khi ở cùng khách hàng, tôi muốn tỏ ra tôn trọng và có trách nhiệm."
+  }
+ ],
+ "053": [
+  {
+   "w": "be able to",
+   "pos": "cụm từ",
+   "ipa": "/bi ˈeɪbl tuː/",
+   "vi": "có thể, có khả năng",
+   "line": 1,
+   "ex": "Are you able to travel?",
+   "exvi": "Bạn có thể đi công tác không?"
+  },
+  {
+   "w": "relocate",
+   "pos": "động từ",
+   "ipa": "/ˌriːˈloʊkeɪt/",
+   "vi": "chuyển nơi ở/nơi làm việc",
+   "line": 3,
+   "ex": "Are you willing to relocate?",
+   "exvi": "Bạn có sẵn lòng chuyển nơi ở không?"
+  },
+  {
+   "w": "don't mind",
+   "pos": "cụm từ",
+   "ipa": "/doʊnt maɪnd/",
+   "vi": "không ngại",
+   "line": 6,
+   "ex": "Sure. I don't mind traveling. What about relocating?",
+   "exvi": "Được chứ. Tôi không ngại đi lại. Còn chuyển nơi ở thì sao?"
+  },
+  {
+   "w": "work weekends",
+   "pos": "cụm từ",
+   "ipa": "/wɜːrk ˈwiːkendz/",
+   "vi": "làm việc cuối tuần",
+   "line": 12,
+   "ex": "Are you able to work weekends?",
+   "exvi": "Bạn có thể làm việc cuối tuần không?"
+  },
+  {
+   "w": "odd hours",
+   "pos": "cụm từ",
+   "ipa": "/ɑːd aʊərz/",
+   "vi": "giờ giấc bất thường",
+   "line": 14,
+   "ex": "Are you able to work odd hours?",
+   "exvi": "Bạn có thể làm giờ giấc bất thường không?"
+  },
+  {
+   "w": "salary requirements",
+   "pos": "cụm từ",
+   "ipa": "/ˈsæləri rɪˈkwaɪərmənts/",
+   "vi": "mức lương mong muốn",
+   "ex": "What are your salary requirements?",
+   "exvi": "Mức lương bạn mong muốn là bao nhiêu?"
+  },
+  {
+   "w": "advancement",
+   "pos": "danh từ",
+   "ipa": "/ədˈvænsmənt/",
+   "vi": "sự thăng tiến",
+   "ex": "This company offers good opportunities for advancement.",
+   "exvi": "Công ty này có nhiều cơ hội thăng tiến."
+  },
+  {
+   "w": "evaluate",
+   "pos": "động từ",
+   "ipa": "/ɪˈvæljueɪt/",
+   "vi": "đánh giá",
+   "ex": "We evaluate our staff every year.",
+   "exvi": "Chúng tôi đánh giá nhân viên mỗi năm."
+  },
+  {
+   "w": "raise",
+   "pos": "danh từ",
+   "ipa": "/reɪz/",
+   "vi": "sự tăng lương",
+   "ex": "She got a raise after one year.",
+   "exvi": "Cô ấy được tăng lương sau một năm."
+  },
+  {
+   "w": "bonus",
+   "pos": "danh từ",
+   "ipa": "/ˈboʊnəs/",
+   "vi": "tiền thưởng",
+   "ex": "Employees receive a bonus at the end of the year.",
+   "exvi": "Nhân viên nhận tiền thưởng vào cuối năm."
+  },
+  {
+   "w": "apply for",
+   "pos": "cụm động từ",
+   "ipa": "/əˈplaɪ fɔːr/",
+   "vi": "nộp đơn xin",
+   "ex": "I applied for a job at a bank.",
+   "exvi": "Tôi đã nộp đơn xin việc ở một ngân hàng."
+  },
+  {
+   "w": "be in touch",
+   "pos": "cụm từ",
+   "ipa": "/bi ɪn tʌtʃ/",
+   "vi": "giữ liên lạc",
+   "ex": "We'll be in touch next week.",
+   "exvi": "Chúng tôi sẽ liên lạc với bạn vào tuần sau."
+  }
+ ],
+ "054": [
+  {
+   "w": "advertisement",
+   "pos": "danh từ",
+   "ipa": "/ˌædvərˈtaɪzmənt/",
+   "vi": "quảng cáo, thông báo tuyển dụng",
+   "line": 3,
+   "ex": "When I saw the job advertisement, I became very interested.",
+   "exvi": "Khi thấy quảng cáo tuyển dụng, tôi trở nên rất quan tâm."
+  },
+  {
+   "w": "qualified",
+   "pos": "tính từ",
+   "ipa": "/ˈkwɑːlɪfaɪd/",
+   "vi": "đủ trình độ, đủ điều kiện",
+   "line": 6,
+   "ex": "I also feel that I'm qualified for the job.",
+   "exvi": "Tôi cũng cảm thấy mình đủ điều kiện cho công việc này."
+  },
+  {
+   "w": "hire",
+   "pos": "động từ",
+   "ipa": "/ˈhaɪər/",
+   "vi": "tuyển dụng",
+   "line": 7,
+   "ex": "Why should we hire you?",
+   "exvi": "Tại sao chúng tôi nên tuyển bạn?"
+  },
+  {
+   "w": "desire",
+   "pos": "danh từ",
+   "ipa": "/dɪˈzaɪər/",
+   "vi": "khát khao, mong muốn",
+   "line": 8,
+   "ex": "Because I have experience and a strong desire to succeed.",
+   "exvi": "Vì tôi có kinh nghiệm và khát khao thành công mạnh mẽ."
+  },
+  {
+   "w": "reputation",
+   "pos": "danh từ",
+   "ipa": "/ˌrepjuˈteɪʃn/",
+   "vi": "danh tiếng",
+   "line": 11,
+   "ex": "Because this company has a good reputation.",
+   "exvi": "Vì công ty này có danh tiếng tốt."
+  },
+  {
+   "w": "personality",
+   "pos": "danh từ",
+   "ipa": "/ˌpɜːrsəˈnæləti/",
+   "vi": "tính cách",
+   "line": 13,
+   "ex": "I think I have the right personality and skills.",
+   "exvi": "Tôi nghĩ tôi có tính cách và kỹ năng phù hợp."
+  },
+  {
+   "w": "motivation",
+   "pos": "danh từ",
+   "ipa": "/ˌmoʊtɪˈveɪʃn/",
+   "vi": "động lực",
+   "line": 14,
+   "ex": "And I also have experience and motivation.",
+   "exvi": "Và tôi cũng có kinh nghiệm và động lực."
+  },
+  {
+   "w": "drive",
+   "pos": "danh từ",
+   "ipa": "/draɪv/",
+   "vi": "sự quyết tâm, nghị lực",
+   "line": 18,
+   "ex": "Because of my drive and commitment.",
+   "exvi": "Vì sự quyết tâm và tận tâm của tôi."
+  },
+  {
+   "w": "committed",
+   "pos": "tính từ",
+   "ipa": "/kəˈmɪtɪd/",
+   "vi": "tận tâm, tận tụy",
+   "line": 24,
+   "ex": "I'm a very committed worker, and I love challenges like this.",
+   "exvi": "Tôi là một nhân viên rất tận tâm, và tôi yêu những thử thách như thế này."
+  },
+  {
+   "w": "challenge",
+   "pos": "danh từ",
+   "ipa": "/ˈtʃælɪndʒ/",
+   "vi": "thử thách",
+   "line": 24,
+   "ex": "I'm a very committed worker, and I love challenges like this.",
+   "exvi": "Tôi là một nhân viên rất tận tâm, và tôi yêu những thử thách như thế này."
+  },
+  {
+   "w": "firm",
+   "pos": "danh từ",
+   "ipa": "/fɜːrm/",
+   "vi": "công ty",
+   "line": 26,
+   "ex": "I want the challenge of working at a large international firm.",
+   "exvi": "Tôi muốn có thử thách khi làm việc tại một công ty quốc tế lớn."
+  },
+  {
+   "w": "will to succeed",
+   "pos": "cụm từ",
+   "ipa": "/wɪl tuː səkˈsiːd/",
+   "vi": "ý chí thành công",
+   "line": 28,
+   "ex": "Because I am qualified, and because I have the will to succeed.",
+   "exvi": "Vì tôi đủ trình độ, và vì tôi có ý chí thành công."
+  }
+ ],
+ "055": [
+  {
+   "w": "starting salary",
+   "pos": "cụm từ",
+   "ipa": "/ˈstɑːrtɪŋ ˈsæləri/",
+   "vi": "lương khởi điểm",
+   "line": 3,
+   "ex": "Yes. What is the starting salary?",
+   "exvi": "Có. Mức lương khởi điểm là bao nhiêu?"
+  },
+  {
+   "w": "benefits",
+   "pos": "danh từ",
+   "ipa": "/ˈbenɪfɪts/",
+   "vi": "phúc lợi",
+   "line": 4,
+   "ex": "The starting salary is $35,000 a year, plus benefits.",
+   "exvi": "Lương khởi điểm là 35.000 đô la một năm, cộng thêm phúc lợi."
+  },
+  {
+   "w": "office hours",
+   "pos": "cụm từ",
+   "ipa": "/ˈɑːfɪs aʊərz/",
+   "vi": "giờ hành chính",
+   "line": 13,
+   "ex": "Sure. You'll be expected to be in the office during office hours,",
+   "exvi": "Được. Bạn sẽ phải có mặt ở văn phòng trong giờ hành chính,"
+  },
+  {
+   "w": "incoming call",
+   "pos": "cụm từ",
+   "ipa": "/ˈɪnkʌmɪŋ kɔːl/",
+   "vi": "cuộc gọi đến",
+   "line": 15,
+   "ex": "You'll also be expected to answer incoming telephone calls and to help walk in customers.",
+   "exvi": "Bạn cũng sẽ phải trả lời các cuộc điện thoại gọi đến và giúp đỡ khách hàng đến trực tiếp."
+  },
+  {
+   "w": "filing",
+   "pos": "danh từ",
+   "ipa": "/ˈfaɪlɪŋ/",
+   "vi": "việc lưu trữ hồ sơ",
+   "line": 16,
+   "ex": "You'll also be expected to work with typing, filing, and some data entry.",
+   "exvi": "Bạn cũng sẽ phải làm công việc đánh máy, lưu trữ hồ sơ và một ít nhập dữ liệu."
+  },
+  {
+   "w": "data entry",
+   "pos": "cụm từ",
+   "ipa": "/ˈdeɪtə ˈentri/",
+   "vi": "nhập dữ liệu",
+   "line": 16,
+   "ex": "You'll also be expected to work with typing, filing, and some data entry.",
+   "exvi": "Bạn cũng sẽ phải làm công việc đánh máy, lưu trữ hồ sơ và một ít nhập dữ liệu."
+  },
+  {
+   "w": "responsible",
+   "pos": "tính từ",
+   "ipa": "/rɪˈspɑːnsəbl/",
+   "vi": "có trách nhiệm",
+   "line": 24,
+   "ex": "Well, we're looking for a responsible person who can handle pressure.",
+   "exvi": "Ừm, chúng tôi đang tìm một người có trách nhiệm và chịu được áp lực."
+  },
+  {
+   "w": "on-the-job training",
+   "pos": "cụm từ",
+   "ipa": "/ˌɑːn ðə ˈdʒɑːb ˈtreɪnɪŋ/",
+   "vi": "đào tạo tại chỗ",
+   "line": 28,
+   "ex": "and there's also some on-the-job training at the beginning.",
+   "exvi": "và cũng có một số đào tạo tại chỗ lúc ban đầu."
+  },
+  {
+   "w": "health insurance",
+   "pos": "cụm từ",
+   "ipa": "/helθ ɪnˈʃʊrəns/",
+   "vi": "bảo hiểm y tế",
+   "line": 33,
+   "ex": "The starting annual salary is $26,000. We also provide health insurance for our employees.",
+   "exvi": "Lương khởi điểm hằng năm là 26.000 đô la. Chúng tôi cũng cung cấp bảo hiểm y tế cho nhân viên."
+  },
+  {
+   "w": "dress code",
+   "pos": "cụm từ",
+   "ipa": "/dres koʊd/",
+   "vi": "quy định về trang phục",
+   "line": 34,
+   "ex": "Okay. And do you have a dress code?",
+   "exvi": "Được rồi. Và công ty có quy định về trang phục không?"
+  },
+  {
+   "w": "business attire",
+   "pos": "cụm từ",
+   "ipa": "/ˈbɪznəs əˈtaɪər/",
+   "vi": "trang phục công sở",
+   "line": 35,
+   "ex": "Yes. Only business attire. Slacks, skirts, or long dresses for women. No t-shirts or shorts.",
+   "exvi": "Có. Chỉ trang phục công sở. Quần tây, váy hoặc đầm dài cho nữ. Không áo thun hay quần short."
+  },
+  {
+   "w": "corporate culture",
+   "pos": "cụm từ",
+   "ipa": "/ˈkɔːrpərət ˈkʌltʃər/",
+   "vi": "văn hóa doanh nghiệp",
+   "line": 47,
+   "ex": "And can you describe the corporate culture in this company?",
+   "exvi": "Và bạn có thể mô tả văn hóa doanh nghiệp ở công ty này không?"
+  }
+ ],
+ "056": [
+  {
+   "w": "offer someone a job",
+   "pos": "cụm từ",
+   "ipa": "/ˈɔːfər ˈsʌmwʌn ə dʒɑːb/",
+   "vi": "mời ai nhận việc",
+   "line": 0,
+   "ex": "I'd like to offer you the job.",
+   "exvi": "Tôi muốn mời bạn nhận công việc này."
+  },
+  {
+   "w": "give notice",
+   "pos": "cụm từ",
+   "ipa": "/ɡɪv ˈnoʊtɪs/",
+   "vi": "báo trước khi nghỉ việc",
+   "line": 14,
+   "ex": "Well, I have to give notice at my present job first.",
+   "exvi": "Ừm, trước tiên tôi phải báo trước ở công việc hiện tại."
+  },
+  {
+   "w": "ID card",
+   "pos": "cụm từ",
+   "ipa": "/ˌaɪ ˈdiː kɑːrd/",
+   "vi": "thẻ căn cước",
+   "line": 20,
+   "ex": "Please remember to bring your ID card and passport.",
+   "exvi": "Nhớ mang theo thẻ căn cước và hộ chiếu nhé."
+  },
+  {
+   "w": "make copies",
+   "pos": "cụm từ",
+   "ipa": "/meɪk ˈkɑːpiz/",
+   "vi": "photo, sao chép",
+   "line": 21,
+   "ex": "We need them to make copies for our records.",
+   "exvi": "Chúng tôi cần chúng để photo lưu hồ sơ."
+  },
+  {
+   "w": "fill out",
+   "pos": "cụm động từ",
+   "ipa": "/fɪl aʊt/",
+   "vi": "điền (giấy tờ, biểu mẫu)",
+   "line": 30,
+   "ex": "Okay, why don't you come at 9 o'clock? We'll give you a tour and have you fill out some paperwork.",
+   "exvi": "Được rồi, ông đến lúc 9 giờ nhé? Chúng tôi sẽ dẫn ông đi tham quan và nhờ ông điền một số giấy tờ."
+  },
+  {
+   "w": "tour",
+   "pos": "danh từ",
+   "ipa": "/tʊr/",
+   "vi": "chuyến tham quan",
+   "line": 30,
+   "ex": "Okay, why don't you come at 9 o'clock? We'll give you a tour and have you fill out some paperwork.",
+   "exvi": "Được rồi, ông đến lúc 9 giờ nhé? Chúng tôi sẽ dẫn ông đi tham quan và nhờ ông điền một số giấy tờ."
+  },
+  {
+   "w": "reference",
+   "pos": "danh từ",
+   "ipa": "/ˈrefrəns/",
+   "vi": "người giới thiệu, thư giới thiệu",
+   "line": 32,
+   "ex": "Please bring a list of references and two passport photos.",
+   "exvi": "Vui lòng mang theo danh sách người giới thiệu và hai ảnh hộ chiếu."
+  },
+  {
+   "w": "decide",
+   "pos": "động từ",
+   "ipa": "/dɪˈsaɪd/",
+   "vi": "quyết định",
+   "line": 35,
+   "ex": "Well, I've talked with the others and we've decided to offer you the job.",
+   "exvi": "Ừm, tôi đã trao đổi với những người khác và chúng tôi quyết định mời bạn nhận công việc này."
+  },
+  {
+   "w": "as soon as possible",
+   "pos": "cụm từ",
+   "ipa": "/æz suːn æz ˈpɑːsəbl/",
+   "vi": "càng sớm càng tốt",
+   "line": 37,
+   "ex": "Yes. I'm ready to start as soon as possible.",
+   "exvi": "Có. Tôi sẵn sàng bắt đầu càng sớm càng tốt."
+  },
+  {
+   "w": "park",
+   "pos": "động từ",
+   "ipa": "/pɑːrk/",
+   "vi": "đỗ xe",
+   "line": 41,
+   "ex": "Oh, yes. Where can I park my car?",
+   "exvi": "Ồ, có. Tôi có thể đỗ xe ở đâu?"
+  },
+  {
+   "w": "parking lot",
+   "pos": "cụm từ",
+   "ipa": "/ˈpɑːrkɪŋ lɑːt/",
+   "vi": "bãi đỗ xe",
+   "line": 42,
+   "ex": "Oh, that's a good question. You can park your car downstairs in the parking lot for free.",
+   "exvi": "Ồ, câu hỏi hay đấy. Bạn có thể đỗ xe ở bãi đỗ xe dưới tầng hầm miễn phí."
+  },
+  {
+   "w": "accept",
+   "pos": "động từ",
+   "ipa": "/əkˈsept/",
+   "vi": "chấp nhận, nhận",
+   "line": 47,
+   "ex": "I'd like to offer you the position. Do you still want it? Thank you, but I've accepted another job already. Oh",
+   "exvi": "Tôi muốn mời bạn nhận vị trí này. Bạn vẫn muốn nhận chứ? Cảm ơn bạn, nhưng tôi đã nhận một công việc khác rồi. Ồ"
+  }
+ ],
+ "057": [
+  {
+   "w": "financial report",
+   "pos": "cụm từ",
+   "ipa": "/faɪˈnænʃl rɪˈpɔːrt/",
+   "vi": "báo cáo tài chính",
+   "line": 5,
+   "ex": "I'm just now finishing these financial reports. I'm looking forward to a nice cup of hot coffee.",
+   "exvi": "Tôi vừa mới làm xong những báo cáo tài chính này. Tôi đang mong một tách cà phê nóng ngon lành."
+  },
+  {
+   "w": "look forward to",
+   "pos": "cụm động từ",
+   "ipa": "/lʊk ˈfɔːrwərd tuː/",
+   "vi": "mong chờ",
+   "line": 5,
+   "ex": "I'm just now finishing these financial reports. I'm looking forward to a nice cup of hot coffee.",
+   "exvi": "Tôi vừa mới làm xong những báo cáo tài chính này. Tôi đang mong một tách cà phê nóng ngon lành."
+  },
+  {
+   "w": "proposal",
+   "pos": "danh từ",
+   "ipa": "/prəˈpoʊzl/",
+   "vi": "đề xuất",
+   "line": 6,
+   "ex": "Well, how would you like to hear about my new business proposal? Are you interested or not?",
+   "exvi": "Vậy, anh có muốn nghe về đề xuất kinh doanh mới của tôi không? Anh có hứng thú hay không?"
+  },
+  {
+   "w": "profitable",
+   "pos": "tính từ",
+   "ipa": "/ˈprɑːfɪtəbl/",
+   "vi": "có lợi nhuận",
+   "line": 10,
+   "ex": "Well, I've been thinking about it for a long time and I think it could be really profitable to start exporting paper bags to China",
+   "exvi": "Ừm, tôi đã nghĩ về nó từ lâu và tôi nghĩ việc bắt đầu xuất khẩu túi giấy sang Trung Quốc có thể mang lại lợi nhuận rất lớn"
+  },
+  {
+   "w": "export",
+   "pos": "động từ",
+   "ipa": "/ɪkˈspɔːrt/",
+   "vi": "xuất khẩu",
+   "line": 11,
+   "ex": "Exporting paper bags to China. I",
+   "exvi": "Xuất khẩu túi giấy sang Trung Quốc. Tôi"
+  },
+  {
+   "w": "elaborate",
+   "pos": "động từ",
+   "ipa": "/ɪˈlæbəreɪt/",
+   "vi": "nói rõ hơn, trình bày chi tiết",
+   "line": 25,
+   "ex": "I think you need to elaborate.",
+   "exvi": "Tôi nghĩ anh cần nói rõ hơn."
+  },
+  {
+   "w": "oversupply",
+   "pos": "danh từ",
+   "ipa": "/ˈoʊvərsəˌplaɪ/",
+   "vi": "sự dư thừa nguồn cung",
+   "line": 13,
+   "ex": "Although they have an oversupply of production facilities. One thing they do have is a shortage of paper bags. I",
+   "exvi": "Mặc dù họ dư thừa cơ sở sản xuất. Nhưng một thứ họ đang thiếu là túi giấy. Tôi"
+  },
+  {
+   "w": "shortage",
+   "pos": "danh từ",
+   "ipa": "/ˈʃɔːrtɪdʒ/",
+   "vi": "sự thiếu hụt",
+   "line": 15,
+   "ex": "they've been experiencing a serious shortage of paper bags.",
+   "exvi": "họ đã gặp tình trạng thiếu túi giấy nghiêm trọng."
+  },
+  {
+   "w": "exploit",
+   "pos": "động từ",
+   "ipa": "/ɪkˈsplɔɪt/",
+   "vi": "tận dụng, khai thác",
+   "line": 16,
+   "ex": "And you think we can exploit the situation?",
+   "exvi": "Và anh nghĩ chúng ta có thể tận dụng tình hình này?"
+  },
+  {
+   "w": "opportunity",
+   "pos": "danh từ",
+   "ipa": "/ˌɑːpərˈtuːnəti/",
+   "vi": "cơ hội",
+   "line": 17,
+   "ex": "I don't see why not. It sounds like a good opportunity to make some serious money as long as we act quickly.",
+   "exvi": "Tôi không thấy có lý do gì để không. Nghe có vẻ là cơ hội tốt để kiếm một khoản tiền đáng kể, miễn là chúng ta hành động nhanh."
+  },
+  {
+   "w": "make money",
+   "pos": "cụm từ",
+   "ipa": "/meɪk ˈmʌni/",
+   "vi": "kiếm tiền",
+   "line": 17,
+   "ex": "I don't see why not. It sounds like a good opportunity to make some serious money as long as we act quickly.",
+   "exvi": "Tôi không thấy có lý do gì để không. Nghe có vẻ là cơ hội tốt để kiếm một khoản tiền đáng kể, miễn là chúng ta hành động nhanh."
+  },
+  {
+   "w": "I don't see why not",
+   "pos": "cụm từ",
+   "ipa": "/aɪ doʊnt siː waɪ nɑːt/",
+   "vi": "tôi không thấy có lý do gì để không",
+   "line": 27,
+   "ex": "I don't see why not.",
+   "exvi": "Tôi không thấy có lý do gì để không."
+  }
+ ],
+ "058": [
+  {
+   "w": "agenda",
+   "pos": "danh từ",
+   "ipa": "/əˈdʒendə/",
+   "vi": "chương trình làm việc, lịch trình",
+   "line": 2,
+   "ex": "Oh, good morning, Anna. What's on the agenda for today?",
+   "exvi": "Ồ, chào buổi sáng, Anna. Hôm nay có lịch trình gì?"
+  },
+  {
+   "w": "importer",
+   "pos": "danh từ",
+   "ipa": "/ɪmˈpɔːrtər/",
+   "vi": "nhà nhập khẩu",
+   "line": 9,
+   "ex": "The Chinese Chamber of Commerce have faxed us a list of importers and distributors of packaging materials.",
+   "exvi": "Phòng Thương mại Trung Quốc đã fax cho chúng ta danh sách các nhà nhập khẩu và nhà phân phối vật liệu đóng gói."
+  },
+  {
+   "w": "distributor",
+   "pos": "danh từ",
+   "ipa": "/dɪˈstrɪbjətər/",
+   "vi": "nhà phân phối",
+   "line": 9,
+   "ex": "The Chinese Chamber of Commerce have faxed us a list of importers and distributors of packaging materials.",
+   "exvi": "Phòng Thương mại Trung Quốc đã fax cho chúng ta danh sách các nhà nhập khẩu và nhà phân phối vật liệu đóng gói."
+  },
+  {
+   "w": "packaging materials",
+   "pos": "cụm từ",
+   "ipa": "/ˈpækɪdʒɪŋ məˈtɪriəlz/",
+   "vi": "vật liệu đóng gói",
+   "line": 9,
+   "ex": "The Chinese Chamber of Commerce have faxed us a list of importers and distributors of packaging materials.",
+   "exvi": "Phòng Thương mại Trung Quốc đã fax cho chúng ta danh sách các nhà nhập khẩu và nhà phân phối vật liệu đóng gói."
+  },
+  {
+   "w": "quota",
+   "pos": "danh từ",
+   "ipa": "/ˈkwoʊtə/",
+   "vi": "hạn ngạch",
+   "line": 11,
+   "ex": "And here is the information from the Department of Trade regarding quotas and restrictions for the export of paper bags.",
+   "exvi": "Và đây là thông tin từ Bộ Thương mại về hạn ngạch và các hạn chế đối với xuất khẩu túi giấy."
+  },
+  {
+   "w": "restriction",
+   "pos": "danh từ",
+   "ipa": "/rɪˈstrɪkʃn/",
+   "vi": "sự hạn chế",
+   "line": 11,
+   "ex": "And here is the information from the Department of Trade regarding quotas and restrictions for the export of paper bags.",
+   "exvi": "Và đây là thông tin từ Bộ Thương mại về hạn ngạch và các hạn chế đối với xuất khẩu túi giấy."
+  },
+  {
+   "w": "office supplies",
+   "pos": "cụm từ",
+   "ipa": "/ˈɑːfɪs səˈplaɪz/",
+   "vi": "văn phòng phẩm",
+   "line": 15,
+   "ex": "It's about office supplies and furniture.",
+   "exvi": "Về văn phòng phẩm và đồ nội thất."
+  },
+  {
+   "w": "take care of",
+   "pos": "cụm động từ",
+   "ipa": "/teɪk ker əv/",
+   "vi": "lo liệu, giải quyết",
+   "line": 17,
+   "ex": "Could you take care of that for me, please?",
+   "exvi": "Cô có thể lo việc đó giúp tôi được không?"
+  },
+  {
+   "w": "authority",
+   "pos": "danh từ",
+   "ipa": "/əˈθɔːrəti/",
+   "vi": "quyền hạn",
+   "line": 19,
+   "ex": "Thanks, Anna. I give you full authority to make any purchase decisions.",
+   "exvi": "Cảm ơn, Anna. Tôi giao cho cô toàn quyền quyết định mọi việc mua sắm."
+  },
+  {
+   "w": "purchase decision",
+   "pos": "cụm từ",
+   "ipa": "/ˈpɜːrtʃəs dɪˈsɪʒn/",
+   "vi": "quyết định mua sắm",
+   "line": 19,
+   "ex": "Thanks, Anna. I give you full authority to make any purchase decisions.",
+   "exvi": "Cảm ơn, Anna. Tôi giao cho cô toàn quyền quyết định mọi việc mua sắm."
+  },
+  {
+   "w": "interview",
+   "pos": "động từ",
+   "ipa": "/ˈɪntərvjuː/",
+   "vi": "phỏng vấn",
+   "line": 21,
+   "ex": "Right, can do. Oh, finally, Forbes Magazine called. They would like to interview you for a future article.",
+   "exvi": "Vâng, được ạ. À, cuối cùng, Tạp chí Forbes đã gọi. Họ muốn phỏng vấn ông cho một bài báo sắp tới."
+  },
+  {
+   "w": "schedule",
+   "pos": "động từ",
+   "ipa": "/ˈskedʒuːl/",
+   "vi": "xếp lịch",
+   "line": 22,
+   "ex": "Really? That's interesting. Well, schedule them for a lunch next Friday.",
+   "exvi": "Thật sao? Thú vị đấy. Vậy hãy xếp lịch ăn trưa với họ vào thứ Sáu tuần sau."
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "001": {
+  "en": "Talking About Last Night",
+  "vi": "Kể chuyện tối qua"
+ },
+ "003": {
+  "en": "Chatting About School",
+  "vi": "Trò chuyện về trường học"
+ },
+ "004": {
+  "en": "Plans for Tomorrow",
+  "vi": "Kế hoạch ngày mai"
+ },
+ "005": {
+  "en": "Movies and Family Dinner",
+  "vi": "Xem phim và ăn tối cùng nhà"
+ },
+ "006": {
+  "en": "A Day at the Library",
+  "vi": "Một ngày ở thư viện"
+ },
+ "007": {
+  "en": "Where Are You From?",
+  "vi": "Bạn đến từ đâu?"
+ },
+ "008": {
+  "en": "Saying What You Can Do",
+  "vi": "Nói về khả năng của bạn"
+ },
+ "010": {
+  "en": "Places I Used to Live",
+  "vi": "Nơi tôi từng sống"
+ },
+ "011": {
+  "en": "Weather and Wants",
+  "vi": "Thời tiết và mong muốn"
+ },
+ "012": {
+  "en": "Making a Phone Call",
+  "vi": "Gọi điện thoại rủ bạn"
+ },
+ "013": {
+  "en": "Visiting a Friend",
+  "vi": "Đến thăm một người bạn"
+ },
+ "014": {
+  "en": "Meeting New Friends",
+  "vi": "Làm quen bạn mới"
+ },
+ "015": {
+  "en": "Breakfast Recommendations",
+  "vi": "Gợi ý bữa sáng"
+ },
+ "016": {
+  "en": "Ordering Breakfast Food",
+  "vi": "Gọi món bữa sáng"
+ },
+ "017": {
+  "en": "Taking the Car In",
+  "vi": "Mang xe đi bảo dưỡng"
+ },
+ "018": {
+  "en": "Running Into an Old Friend",
+  "vi": "Gặp lại bạn học cũ"
+ },
+ "019": {
+  "en": "Asking for the Check",
+  "vi": "Gọi thanh toán"
+ },
+ "020": {
+  "en": "Buying a First Phone",
+  "vi": "Mua chiếc điện thoại đầu tiên"
+ },
+ "021": {
+  "en": "Shopping for Shoes",
+  "vi": "Mua giày và mặc cả"
+ },
+ "022": {
+  "en": "Talking About the Train",
+  "vi": "Chuyện đi tàu mỗi ngày"
+ },
+ "023": {
+  "en": "Directions to the Restroom",
+  "vi": "Hỏi đường đến nhà vệ sinh"
+ },
+ "024": {
+  "en": "Making a Plan Later",
+  "vi": "Hẹn gặp vào dịp khác"
+ },
+ "025": {
+  "en": "Choosing a Movie",
+  "vi": "Chọn phim ở rạp"
+ },
+ "026": {
+  "en": "What a Coincidence",
+  "vi": "Thật là trùng hợp"
+ },
+ "027": {
+  "en": "Making a Dinner Date",
+  "vi": "Hẹn đi ăn tối"
+ },
+ "028": {
+  "en": "Running to the Corner Store",
+  "vi": "Chạy ra cửa hàng tiện lợi"
+ },
+ "029": {
+  "en": "Postponing Plans",
+  "vi": "Hoãn cuộc hẹn"
+ },
+ "030": {
+  "en": "Passing On a Message",
+  "vi": "Nhắn lại lời nhắn"
+ },
+ "031": {
+  "en": "Booking a Restaurant Table",
+  "vi": "Đặt bàn nhà hàng"
+ },
+ "032": {
+  "en": "Dinner and Compliments",
+  "vi": "Bữa tối và lời khen"
+ },
+ "033": {
+  "en": "Making a Toast",
+  "vi": "Nâng ly chúc mừng"
+ },
+ "034": {
+  "en": "Booking Trip at Travel Agent",
+  "vi": "Đặt chuyến đi ở đại lý"
+ },
+ "035": {
+  "en": "Flying Through the Airport",
+  "vi": "Ở sân bay và trên máy bay"
+ },
+ "036": {
+  "en": "Lost Luggage and Directions",
+  "vi": "Hành lý thất lạc, hỏi đường"
+ },
+ "037": {
+  "en": "Checking Into a Hotel",
+  "vi": "Nhận phòng khách sạn"
+ },
+ "038": {
+  "en": "Dining Alone at Night",
+  "vi": "Ăn tối một mình"
+ },
+ "039": {
+  "en": "Using Hotel Services",
+  "vi": "Dùng dịch vụ khách sạn"
+ },
+ "040": {
+  "en": "Booking a Tour",
+  "vi": "Đặt tour với hướng dẫn viên"
+ },
+ "041": {
+  "en": "Buying Souvenirs and Tickets",
+  "vi": "Mua quà và vé biểu diễn"
+ },
+ "042": {
+  "en": "Introducing Yourself at Interviews",
+  "vi": "Tự giới thiệu khi phỏng vấn"
+ },
+ "043": {
+  "en": "Lost in the City",
+  "vi": "Bị lạc trong thành phố"
+ },
+ "044": {
+  "en": "Interview Greetings",
+  "vi": "Chào hỏi khi phỏng vấn"
+ },
+ "045": {
+  "en": "Interview: Education Background",
+  "vi": "Phỏng vấn: học vấn"
+ },
+ "046": {
+  "en": "Interview: Previous Jobs",
+  "vi": "Phỏng vấn: kinh nghiệm cũ"
+ },
+ "047": {
+  "en": "Interview: Special Skills",
+  "vi": "Phỏng vấn: kỹ năng đặc biệt"
+ },
+ "048": {
+  "en": "Interview: The Ideal Job",
+  "vi": "Phỏng vấn: công việc lý tưởng"
+ },
+ "049": {
+  "en": "Interview: Strengths and Weaknesses",
+  "vi": "Phỏng vấn: điểm mạnh, yếu"
+ },
+ "050": {
+  "en": "Interview: Hobbies and Free Time",
+  "vi": "Phỏng vấn: sở thích"
+ },
+ "051": {
+  "en": "Interview: Leaving a Job",
+  "vi": "Phỏng vấn: lý do nghỉ việc"
+ },
+ "052": {
+  "en": "Interview: Handling Pressure",
+  "vi": "Phỏng vấn: chịu áp lực"
+ },
+ "053": {
+  "en": "Interview: Travel and Flexibility",
+  "vi": "Phỏng vấn: đi công tác"
+ },
+ "054": {
+  "en": "Interview: Why This Job?",
+  "vi": "Phỏng vấn: vì sao chọn việc này"
+ },
+ "055": {
+  "en": "Interview: Your Questions",
+  "vi": "Phỏng vấn: bạn hỏi lại"
+ },
+ "056": {
+  "en": "Accepting a Job Offer",
+  "vi": "Nhận lời mời làm việc"
+ },
+ "057": {
+  "en": "Pitching a New Proposal",
+  "vi": "Trình bày đề xuất mới"
+ },
+ "058": {
+  "en": "Checking the Daily Agenda",
+  "vi": "Xem lịch làm việc"
+ },
+ "059": {
+  "en": "Discussing Export Alternatives",
+  "vi": "Bàn phương án xuất khẩu"
+ },
+ "060": {
+  "en": "Business Dinner Ordering",
+  "vi": "Gọi món bữa tối công việc"
+ },
+ "061": {
+  "en": "Asking About Numbers",
+  "vi": "Hỏi về số liệu"
+ },
+ "062": {
+  "en": "Asking for a Second Opinion",
+  "vi": "Xin ý kiến đồng nghiệp"
+ },
+ "063": {
+  "en": "Booking an Appointment",
+  "vi": "Đặt lịch hẹn qua điện thoại"
+ },
+ "064": {
+  "en": "Inviting Someone to Lunch",
+  "vi": "Rủ đồng nghiệp đi ăn trưa"
+ },
+ "065": {
+  "en": "Weighing Factory Locations",
+  "vi": "Cân nhắc vị trí nhà máy"
+ },
+ "066": {
+  "en": "Checking Figures and Resting",
+  "vi": "Kiểm tra số liệu, nghỉ ngơi"
+ },
+ "067": {
+  "en": "Opening a Business Meeting",
+  "vi": "Mở đầu cuộc họp"
+ },
+ "068": {
+  "en": "Offering Options and Help",
+  "vi": "Đưa phương án và giúp đỡ"
+ },
+ "069": {
+  "en": "Choosing a Bank Contact",
+  "vi": "Chọn người liên hệ ngân hàng"
+ },
+ "070": {
+  "en": "Expressing Wishes and Goals",
+  "vi": "Nói về ước muốn, mục tiêu"
+ },
+ "071": {
+  "en": "Negotiating With the Bank",
+  "vi": "Thương lượng với ngân hàng"
+ },
+ "072": {
+  "en": "Reporting the Call Result",
+  "vi": "Báo cáo kết quả cuộc gọi"
+ },
+ "073": {
+  "en": "Offering Sympathy at Work",
+  "vi": "Chia buồn tại nơi làm việc"
+ },
+ "074": {
+  "en": "Phone Update From the Office",
+  "vi": "Báo cáo công việc qua điện thoại"
+ },
+ "075": {
+  "en": "Reviewing a Loan Proposal",
+  "vi": "Đánh giá đề xuất vay vốn"
+ },
+ "076": {
+  "en": "Job Interview Story: Part One",
+  "vi": "Câu chuyện phỏng vấn (1)"
+ },
+ "077": {
+  "en": "Job Interview Story: Part Two",
+  "vi": "Câu chuyện phỏng vấn (2)"
+ },
+ "078": {
+  "en": "Talking With My New Boss",
+  "vi": "Trò chuyện với sếp mới"
+ },
+ "079": {
+  "en": "Taking an Office Tour",
+  "vi": "Tham quan văn phòng"
+ },
+ "080": {
+  "en": "Scheduling a Meeting by Phone",
+  "vi": "Sắp xếp cuộc họp qua điện thoại"
+ },
+ "081": {
+  "en": "Transferring a Phone Call",
+  "vi": "Chuyển cuộc gọi, nhận tin nhắn"
+ },
+ "082": {
+  "en": "Greeting a Client",
+  "vi": "Tiếp đón khách hàng"
+ },
+ "083": {
+  "en": "Handling a Customer Complaint",
+  "vi": "Xử lý khiếu nại khách hàng"
+ },
+ "084": {
+  "en": "Negotiating Prices",
+  "vi": "Thương lượng giá cả"
+ },
+ "085": {
+  "en": "Joining a Marketing Meeting",
+  "vi": "Dự họp marketing"
+ },
+ "086": {
+  "en": "Performance Review and Leave",
+  "vi": "Đánh giá hiệu suất, xin nghỉ"
+ }
+}

@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>LA English</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/logo-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <!-- ===== Danh sách bài ===== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <img class="logo" src="assets/logo-192.png" alt="LA English" id="logoBtn" title="Giới thiệu LA English">
+      <div class="brand-text">
+        <div class="brand-title">LA English</div>
+        <div class="brand-sub" id="overall">0 / 0 bài đã học</div>
+      </div>
+      <button class="collapse-btn" id="collapseBtn" title="Thu gọn / mở rộng danh sách bài ([)">«</button>
+    </div>
+    <div class="progress-bar side-full"><div id="overallBar"></div></div>
+    <input id="search" class="search side-full" type="search" placeholder="Tìm câu, nghĩa hoặc chủ đề…">
+    <div class="side-tabs side-full">
+      <button class="side-tab active" data-side="lessons">Bài học</button>
+      <button class="side-tab" data-side="notebook">Sổ tay <span id="nbCount" class="pill">0</span></button>
+      <button class="side-tab" id="openFlash" title="Ôn từ vựng bằng flashcard (F)">🃏 Ôn từ <span id="dueCount" class="pill due hidden">0</span></button>
+    </div>
+    <div id="lessonList" class="lesson-list"></div>
+    <div id="notebook" class="notebook hidden"></div>
+    <div class="side-backup side-full">
+      <button class="bk-btn" id="backupBtn" title="Tải file sao lưu toàn bộ tiến độ học về máy">💾 Sao lưu</button>
+      <button class="bk-btn" id="restoreBtn" title="Khôi phục tiến độ từ file sao lưu">📂 Khôi phục</button>
+      <input type="file" id="restoreFile" accept=".json,application/json" hidden>
+    </div>
+    <div class="side-credit side-full">Phát triển bởi <a href="https://linhanhdigital.com" target="_blank" rel="noopener noreferrer">Linh Anh Digital</a></div>
+  </aside>
+
+  <!-- ===== Khu học ===== -->
+  <main class="main">
+    <header class="topbar">
+      <button class="icon-btn mobile-only" id="menuBtn" title="Danh sách bài">☰</button>
+      <div class="lesson-head">
+        <div class="lesson-no" id="lessonNo">Bài 1</div>
+        <h1 class="lesson-title" id="lessonTitle"></h1>
+      </div>
+      <div class="modes" role="tablist">
+        <button class="mode active" data-mode="watch">🎬 <span>Xem &amp; nghe</span></button>
+        <button class="mode" data-mode="shadow">🎤 <span>Luyện nói</span></button>
+        <button class="mode" data-mode="dictation">✍️ <span>Nghe chép</span></button>
+        <button class="mode" data-mode="quiz">📝 <span>Trắc nghiệm</span></button>
+      </div>
+      <div class="top-actions">
+        <button class="icon-btn" id="themeBtn" title="Đổi giao diện sáng/tối">◐</button>
+        <button class="icon-btn" id="aboutBtn" title="Giới thiệu phần mềm">ℹ</button>
+      </div>
+    </header>
+
+    <div class="stage">
+      <section class="player-col">
+        <div class="video-wrap">
+          <video id="video" playsinline preload="auto"></video>
+          <div id="cover" class="cover hidden"><span>Phụ đề đã được che</span></div>
+          <div id="caption" class="caption"></div>
+        </div>
+
+        <!-- Thanh thời lượng + tiến độ đã học -->
+        <div class="timeline">
+          <div class="tl-track" id="tlTrack" title="Bấm hoặc kéo để tua">
+            <canvas id="tlCanvas"></canvas>
+            <div class="tl-fill" id="tlFill"></div>
+            <div class="tl-thumb" id="tlThumb"></div>
+          </div>
+          <div class="tl-info">
+            <span id="tlTime">0:00 / 0:00</span>
+            <span class="tl-learned"><span class="tl-legend"></span><span id="tlLearned">Đã học 0%</span></span>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="ctl" id="prevBtn" title="Câu trước (←)">⏮</button>
+          <button class="ctl big" id="playBtn" title="Phát / dừng (Space)">▶</button>
+          <button class="ctl" id="nextBtn" title="Câu sau (→)">⏭</button>
+          <button class="ctl" id="replayBtn" title="Nghe lại câu (R)">↺<span class="ctl-label"> Câu này</span></button>
+          <div class="spacer"></div>
+          <label class="sel" title="Tốc độ phát"><span class="sel-label">Tốc độ</span>
+            <select id="speed">
+              <option value="0.5">0.5×</option><option value="0.75">0.75×</option>
+              <option value="0.9">0.9×</option><option value="1" selected>1×</option>
+              <option value="1.25">1.25×</option>
+            </select>
+          </label>
+          <button class="ctl opts-btn" id="optsBtn" title="Tuỳ chọn: lặp câu, dừng sau mỗi câu, phụ đề…" aria-expanded="false">⚙</button>
+        </div>
+        <div class="opts" id="opts">
+          <label class="sel">🔁 Lặp câu
+            <select id="loopN">
+              <option value="0" selected>Tắt</option><option value="2">2 lần</option>
+              <option value="3">3 lần</option><option value="5">5 lần</option><option value="999">Mãi</option>
+            </select>
+          </label>
+        <div class="toggles">
+          <label class="chip"><input type="checkbox" id="autoPause"><span>⏸ Dừng sau mỗi câu</span></label>
+          <label class="chip"><input type="checkbox" id="showVi" checked><span>🇻🇳 Nghĩa tiếng Việt</span></label>
+          <label class="chip"><input type="checkbox" id="showCap" checked><span>💬 Phụ đề trên video</span></label>
+          <label class="chip"><input type="checkbox" id="blurText"><span>🙈 Ẩn lời thoại</span></label>
+          <label class="chip"><input type="checkbox" id="coverSub"><span>▭ Che phụ đề gốc</span></label>
+        </div>
+        </div>
+
+        <!-- Bảng luyện tập: Luyện nói / Nghe chép / Trắc nghiệm -->
+        <div id="practice" class="practice hidden"></div>
+      </section>
+
+      <section class="script-col">
+        <div class="script-head">
+          <div class="col-tabs">
+            <button class="col-tab active" data-col="script">Lời thoại <span class="muted" id="lineCount"></span></button>
+            <button class="col-tab" data-col="grammar">📘 Ngữ pháp</button>
+            <button class="col-tab" data-col="vocab">🔤 Từ vựng</button>
+          </div>
+          <div class="spacer"></div>
+          <button class="done-btn" id="markDone" title="Đánh dấu đã học xong bài này"></button>
+        </div>
+        <ol id="script" class="script"></ol>
+        <div id="grammar" class="grammar hidden"></div>
+        <div id="vocab" class="grammar hidden"></div>
+        <div class="hint">Bấm câu để nghe · bấm từ để tra nghĩa · <kbd>Space</kbd> phát/dừng · <kbd>←</kbd><kbd>→</kbd> chuyển câu · <kbd>R</kbd> nghe lại · <kbd>V</kbd> nghĩa · <kbd>H</kbd> ẩn lời · <kbd>F</kbd> flashcard · <kbd>[</kbd> thu gọn</div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<!-- Flashcard -->
+<div id="flash" class="flash hidden" role="dialog" aria-label="Ôn từ vựng">
+  <div class="fl-box">
+    <div class="fl-head">
+      <div class="fl-title">🃏 Ôn từ vựng</div>
+      <select id="flDeck" class="fl-select" title="Chọn bộ thẻ"></select>
+      <select id="flDir" class="fl-select" title="Chiều ôn">
+        <option value="en">Anh → Việt</option><option value="vi">Việt → Anh</option>
+      </select>
+      <div class="spacer"></div>
+      <button class="icon-btn" id="flClose" title="Đóng (Esc)">✕</button>
+    </div>
+    <div class="fl-stats" id="flStats"></div>
+    <div class="fl-body" id="flBody"></div>
+  </div>
+</div>
+
+<!-- Giới thiệu phần mềm -->
+<div id="about" class="flash hidden" role="dialog" aria-label="Giới thiệu LA English">
+  <div class="fl-box about-box">
+    <button class="icon-btn about-close" id="aboutClose" title="Đóng (Esc)">✕</button>
+    <div class="about-hero">
+      <img src="assets/logo.png" alt="LA English" class="about-logo">
+      <div>
+        <h2>LA English</h2>
+        <div class="muted">Học tiếng Anh giao tiếp qua video hội thoại · Phiên bản <span id="appVer"></span></div>
+      </div>
+    </div>
+    <div class="about-stats" id="aboutStats"></div>
+
+    <h3>Giới thiệu</h3>
+    <p>LA English giúp người Việt học tiếng Anh giao tiếp từ các video hội thoại ngắn theo tình huống thực tế:
+       đời sống hằng ngày, du lịch, phỏng vấn xin việc và công sở. Mỗi bài được học theo vòng
+       <b>Nghe → Hiểu → Nói → Viết → Kiểm tra → Ôn tập</b>.</p>
+
+    <h3>Tính năng</h3>
+    <ul class="about-list">
+      <li>🎬 <b>Xem &amp; nghe</b> — lời thoại chạy theo video, tô sáng từng từ, bấm câu để nghe lại, lặp câu, chỉnh tốc độ.</li>
+      <li>🇻🇳 <b>Song ngữ</b> — nghĩa tiếng Việt từng câu, tra từ nhanh (phát âm, Google Dịch, Cambridge Anh–Việt).</li>
+      <li>🎤 <b>Luyện nói</b> — nói theo câu mẫu, ghi âm, máy chấm độ khớp phát âm.</li>
+      <li>✍️ <b>Nghe chép chính tả</b> — gõ lại câu nghe được, chấm từng từ đúng/sai/thiếu.</li>
+      <li>📘 <b>Ngữ pháp</b> — công thức, giải thích, ví dụ trong bài, mẫu câu và lỗi thường gặp.</li>
+      <li>📝 <b>Trắc nghiệm</b> — 8 câu mỗi bài, giải thích từng đáp án, tự mở phần ngữ pháp khi trả lời sai.</li>
+      <li>🃏 <b>Flashcard</b> — ôn từ vựng theo phương pháp lặp lại ngắt quãng.</li>
+      <li>📊 <b>Tiến độ</b> — theo dõi phần video đã xem, thời lượng còn lại, điểm trắc nghiệm, sổ tay câu/từ.</li>
+    </ul>
+
+    <h3>Cách học khuyên dùng (20–30 phút/bài)</h3>
+    <ol class="about-list">
+      <li>Xem cả bài 1 lần có phụ đề, đọc phần 📘 Ngữ pháp.</li>
+      <li>Bật “Dừng sau mỗi câu”, nghe lại và nói theo (🎤 Luyện nói).</li>
+      <li>✍️ Nghe chép các câu khó, rồi làm 📝 Trắc nghiệm.</li>
+      <li>Mỗi ngày dành 10 phút ôn 🃏 Flashcard (phím F).</li>
+    </ol>
+
+    <h3>Phím tắt</h3>
+    <div class="about-keys">
+      <span><kbd>Space</kbd> Phát / dừng</span><span><kbd>←</kbd><kbd>→</kbd> Câu trước / sau</span>
+      <span><kbd>R</kbd> Nghe lại câu</span><span><kbd>V</kbd> Bật/tắt nghĩa</span>
+      <span><kbd>H</kbd> Ẩn lời thoại</span><span><kbd>F</kbd> Flashcard</span>
+      <span><kbd>[</kbd> Thu gọn danh sách</span><span><kbd>A</kbd>–<kbd>D</kbd> Chọn đáp án</span>
+    </div>
+
+    <h3>Dữ liệu học tập của bạn</h3>
+    <div class="about-data">
+      <div id="backupInfo" class="muted small"></div>
+      <div class="row" style="margin-top:8px">
+        <button class="btn primary" id="backupBtn2">💾 Sao lưu tiến độ</button>
+        <button class="btn" id="restoreBtn2">📂 Khôi phục từ file</button>
+      </div>
+    </div>
+
+    <h3>Người tạo &amp; lên ý tưởng</h3>
+    <div class="creator">
+      <div class="creator-head">
+        <div class="creator-mark">LA</div>
+        <div>
+          <div class="creator-name">Linh Anh Digital</div>
+          <div class="creator-slogan">“Xây nền tảng số – Mở lối tăng trưởng.”</div>
+        </div>
+      </div>
+      <p>LA English được Linh Anh Digital lên ý tưởng và phát triển, với mong muốn giúp người Việt học tiếng Anh giao tiếp
+         hiệu quả hơn bằng công nghệ và AI. Linh Anh Digital đồng hành cùng cá nhân và doanh nghiệp trong
+         <b>thiết kế website</b>, <b>SEO</b> và <b>Digital Marketing</b>, ứng dụng công nghệ và AI để giải quyết bài toán thực tế.</p>
+      <div class="creator-contacts">
+        <a href="https://linhanhdigital.com" target="_blank" rel="noopener noreferrer">🌐 linhanhdigital.com</a>
+        <a href="tel:0328083886">📞 0328 083 886</a>
+        <a href="https://zalo.me/0328083886" target="_blank" rel="noopener noreferrer">💬 Zalo</a>
+        <a href="mailto:linhanhdigital@gmail.com">✉️ linhanhdigital@gmail.com</a>
+        <a href="https://www.facebook.com/linhanhdigital/" target="_blank" rel="noopener noreferrer">📘 Facebook</a>
+        <a href="https://www.tiktok.com/@linhanhdigital" target="_blank" rel="noopener noreferrer">🎵 TikTok @linhanhdigital</a>
+      </div>
+      <div class="muted small">📍 Kim Ngọc 1, Bắc Tiên Hưng, Hưng Yên · 🕗 Thứ Hai – Thứ Bảy, 8:00 – 17:30</div>
+    </div>
+
+    <h3>Lưu ý</h3>
+    <p class="muted small">Lời thoại được nhận dạng tự động bằng AI (Whisper); bản dịch, ngữ pháp, trắc nghiệm và từ vựng do AI biên soạn —
+      có thể còn sai sót, bạn có thể sửa câu bằng nút ✎. Tiến độ học được lưu trong trình duyệt trên máy này, không gửi đi đâu.
+      Video thuộc bộ “English Conversation” của bạn, chỉ dùng cho mục đích học tập cá nhân.</p>
+    <div class="about-foot">© 2026 LA English · Ý tưởng &amp; phát triển bởi <a href="https://linhanhdigital.com" target="_blank" rel="noopener noreferrer">Linh Anh Digital</a></div>
+  </div>
+</div>
+
+<!-- Hộp tra từ -->
+<div id="wordPop" class="word-pop hidden"></div>
+<div id="toast" class="toast"></div>
+
+<script src="data/lessons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

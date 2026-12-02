@@ -1,0 +1,83 @@
+LA ENGLISH — HƯỚNG DẪN SỬ DỤNG
+==============================
+
+MỞ ỨNG DỤNG
+  • Bản cài đặt: bấm biểu tượng "LA English" trên màn hình Desktop hoặc menu Start.
+    Ứng dụng mở trong trình duyệt tại http://localhost:8765 và tự tắt khi bạn đóng tab (sau ~3 phút).
+  • Bản thư mục: nhấp đúp file "Mo ung dung.bat" (giữ cửa sổ đen mở trong lúc học).
+  Nên dùng Chrome hoặc Edge — chấm điểm phát âm chỉ chạy trên 2 trình duyệt này.
+  Hai cách đều dùng chung địa chỉ localhost:8765 nên dùng chung tiến độ học.
+
+💾 SAO LƯU & KHÔI PHỤC TIẾN ĐỘ (QUAN TRỌNG)
+  Tiến độ học (bài đã học, điểm, sổ tay, lịch ôn flashcard, câu đã sửa) chỉ lưu trong trình duyệt
+  của máy này. Xoá dữ liệu trình duyệt / đổi máy / đổi trình duyệt là mất.
+  - Bấm "💾 Sao lưu" (cuối thanh bên trái, hoặc trong mục ℹ Giới thiệu) → tải về file
+    LA-English-sao-luu-NGÀY.json. Cất file vào USB / Google Drive. Nút chuyển màu vàng khi đã
+    hơn 7 ngày chưa sao lưu.
+  - Bấm "📂 Khôi phục" → chọn file sao lưu → xác nhận. Tiến độ hiện tại sẽ được THAY THẾ.
+  - Luôn mở app bằng "Mo ung dung.bat" (cùng địa chỉ localhost:8765) để tiến độ không bị tách rời.
+
+DANH SÁCH BÀI & TIẾN ĐỘ
+  Nút « ở góc trên thanh bên (hoặc phím [) thu gọn danh sách: chỉ còn số bài, tên bài và
+  thời lượng còn lại ("còn 2:10" = phần video chưa xem; ✓ = đã học xong).
+  Thanh dưới video: bấm/kéo để tua. Phần tô xanh nhạt là các đoạn đã xem; "Đã học x%" tính theo
+  thời lượng đã xem. Xem đủ 90% bài tự được đánh dấu xong (hoặc bấm "☐ Xong bài").
+
+🃏 FLASHCARD ÔN TỪ VỰNG (phím F)
+  Mỗi bài có 8–12 từ/cụm từ (tổng 988 thẻ) kèm phiên âm, nghĩa, câu ví dụ lấy từ bài — xem ở tab
+  "🔤 Từ vựng". Bấm "Ôn bằng flashcard" hoặc nút "🃏 Ôn từ" ở thanh bên.
+  Chọn bộ thẻ: bài đang học / từ cần ôn hôm nay / các bài đã học / sổ tay / tất cả; chiều Anh→Việt
+  hoặc Việt→Anh. Space lật thẻ, rồi chấm 1 Quên · 2 Khó · 3 Nhớ · 4 Dễ — máy tự hẹn ngày ôn lại
+  (lặp lại ngắt quãng). Số đỏ cạnh "Ôn từ" = số thẻ đến hạn ôn.
+
+CÁC CHẾ ĐỘ HỌC
+  🎬 Xem & nghe : xem video, lời thoại chạy theo, bấm câu nào nghe câu đó.
+                  Bấm vào 1 từ để nghe phát âm, tra Google Dịch / Cambridge Anh–Việt, lưu từ.
+  🎤 Luyện nói  : nghe câu mẫu → Ghi âm và nói theo → máy chấm % độ khớp,
+                  nghe lại giọng mình, "So sánh" phát giọng mẫu rồi tới giọng mình.
+  ✍️ Nghe chép  : nghe 1 câu, gõ lại, Enter để chấm. Có gợi ý, nghe chậm, xem đáp án.
+                  Phụ đề in sẵn trong video được che tự động.
+
+TRẮC NGHIỆM NGỮ PHÁP (📝)
+  Mỗi bài có 8 câu trắc nghiệm, 5 dạng: điền chỗ trống, chọn câu đúng, tìm lỗi sai,
+  chọn câu đúng nghĩa, chọn câu đáp phù hợp. Bấm đáp án hoặc phím A–D / 1–4, Enter sang câu tiếp.
+  Sau mỗi câu có giải thích, nút "▶ Nghe câu trong bài" và "📘 Xem ngữ pháp" liên quan.
+  Thứ tự đáp án được xáo mỗi lần làm. Điểm cao nhất hiện cạnh tên bài trong danh sách (📝 7/8).
+  Có thể vào nhanh bằng nút "📝 Làm … câu trắc nghiệm" ở cuối tab Ngữ pháp.
+
+NGỮ PHÁP TỪNG BÀI
+  Bấm tab "📘 Ngữ pháp" phía trên lời thoại. Mỗi bài có: chủ đề và trình độ, 2–4 điểm ngữ pháp
+  (công thức + giải thích + câu ví dụ lấy từ chính bài — bấm ▶ để nghe câu đó trong video),
+  mẫu câu hữu ích, và lỗi người Việt hay mắc. Chủ đề ngữ pháp hiện ngay trong danh sách bài,
+  và tìm kiếm được (ví dụ gõ "quá khứ", "câu điều kiện").
+  Nội dung do AI biên soạn — nên đối chiếu thêm sách ngữ pháp khi cần.
+
+NGHĨA TIẾNG VIỆT
+  Mỗi câu có bản dịch tiếng Việt ngay bên dưới (cả trên phụ đề video và khi luyện tập).
+  Bật/tắt bằng ô "Nghĩa tiếng Việt" hoặc phím V. Tìm kiếm được bằng tiếng Việt.
+  Mẹo: bật "Ẩn lời thoại" để chỉ thấy tiếng Việt, rồi tự nói câu tiếng Anh tương ứng.
+  Bản dịch do AI tạo — sửa bằng nút ✎ nếu thấy chưa hay.
+
+TUỲ CHỌN
+  Tốc độ 0.5×–1.25× · Lặp câu 2/3/5 lần hoặc mãi · Dừng sau mỗi câu
+  Ẩn lời thoại (rê chuột để xem) · Che phụ đề gốc · Giao diện sáng/tối (nút ◐)
+
+PHÍM TẮT
+  Space: phát/dừng   ←/→: câu trước/sau   R: nghe lại câu   H: ẩn/hiện lời thoại   V: bật/tắt nghĩa tiếng Việt
+  Trong ô Nghe chép: Enter = kiểm tra, Ctrl+Space = nghe lại
+
+SỔ TAY & TIẾN ĐỘ
+  ☆ cạnh câu để lưu câu hay; từ đã lưu nằm ở tab "Sổ tay".
+  Bài xem hết được tự đánh dấu ✓. Tiến độ lưu trong trình duyệt của máy này.
+  ✎ cạnh câu để sửa lời thoại nếu máy nhận dạng sai (lời thoại được tạo tự động bằng AI Whisper).
+
+CẤU TRÚC THƯ MỤC
+  index.html, app.js, style.css  — giao diện
+  server.py                      — máy chủ cục bộ (cho phép tua video)
+  media\   — video MP4 + ảnh thu nhỏ (chuyển từ file FLV gốc)
+  data\    — lời thoại có mốc thời gian (NNN.json) và lessons.js (gói chung)
+  tools\   — công cụ tạo dữ liệu
+
+THÊM VIDEO MỚI
+  Chép file .flv vào thư mục gốc (cùng chỗ các file FLV cũ) rồi chạy "Chuan bi du lieu.bat".
+  Cần: python -m pip install imageio-ffmpeg faster-whisper

@@ -1,0 +1,1458 @@
+{
+ "001": [
+  {
+   "w": "cook",
+   "pos": "động từ",
+   "ipa": "/kʊk/",
+   "vi": "nấu ăn",
+   "line": 5,
+   "ex": "I cooked dinner for my family.",
+   "exvi": "Tôi nấu bữa tối cho gia đình."
+  },
+  {
+   "w": "swim",
+   "pos": "động từ",
+   "ipa": "/swɪm/",
+   "vi": "bơi (quá khứ: swam)",
+   "line": 31,
+   "ex": "I swam at the park.",
+   "exvi": "Tôi bơi ở công viên."
+  },
+  {
+   "w": "sleep",
+   "pos": "động từ",
+   "ipa": "/sliːp/",
+   "vi": "ngủ (quá khứ: slept)",
+   "line": 33,
+   "ex": "He slept at the hotel.",
+   "exvi": "Anh ấy ngủ ở khách sạn."
+  },
+  {
+   "w": "drink",
+   "pos": "động từ",
+   "ipa": "/drɪŋk/",
+   "vi": "uống (quá khứ: drank)",
+   "line": 35,
+   "ex": "She drank at the pub.",
+   "exvi": "Cô ấy uống ở quán rượu."
+  },
+  {
+   "w": "buy",
+   "pos": "động từ",
+   "ipa": "/baɪ/",
+   "vi": "mua (quá khứ: bought)",
+   "line": 39,
+   "ex": "We bought food at the store.",
+   "exvi": "Chúng tôi mua đồ ăn ở cửa hàng."
+  },
+  {
+   "w": "sing",
+   "pos": "động từ",
+   "ipa": "/sɪŋ/",
+   "vi": "hát (quá khứ: sang)",
+   "line": 41,
+   "ex": "They sang at the church.",
+   "exvi": "Họ hát ở nhà thờ."
+  },
+  {
+   "w": "sell",
+   "pos": "động từ",
+   "ipa": "/sel/",
+   "vi": "bán (quá khứ: sold)",
+   "line": 47,
+   "ex": "I sold my car last week.",
+   "exvi": "Tôi bán xe tuần trước."
+  },
+  {
+   "w": "study",
+   "pos": "động từ",
+   "ipa": "/ˈstʌdi/",
+   "vi": "học, nghiên cứu",
+   "line": 57,
+   "ex": "She studied biology.",
+   "exvi": "Cô ấy học môn sinh học."
+  },
+  {
+   "w": "pub",
+   "pos": "danh từ",
+   "ipa": "/pʌb/",
+   "vi": "quán rượu",
+   "line": 35,
+   "ex": "She drank at the pub.",
+   "exvi": "Cô ấy uống ở quán rượu."
+  },
+  {
+   "w": "church",
+   "pos": "danh từ",
+   "ipa": "/tʃɜːrtʃ/",
+   "vi": "nhà thờ",
+   "line": 41,
+   "ex": "They sang at the church.",
+   "exvi": "Họ hát ở nhà thờ."
+  },
+  {
+   "w": "beach",
+   "pos": "danh từ",
+   "ipa": "/biːtʃ/",
+   "vi": "bãi biển",
+   "line": 55,
+   "ex": "They went to the beach.",
+   "exvi": "Họ đã đi biển."
+  },
+  {
+   "w": "last night",
+   "pos": "cụm từ",
+   "ipa": "/læst naɪt/",
+   "vi": "tối qua",
+   "line": 0,
+   "ex": "What did you do last night?",
+   "exvi": "Tối qua bạn đã làm gì?"
+  }
+ ],
+ "003": [
+  {
+   "w": "study",
+   "pos": "động từ",
+   "ipa": "/ˈstʌdi/",
+   "vi": "học",
+   "line": 4,
+   "ex": "I study business.",
+   "exvi": "Tôi học kinh doanh."
+  },
+  {
+   "w": "business",
+   "pos": "danh từ",
+   "ipa": "/ˈbɪznəs/",
+   "vi": "kinh doanh, ngành kinh doanh",
+   "line": 4,
+   "ex": "I study business.",
+   "exvi": "Tôi học kinh doanh."
+  },
+  {
+   "w": "homework",
+   "pos": "danh từ",
+   "ipa": "/ˈhoʊmwɜːrk/",
+   "vi": "bài tập về nhà",
+   "line": 9,
+   "ex": "And do you like homework?",
+   "exvi": "Còn bạn có thích bài tập về nhà không?"
+  },
+  {
+   "w": "of course",
+   "pos": "cụm từ",
+   "ipa": "/əv kɔːrs/",
+   "vi": "tất nhiên",
+   "line": 6,
+   "ex": "Yes, of course.",
+   "exvi": "Có, dĩ nhiên rồi."
+  },
+  {
+   "w": "What do you like about it?",
+   "pos": "cụm từ",
+   "ipa": "/wʌt duː juː laɪk əˈbaʊt ɪt/",
+   "vi": "Bạn thích điều gì ở nó?",
+   "line": 7,
+   "ex": "What do you like about it?",
+   "exvi": "Bạn thích điều gì ở nó?"
+  },
+  {
+   "w": "money",
+   "pos": "danh từ",
+   "ipa": "/ˈmʌni/",
+   "vi": "tiền",
+   "line": 8,
+   "ex": "I like the money.",
+   "exvi": "Tôi thích tiền."
+  },
+  {
+   "w": "school",
+   "pos": "danh từ",
+   "ipa": "/skuːl/",
+   "vi": "trường học",
+   "line": 1,
+   "ex": "Do you like school?",
+   "exvi": "Bạn có thích trường học không?"
+  },
+  {
+   "w": "live",
+   "pos": "động từ",
+   "ipa": "/lɪv/",
+   "vi": "sống, ở",
+   "line": 13,
+   "ex": "I live in Los Angeles.",
+   "exvi": "Tôi sống ở Los Angeles."
+  },
+  {
+   "w": "street",
+   "pos": "danh từ",
+   "ipa": "/striːt/",
+   "vi": "đường phố",
+   "line": 15,
+   "ex": "We live on First Street.",
+   "exvi": "Chúng tôi sống ở Đường First."
+  },
+  {
+   "w": "avenue",
+   "pos": "danh từ",
+   "ipa": "/ˈævənuː/",
+   "vi": "đại lộ",
+   "line": 17,
+   "ex": "They live on Pine Avenue.",
+   "exvi": "Họ sống ở Đại lộ Pine."
+  }
+ ],
+ "004": [
+  {
+   "w": "volleyball",
+   "pos": "danh từ",
+   "ipa": "/ˈvɑːlibɔːl/",
+   "vi": "bóng chuyền",
+   "line": 2,
+   "ex": "I'm going to go play volleyball at the beach.",
+   "exvi": "Tôi định đi chơi bóng chuyền ở bãi biển."
+  },
+  {
+   "w": "stay home",
+   "pos": "cụm từ",
+   "ipa": "/steɪ hoʊm/",
+   "vi": "ở nhà",
+   "line": 6,
+   "ex": "I'm going to stay home.",
+   "exvi": "Tôi định ở nhà."
+  },
+  {
+   "w": "Why don't you...?",
+   "pos": "cụm từ",
+   "ipa": "/waɪ doʊnt juː/",
+   "vi": "Sao bạn không...? (lời rủ rê)",
+   "line": 7,
+   "ex": "Why are you going to stay home? Why don't you come with us?",
+   "exvi": "Sao bạn lại định ở nhà? Sao bạn không đi với chúng tôi?"
+  },
+  {
+   "w": "tonight",
+   "pos": "trạng từ",
+   "ipa": "/təˈnaɪt/",
+   "vi": "tối nay",
+   "line": 21,
+   "ex": "He'll play tennis tonight.",
+   "exvi": "Tối nay anh ấy sẽ chơi tennis."
+  },
+  {
+   "w": "this afternoon",
+   "pos": "cụm từ",
+   "ipa": "/ðɪs ˌæftərˈnuːn/",
+   "vi": "chiều nay",
+   "line": 25,
+   "ex": "John will run this afternoon.",
+   "exvi": "Chiều nay John sẽ chạy bộ."
+  },
+  {
+   "w": "next week",
+   "pos": "cụm từ",
+   "ipa": "/nekst wiːk/",
+   "vi": "tuần tới",
+   "line": 23,
+   "ex": "She'll swim next week.",
+   "exvi": "Tuần sau cô ấy sẽ đi bơi."
+  },
+  {
+   "w": "action movie",
+   "pos": "cụm từ",
+   "ipa": "/ˈækʃn ˈmuːvi/",
+   "vi": "phim hành động",
+   "line": 78,
+   "ex": "I like action movies.",
+   "exvi": "Tôi thích phim hành động."
+  },
+  {
+   "w": "scary movie",
+   "pos": "cụm từ",
+   "ipa": "/ˈskeri ˈmuːvi/",
+   "vi": "phim kinh dị",
+   "line": 80,
+   "ex": "She likes scary movies.",
+   "exvi": "Cô ấy thích phim kinh dị."
+  },
+  {
+   "w": "science fiction",
+   "pos": "danh từ",
+   "ipa": "/ˌsaɪəns ˈfɪkʃn/",
+   "vi": "khoa học viễn tưởng",
+   "line": 84,
+   "ex": "Jane likes science fiction movies.",
+   "exvi": "Jane thích phim khoa học viễn tưởng."
+  },
+  {
+   "w": "spicy",
+   "pos": "tính từ",
+   "ipa": "/ˈspaɪsi/",
+   "vi": "cay",
+   "line": 88,
+   "ex": "She likes spicy food.",
+   "exvi": "Cô ấy thích đồ ăn cay."
+  },
+  {
+   "w": "boiled",
+   "pos": "tính từ",
+   "ipa": "/bɔɪld/",
+   "vi": "luộc",
+   "line": 98,
+   "ex": "I like them boiled.",
+   "exvi": "Tôi thích trứng luộc."
+  },
+  {
+   "w": "travel by train",
+   "pos": "cụm từ",
+   "ipa": "/ˈtrævl baɪ treɪn/",
+   "vi": "đi du lịch bằng tàu hỏa",
+   "line": 100,
+   "ex": "They like to travel by train.",
+   "exvi": "Họ thích đi du lịch bằng tàu hỏa."
+  }
+ ],
+ "005": [
+  {
+   "w": "see a movie",
+   "pos": "cụm từ",
+   "ipa": "/siː ə ˈmuːvi/",
+   "vi": "đi xem phim",
+   "line": 2,
+   "ex": "I went to see a movie.",
+   "exvi": "Tôi đã đi xem phim."
+  },
+  {
+   "w": "exciting",
+   "pos": "tính từ",
+   "ipa": "/ɪkˈsaɪtɪŋ/",
+   "vi": "thú vị, hấp dẫn",
+   "line": 6,
+   "ex": "Yes, it was very exciting.",
+   "exvi": "Có, rất hấp dẫn."
+  },
+  {
+   "w": "yesterday",
+   "pos": "trạng từ",
+   "ipa": "/ˈjestərdeɪ/",
+   "vi": "hôm qua",
+   "line": 1,
+   "ex": "What did you do yesterday?",
+   "exvi": "Hôm qua bạn đã làm gì?"
+  },
+  {
+   "w": "family",
+   "pos": "danh từ",
+   "ipa": "/ˈfæməli/",
+   "vi": "gia đình",
+   "line": 8,
+   "ex": "I went to eat with my family.",
+   "exvi": "Tôi đã đi ăn với gia đình."
+  },
+  {
+   "w": "Was it good?",
+   "pos": "cụm từ",
+   "ipa": "/wʌz ɪt ɡʊd/",
+   "vi": "Nó có hay/ngon không?",
+   "line": 5,
+   "ex": "Was it good?",
+   "exvi": "Phim hay không?"
+  },
+  {
+   "w": "Where did you go?",
+   "pos": "cụm từ",
+   "ipa": "/wer dɪd juː ɡoʊ/",
+   "vi": "Bạn đã đi đâu?",
+   "line": 9,
+   "ex": "Where did you go?",
+   "exvi": "Bạn đã đi đâu?"
+  },
+  {
+   "w": "food",
+   "pos": "danh từ",
+   "ipa": "/fuːd/",
+   "vi": "đồ ăn",
+   "line": 11,
+   "ex": "Was the food good?",
+   "exvi": "Đồ ăn có ngon không?"
+  },
+  {
+   "w": "eat out",
+   "pos": "cụm động từ",
+   "ipa": "/iːt aʊt/",
+   "vi": "ăn ngoài",
+   "ex": "We like to eat out on Sundays.",
+   "exvi": "Chúng tôi thích ăn ngoài vào Chủ nhật."
+  },
+  {
+   "w": "restaurant",
+   "pos": "danh từ",
+   "ipa": "/ˈrestərɑːnt/",
+   "vi": "nhà hàng",
+   "ex": "This restaurant is very popular.",
+   "exvi": "Nhà hàng này rất nổi tiếng."
+  },
+  {
+   "w": "delicious",
+   "pos": "tính từ",
+   "ipa": "/dɪˈlɪʃəs/",
+   "vi": "ngon",
+   "ex": "The soup was delicious.",
+   "exvi": "Món súp rất ngon."
+  }
+ ],
+ "006": [
+  {
+   "w": "library",
+   "pos": "danh từ",
+   "ipa": "/ˈlaɪbreri/",
+   "vi": "thư viện",
+   "ex": "I go to the library every weekend.",
+   "exvi": "Tôi đến thư viện mỗi cuối tuần."
+  },
+  {
+   "w": "dinosaur",
+   "pos": "danh từ",
+   "ipa": "/ˈdaɪnəsɔːr/",
+   "vi": "khủng long",
+   "ex": "My son loves dinosaurs.",
+   "exvi": "Con trai tôi rất thích khủng long."
+  },
+  {
+   "w": "be going to",
+   "pos": "cụm từ",
+   "ipa": "/bi ˈɡoʊɪŋ tuː/",
+   "vi": "sắp, dự định (thì tương lai gần)",
+   "line": 19,
+   "ex": "What are you going to do next week?",
+   "exvi": "Tuần sau bạn định làm gì?"
+  },
+  {
+   "w": "store",
+   "pos": "danh từ",
+   "ipa": "/stɔːr/",
+   "vi": "cửa hàng",
+   "line": 28,
+   "ex": "He's going to the store.",
+   "exvi": "Anh ấy sẽ đến cửa hàng."
+  },
+  {
+   "w": "mall",
+   "pos": "danh từ",
+   "ipa": "/mɔːl/",
+   "vi": "trung tâm mua sắm",
+   "line": 34,
+   "ex": "She's going to the mall.",
+   "exvi": "Cô ấy sẽ đến trung tâm mua sắm."
+  },
+  {
+   "w": "park",
+   "pos": "danh từ",
+   "ipa": "/pɑːrk/",
+   "vi": "công viên",
+   "line": 32,
+   "ex": "He's going to the park.",
+   "exvi": "Anh ấy sẽ đến công viên."
+  },
+  {
+   "w": "restaurant",
+   "pos": "danh từ",
+   "ipa": "/ˈrestərɑːnt/",
+   "vi": "nhà hàng",
+   "line": 26,
+   "ex": "They're going to the restaurant.",
+   "exvi": "Họ sẽ đến nhà hàng."
+  },
+  {
+   "w": "this afternoon",
+   "pos": "cụm từ",
+   "ipa": "/ðɪs ˌæftərˈnuːn/",
+   "vi": "chiều nay",
+   "line": 36,
+   "ex": "I'm going to swim this afternoon.",
+   "exvi": "Chiều nay tôi sẽ đi bơi."
+  },
+  {
+   "w": "this evening",
+   "pos": "cụm từ",
+   "ipa": "/ðɪs ˈiːvnɪŋ/",
+   "vi": "tối nay",
+   "line": 38,
+   "ex": "We're going to go this evening.",
+   "exvi": "Tối nay chúng tôi sẽ đi."
+  },
+  {
+   "w": "tonight",
+   "pos": "trạng từ",
+   "ipa": "/təˈnaɪt/",
+   "vi": "tối nay",
+   "line": 42,
+   "ex": "He's going to play tennis tonight.",
+   "exvi": "Tối nay anh ấy sẽ chơi tennis."
+  },
+  {
+   "w": "next month",
+   "pos": "cụm từ",
+   "ipa": "/nekst mʌnθ/",
+   "vi": "tháng tới",
+   "line": 21,
+   "ex": "What are you going to do next month?",
+   "exvi": "Tháng sau bạn định làm gì?"
+  },
+  {
+   "w": "next year",
+   "pos": "cụm từ",
+   "ipa": "/nekst jɪr/",
+   "vi": "năm tới",
+   "line": 48,
+   "ex": "Mary's going to come next year.",
+   "exvi": "Năm sau Mary sẽ đến."
+  }
+ ],
+ "007": [
+  {
+   "w": "parents",
+   "pos": "danh từ",
+   "ipa": "/ˈperənts/",
+   "vi": "bố mẹ, cha mẹ",
+   "line": 8,
+   "ex": "Where do your parents live?",
+   "exvi": "Bố mẹ bạn sống ở đâu?"
+  },
+  {
+   "w": "used to",
+   "pos": "cụm từ",
+   "ipa": "/ˈjuːst tuː/",
+   "vi": "đã từng (nay không còn)",
+   "line": 10,
+   "ex": "Oh, I used to live in Oxford. I like it very much.",
+   "exvi": "Ồ, tôi từng sống ở Oxford. Tôi rất thích nơi đó."
+  },
+  {
+   "w": "weather",
+   "pos": "danh từ",
+   "ipa": "/ˈweðər/",
+   "vi": "thời tiết",
+   "line": 7,
+   "ex": "Yes, but I don't like the weather.",
+   "exvi": "Có, nhưng tôi không thích thời tiết."
+  },
+  {
+   "w": "be from",
+   "pos": "cụm từ",
+   "ipa": "/bi frʌm/",
+   "vi": "đến từ",
+   "line": 15,
+   "ex": "Where are you from?",
+   "exvi": "Bạn đến từ đâu?"
+  },
+  {
+   "w": "beautiful",
+   "pos": "tính từ",
+   "ipa": "/ˈbjuːtɪfl/",
+   "vi": "đẹp",
+   "line": 11,
+   "ex": "Yes, I used to live there too. It's very beautiful.",
+   "exvi": "Vâng, tôi cũng từng sống ở đó. Nơi đó rất đẹp."
+  },
+  {
+   "w": "all right",
+   "pos": "cụm từ",
+   "ipa": "/ɔːl raɪt/",
+   "vi": "ổn, tạm được",
+   "line": 5,
+   "ex": "Yes it's all right.",
+   "exvi": "Cũng được."
+  },
+  {
+   "w": "live",
+   "pos": "động từ",
+   "ipa": "/lɪv/",
+   "vi": "sống, ở",
+   "line": 0,
+   "ex": "Hello, where do you live?",
+   "exvi": "Xin chào, bạn sống ở đâu?"
+  },
+  {
+   "w": "like",
+   "pos": "động từ",
+   "ipa": "/laɪk/",
+   "vi": "thích",
+   "line": 4,
+   "ex": "Do you like it?",
+   "exvi": "Bạn có thích nơi đó không?"
+  },
+  {
+   "w": "very much",
+   "pos": "cụm từ",
+   "ipa": "/ˈveri mʌtʃ/",
+   "vi": "rất nhiều",
+   "line": 10,
+   "ex": "Oh, I used to live in Oxford. I like it very much.",
+   "exvi": "Ồ, tôi từng sống ở Oxford. Tôi rất thích nơi đó."
+  }
+ ],
+ "008": [
+  {
+   "w": "How are you today?",
+   "pos": "cụm từ",
+   "ipa": "/haʊ ɑːr juː təˈdeɪ/",
+   "vi": "Hôm nay bạn thế nào?",
+   "line": 3,
+   "ex": "How are you today?",
+   "exvi": "Hôm nay bạn khỏe không?"
+  },
+  {
+   "w": "fine",
+   "pos": "tính từ",
+   "ipa": "/faɪn/",
+   "vi": "khỏe, ổn",
+   "line": 4,
+   "ex": "I'm fine thanks.",
+   "exvi": "Tôi khỏe, cảm ơn."
+  },
+  {
+   "w": "beautiful",
+   "pos": "tính từ",
+   "ipa": "/ˈbjuːtɪfl/",
+   "vi": "đẹp",
+   "line": 11,
+   "ex": "Oh, Medford is very beautiful.",
+   "exvi": "Ồ, Medford rất đẹp."
+  },
+  {
+   "w": "cook",
+   "pos": "động từ",
+   "ipa": "/kʊk/",
+   "vi": "nấu ăn",
+   "line": 14,
+   "ex": "I can cook Thai food.",
+   "exvi": "Tôi có thể nấu món Thái."
+  },
+  {
+   "w": "speak",
+   "pos": "động từ",
+   "ipa": "/spiːk/",
+   "vi": "nói (một ngôn ngữ)",
+   "line": 19,
+   "ex": "They can speak Chinese.",
+   "exvi": "Họ có thể nói tiếng Trung."
+  },
+  {
+   "w": "play the guitar",
+   "pos": "cụm từ",
+   "ipa": "/pleɪ ðə ɡɪˈtɑːr/",
+   "vi": "chơi đàn ghi-ta",
+   "line": 18,
+   "ex": "We can play the guitar.",
+   "exvi": "Chúng tôi có thể chơi guitar."
+  },
+  {
+   "w": "jump",
+   "pos": "động từ",
+   "ipa": "/dʒʌmp/",
+   "vi": "nhảy",
+   "line": 20,
+   "ex": "I can't jump high.",
+   "exvi": "Tôi không thể nhảy cao."
+  },
+  {
+   "w": "drive",
+   "pos": "động từ",
+   "ipa": "/draɪv/",
+   "vi": "lái xe",
+   "line": 23,
+   "ex": "She can't drive.",
+   "exvi": "Cô ấy không biết lái xe."
+  },
+  {
+   "w": "write",
+   "pos": "động từ",
+   "ipa": "/raɪt/",
+   "vi": "viết",
+   "line": 17,
+   "ex": "She can write very beautifully.",
+   "exvi": "Cô ấy có thể viết rất đẹp."
+  },
+  {
+   "w": "use a computer",
+   "pos": "cụm từ",
+   "ipa": "/juːz ə kəmˈpjuːtər/",
+   "vi": "dùng máy tính",
+   "line": 34,
+   "ex": "Can John use a computer?",
+   "exvi": "John có biết dùng máy tính không?"
+  },
+  {
+   "w": "play tennis",
+   "pos": "cụm từ",
+   "ipa": "/pleɪ ˈtenɪs/",
+   "vi": "chơi quần vợt",
+   "line": 16,
+   "ex": "He can play tennis.",
+   "exvi": "Anh ấy có thể chơi tennis."
+  }
+ ],
+ "010": [
+  {
+   "w": "weather",
+   "pos": "danh từ",
+   "ipa": "/ˈweðər/",
+   "vi": "thời tiết",
+   "line": 4,
+   "ex": "How's the weather today?",
+   "exvi": "Hôm nay thời tiết thế nào?"
+  },
+  {
+   "w": "rainy",
+   "pos": "tính từ",
+   "ipa": "/ˈreɪni/",
+   "vi": "có mưa",
+   "line": 5,
+   "ex": "It's rainy.",
+   "exvi": "Trời mưa."
+  },
+  {
+   "w": "sunny",
+   "pos": "tính từ",
+   "ipa": "/ˈsʌni/",
+   "vi": "có nắng",
+   "line": 7,
+   "ex": "It was sunny.",
+   "exvi": "Trời nắng."
+  },
+  {
+   "w": "hot",
+   "pos": "tính từ",
+   "ipa": "/hɑːt/",
+   "vi": "nóng",
+   "line": 9,
+   "ex": "It'll be hot.",
+   "exvi": "Trời sẽ nóng."
+  },
+  {
+   "w": "snowy",
+   "pos": "tính từ",
+   "ipa": "/ˈsnoʊi/",
+   "vi": "có tuyết",
+   "line": 11,
+   "ex": "It's going to be snowy.",
+   "exvi": "Trời sắp có tuyết."
+  },
+  {
+   "w": "cold",
+   "pos": "tính từ",
+   "ipa": "/koʊld/",
+   "vi": "lạnh",
+   "line": 12,
+   "ex": "Is it cold today?",
+   "exvi": "Hôm nay trời có lạnh không?"
+  },
+  {
+   "w": "warm",
+   "pos": "tính từ",
+   "ipa": "/wɔːrm/",
+   "vi": "ấm",
+   "line": 14,
+   "ex": "Was it warm yesterday?",
+   "exvi": "Hôm qua trời có ấm không?"
+  },
+  {
+   "w": "chilly",
+   "pos": "tính từ",
+   "ipa": "/ˈtʃɪli/",
+   "vi": "se lạnh",
+   "line": 15,
+   "ex": "No, it wasn't. It was chilly.",
+   "exvi": "Không, không ấm. Trời se lạnh."
+  },
+  {
+   "w": "cloudy",
+   "pos": "tính từ",
+   "ipa": "/ˈklaʊdi/",
+   "vi": "nhiều mây",
+   "line": 16,
+   "ex": "Will it be cloudy tomorrow?",
+   "exvi": "Ngày mai trời có nhiều mây không?"
+  },
+  {
+   "w": "windy",
+   "pos": "tính từ",
+   "ipa": "/ˈwɪndi/",
+   "vi": "có gió",
+   "line": 18,
+   "ex": "Is it going to be windy tomorrow?",
+   "exvi": "Ngày mai trời có gió không?"
+  },
+  {
+   "w": "used to",
+   "pos": "cụm từ",
+   "ipa": "/ˈjuːst tuː/",
+   "vi": "đã từng",
+   "ex": "I used to live in Chicago.",
+   "exvi": "Tôi từng sống ở Chicago."
+  },
+  {
+   "w": "famous",
+   "pos": "tính từ",
+   "ipa": "/ˈfeɪməs/",
+   "vi": "nổi tiếng",
+   "ex": "He used to be rich and famous.",
+   "exvi": "Anh ấy từng giàu có và nổi tiếng."
+  }
+ ],
+ "011": [
+  {
+   "w": "apple",
+   "pos": "danh từ",
+   "ipa": "/ˈæpl/",
+   "vi": "quả táo",
+   "line": 4,
+   "ex": "I want an apple.",
+   "exvi": "Tôi muốn một quả táo."
+  },
+  {
+   "w": "medicine",
+   "pos": "danh từ",
+   "ipa": "/ˈmedsn/",
+   "vi": "thuốc",
+   "line": 5,
+   "ex": "You want some medicine.",
+   "exvi": "Bạn muốn một ít thuốc."
+  },
+  {
+   "w": "money",
+   "pos": "danh từ",
+   "ipa": "/ˈmʌni/",
+   "vi": "tiền",
+   "line": 6,
+   "ex": "They want some money.",
+   "exvi": "Họ muốn một ít tiền."
+  },
+  {
+   "w": "pencil",
+   "pos": "danh từ",
+   "ipa": "/ˈpensl/",
+   "vi": "bút chì",
+   "line": 7,
+   "ex": "He wants a pencil.",
+   "exvi": "Anh ấy muốn một cây bút chì."
+  },
+  {
+   "w": "want to",
+   "pos": "cụm từ",
+   "ipa": "/wɑːnt tuː/",
+   "vi": "muốn (làm gì)",
+   "line": 18,
+   "ex": "I want to eat.",
+   "exvi": "Tôi muốn ăn."
+  },
+  {
+   "w": "study",
+   "pos": "động từ",
+   "ipa": "/ˈstʌdi/",
+   "vi": "học",
+   "line": 20,
+   "ex": "We want to study.",
+   "exvi": "Chúng tôi muốn học."
+  },
+  {
+   "w": "stay home",
+   "pos": "cụm từ",
+   "ipa": "/steɪ hoʊm/",
+   "vi": "ở nhà",
+   "line": 21,
+   "ex": "They want to stay home.",
+   "exvi": "Họ muốn ở nhà."
+  },
+  {
+   "w": "go out",
+   "pos": "cụm động từ",
+   "ipa": "/ɡoʊ aʊt/",
+   "vi": "ra ngoài, đi chơi",
+   "line": 28,
+   "ex": "Do they want to go out?",
+   "exvi": "Họ có muốn ra ngoài chơi không?"
+  },
+  {
+   "w": "sleep",
+   "pos": "động từ",
+   "ipa": "/sliːp/",
+   "vi": "ngủ",
+   "line": 30,
+   "ex": "Does she want to sleep?",
+   "exvi": "Cô ấy có muốn ngủ không?"
+  },
+  {
+   "w": "swim",
+   "pos": "động từ",
+   "ipa": "/swɪm/",
+   "vi": "bơi",
+   "line": 22,
+   "ex": "He wants to swim.",
+   "exvi": "Anh ấy muốn đi bơi."
+  },
+  {
+   "w": "rainy",
+   "pos": "tính từ",
+   "ipa": "/ˈreɪni/",
+   "vi": "có mưa",
+   "line": 3,
+   "ex": "It will be rainy.",
+   "exvi": "Trời sẽ mưa."
+  },
+  {
+   "w": "pleasant",
+   "pos": "tính từ",
+   "ipa": "/ˈpleznt/",
+   "vi": "dễ chịu",
+   "ex": "It was a pleasant day.",
+   "exvi": "Đó là một ngày dễ chịu."
+  }
+ ],
+ "012": [
+  {
+   "w": "be free",
+   "pos": "cụm từ",
+   "ipa": "/bi friː/",
+   "vi": "rảnh rỗi",
+   "line": 9,
+   "ex": "Hey, are you free today?",
+   "exvi": "Này, hôm nay bạn rảnh không?"
+  },
+  {
+   "w": "rise and shine",
+   "pos": "cụm từ",
+   "ipa": "/raɪz ənd ʃaɪn/",
+   "vi": "dậy đi nào (thức dậy đầy năng lượng)",
+   "line": 5,
+   "ex": "It's 8 a.m. Time to rise and shine.",
+   "exvi": "Tám giờ sáng. Đến lúc dậy rồi."
+  },
+  {
+   "w": "be late for work",
+   "pos": "cụm từ",
+   "ipa": "/bi leɪt fɔːr wɜːrk/",
+   "vi": "đi làm trễ",
+   "line": 6,
+   "ex": "8 a.m.? Huh? Oh no, I'll be late for work.",
+   "exvi": "Tám giờ sáng á? Hả? Ôi không, tôi sẽ đi làm trễ mất."
+  },
+  {
+   "w": "Would you like to...?",
+   "pos": "cụm từ",
+   "ipa": "/wʊd juː laɪk tuː/",
+   "vi": "Bạn có muốn... không?",
+   "line": 11,
+   "ex": "Would you like to do something together today?",
+   "exvi": "Hôm nay bạn có muốn cùng làm gì đó không?"
+  },
+  {
+   "w": "That sounds good.",
+   "pos": "cụm từ",
+   "ipa": "/ðæt saʊndz ɡʊd/",
+   "vi": "Nghe hay đấy.",
+   "line": 12,
+   "ex": "That sounds good. What do you want to do?",
+   "exvi": "Nghe hay đấy. Bạn muốn làm gì?"
+  },
+  {
+   "w": "I don't know either.",
+   "pos": "cụm từ",
+   "ipa": "/aɪ doʊnt noʊ ˈiːðər/",
+   "vi": "Tôi cũng không biết.",
+   "line": 14,
+   "ex": "Well, I don't know either. Why don't you come to my house and we'll think of something.",
+   "exvi": "Ừm, tôi cũng không biết. Sao bạn không đến nhà tôi rồi chúng ta nghĩ xem làm gì?"
+  },
+  {
+   "w": "Why don't you...?",
+   "pos": "cụm từ",
+   "ipa": "/waɪ doʊnt juː/",
+   "vi": "Sao bạn không...? (rủ rê)",
+   "line": 24,
+   "ex": "Why don't you come to my house and we'll think of something.",
+   "exvi": "Sao bạn không đến nhà tôi rồi chúng ta nghĩ xem làm gì?"
+  },
+  {
+   "w": "think of something",
+   "pos": "cụm từ",
+   "ipa": "/θɪŋk əv ˈsʌmθɪŋ/",
+   "vi": "nghĩ ra điều gì đó",
+   "line": 24,
+   "ex": "Why don't you come to my house and we'll think of something.",
+   "exvi": "Sao bạn không đến nhà tôi rồi chúng ta nghĩ xem làm gì?"
+  },
+  {
+   "w": "See you later.",
+   "pos": "cụm từ",
+   "ipa": "/siː juː ˈleɪtər/",
+   "vi": "Hẹn gặp lại.",
+   "line": 16,
+   "ex": "Okay. See you later.",
+   "exvi": "Được. Gặp lại sau nhé."
+  },
+  {
+   "w": "together",
+   "pos": "trạng từ",
+   "ipa": "/təˈɡeðər/",
+   "vi": "cùng nhau",
+   "line": 21,
+   "ex": "Would you like to do something together today?",
+   "exvi": "Hôm nay bạn có muốn cùng làm gì đó không?"
+  },
+  {
+   "w": "sleep",
+   "pos": "động từ",
+   "ipa": "/sliːp/",
+   "vi": "ngủ",
+   "line": 4,
+   "ex": "Bob, I'm sleeping. What time is it?",
+   "exvi": "Bob à, tôi đang ngủ. Mấy giờ rồi?"
+  },
+  {
+   "w": "in about an hour",
+   "pos": "cụm từ",
+   "ipa": "/ɪn əˈbaʊt ən aʊr/",
+   "vi": "trong khoảng một tiếng nữa",
+   "line": 25,
+   "ex": "Okay, I'll be there in about an hour.",
+   "exvi": "Được, khoảng một tiếng nữa tôi sẽ tới."
+  }
+ ],
+ "013": [
+  {
+   "w": "Come on in.",
+   "pos": "cụm từ",
+   "ipa": "/kʌm ɑːn ɪn/",
+   "vi": "Vào đi.",
+   "line": 3,
+   "ex": "Hey, Bob. Come on in. I've been waiting for you.",
+   "exvi": "Chào Bob. Vào đi. Tôi đã đợi bạn nãy giờ."
+  },
+  {
+   "w": "wait for",
+   "pos": "cụm động từ",
+   "ipa": "/weɪt fɔːr/",
+   "vi": "chờ đợi",
+   "line": 3,
+   "ex": "Hey, Bob. Come on in. I've been waiting for you.",
+   "exvi": "Chào Bob. Vào đi. Tôi đã đợi bạn nãy giờ."
+  },
+  {
+   "w": "sleepy",
+   "pos": "tính từ",
+   "ipa": "/ˈsliːpi/",
+   "vi": "buồn ngủ",
+   "line": 7,
+   "ex": "I'm still a little bit sleepy. I haven't had my coffee yet.",
+   "exvi": "Tôi vẫn còn hơi buồn ngủ. Tôi chưa uống cà phê."
+  },
+  {
+   "w": "be out of",
+   "pos": "cụm từ",
+   "ipa": "/bi aʊt əv/",
+   "vi": "hết (không còn)",
+   "line": 11,
+   "ex": "No. I'm out of orange juice. Would you like some grape juice?",
+   "exvi": "Không. Tôi hết nước cam rồi. Bạn có muốn nước nho không?"
+  },
+  {
+   "w": "fresh squeezed juice",
+   "pos": "cụm từ",
+   "ipa": "/freʃ skwiːzd dʒuːs/",
+   "vi": "nước ép tươi",
+   "line": 10,
+   "ex": "Do you have any fresh squeezed orange juice?",
+   "exvi": "Bạn có nước cam vắt tươi không?"
+  },
+  {
+   "w": "grape juice",
+   "pos": "danh từ",
+   "ipa": "/ɡreɪp dʒuːs/",
+   "vi": "nước nho",
+   "line": 12,
+   "ex": "Grape juice. That would be great.",
+   "exvi": "Nước nho. Tuyệt quá."
+  },
+  {
+   "w": "That's too bad.",
+   "pos": "cụm từ",
+   "ipa": "/ðæts tuː bæd/",
+   "vi": "Tiếc quá.",
+   "line": 14,
+   "ex": "That's too bad.",
+   "exvi": "Tiếc thật."
+  },
+  {
+   "w": "hungry",
+   "pos": "tính từ",
+   "ipa": "/ˈhʌŋɡri/",
+   "vi": "đói",
+   "line": 18,
+   "ex": "Yes, I am. Let's go out and get something to eat.",
+   "exvi": "Có. Chúng ta ra ngoài ăn gì đó đi."
+  },
+  {
+   "w": "breakfast",
+   "pos": "danh từ",
+   "ipa": "/ˈbrekfəst/",
+   "vi": "bữa sáng",
+   "line": 15,
+   "ex": "Have you had breakfast yet?",
+   "exvi": "Bạn đã ăn sáng chưa?"
+  },
+  {
+   "w": "aunt",
+   "pos": "danh từ",
+   "ipa": "/ænt/",
+   "vi": "dì, cô, bác gái",
+   "line": 19,
+   "ex": "Okay. That sounds good. My aunt has a breakfast shop near here.",
+   "exvi": "Được. Nghe hay đấy. Dì tôi có một quán bữa sáng gần đây."
+  },
+  {
+   "w": "near",
+   "pos": "cụm từ",
+   "ipa": "/nɪr/",
+   "vi": "gần",
+   "line": 19,
+   "ex": "Okay. That sounds good. My aunt has a breakfast shop near here.",
+   "exvi": "Được. Nghe hay đấy. Dì tôi có một quán bữa sáng gần đây."
+  },
+  {
+   "w": "I understand.",
+   "pos": "cụm từ",
+   "ipa": "/aɪ ˌʌndərˈstænd/",
+   "vi": "Tôi hiểu.",
+   "line": 8,
+   "ex": "I understand.",
+   "exvi": "Tôi hiểu."
+  }
+ ],
+ "014": [
+  {
+   "w": "smile",
+   "pos": "danh từ",
+   "ipa": "/smaɪl/",
+   "vi": "nụ cười",
+   "line": 3,
+   "ex": "You have a beautiful smile.",
+   "exvi": "Bạn có nụ cười thật đẹp."
+  },
+  {
+   "w": "handsome",
+   "pos": "tính từ",
+   "ipa": "/ˈhænsəm/",
+   "vi": "đẹp trai",
+   "line": 4,
+   "ex": "Thank you. You're not that handsome, but you look okay.",
+   "exvi": "Cảm ơn. Bạn không đẹp trai lắm, nhưng trông cũng được."
+  },
+  {
+   "w": "Nice to meet you.",
+   "pos": "cụm từ",
+   "ipa": "/naɪs tuː miːt juː/",
+   "vi": "Rất vui được gặp bạn.",
+   "line": 17,
+   "ex": "Hi. Nice to meet you, Juanita.",
+   "exvi": "Chào. Rất vui được gặp bạn, Juanita."
+  },
+  {
+   "w": "menu",
+   "pos": "danh từ",
+   "ipa": "/ˈmenjuː/",
+   "vi": "thực đơn",
+   "line": 7,
+   "ex": "Here's some menus. Thank you.",
+   "exvi": "Đây là thực đơn. Cảm ơn bạn."
+  },
+  {
+   "w": "Can I get you anything to drink?",
+   "pos": "cụm từ",
+   "ipa": "/kæn aɪ ɡet juː ˈeniθɪŋ tuː drɪŋk/",
+   "vi": "Bạn muốn uống gì không ạ?",
+   "line": 8,
+   "ex": "Can I get you anything to drink?",
+   "exvi": "Bạn muốn uống gì không?"
+  },
+  {
+   "w": "I'll have...",
+   "pos": "cụm từ",
+   "ipa": "/aɪl hæv/",
+   "vi": "Tôi sẽ dùng... (khi gọi món)",
+   "line": 9,
+   "ex": "I'll have coffee please.",
+   "exvi": "Tôi muốn một ly cà phê."
+  },
+  {
+   "w": "sugar",
+   "pos": "danh từ",
+   "ipa": "/ˈʃʊɡər/",
+   "vi": "đường",
+   "line": 10,
+   "ex": "Okay, would you like sugar and milk?",
+   "exvi": "Được, bạn có muốn thêm đường và sữa không?"
+  },
+  {
+   "w": "milk",
+   "pos": "danh từ",
+   "ipa": "/mɪlk/",
+   "vi": "sữa",
+   "line": 10,
+   "ex": "Okay, would you like sugar and milk?",
+   "exvi": "Được, bạn có muốn thêm đường và sữa không?"
+  },
+  {
+   "w": "black coffee",
+   "pos": "danh từ",
+   "ipa": "/blæk ˈkɔːfi/",
+   "vi": "cà phê đen",
+   "line": 11,
+   "ex": "I like my coffee black.",
+   "exvi": "Tôi thích uống cà phê đen."
+  },
+  {
+   "w": "I'll be right back.",
+   "pos": "cụm từ",
+   "ipa": "/aɪl bi raɪt bæk/",
+   "vi": "Tôi quay lại ngay.",
+   "line": 14,
+   "ex": "We don't have any orange juice. I'll be right back.",
+   "exvi": "Chúng tôi không có nước cam. Tôi sẽ quay lại ngay."
+  },
+  {
+   "w": "go to school together",
+   "pos": "cụm từ",
+   "ipa": "/ɡoʊ tuː skuːl təˈɡeðər/",
+   "vi": "học cùng trường",
+   "line": 16,
+   "ex": "This is Bob. We went to school together.",
+   "exvi": "Đây là Bob. Chúng tôi học cùng trường."
+  },
+  {
+   "w": "look okay",
+   "pos": "cụm từ",
+   "ipa": "/lʊk oʊˈkeɪ/",
+   "vi": "trông cũng được",
+   "line": 4,
+   "ex": "Thank you. You're not that handsome, but you look okay.",
+   "exvi": "Cảm ơn. Bạn không đẹp trai lắm, nhưng trông cũng được."
+  }
+ ],
+ "015": [
+  {
+   "w": "recommend",
+   "pos": "động từ",
+   "ipa": "/ˌrekəˈmend/",
+   "vi": "gợi ý, giới thiệu",
+   "line": 5,
+   "ex": "Anyway, what do you recommend for breakfast?",
+   "exvi": "Dù sao thì, bạn gợi ý món gì cho bữa sáng?"
+  },
+  {
+   "w": "recommendation",
+   "pos": "danh từ",
+   "ipa": "/ˌrekəmenˈdeɪʃn/",
+   "vi": "lời gợi ý",
+   "line": 14,
+   "ex": "Yes, I do. And thank you for your recommendations.",
+   "exvi": "Rồi. Và cảm ơn bạn đã gợi ý."
+  },
+  {
+   "w": "large",
+   "pos": "tính từ",
+   "ipa": "/lɑːrdʒ/",
+   "vi": "lớn",
+   "line": 2,
+   "ex": "I like a large breakfast.",
+   "exvi": "Tôi thích bữa sáng thịnh soạn."
+  },
+  {
+   "w": "sleepy",
+   "pos": "tính từ",
+   "ipa": "/ˈsliːpi/",
+   "vi": "buồn ngủ",
+   "line": 4,
+   "ex": "Large lunch makes me sleepy.",
+   "exvi": "Bữa trưa thịnh soạn làm tôi buồn ngủ."
+  },
+  {
+   "w": "muffin",
+   "pos": "danh từ",
+   "ipa": "/ˈmʌfɪn/",
+   "vi": "bánh muffin",
+   "line": 11,
+   "ex": "You could have a cup of coffee and a blueberry muffin.",
+   "exvi": "Bạn có thể uống một tách cà phê và ăn một chiếc bánh muffin việt quất."
+  },
+  {
+   "w": "You're welcome.",
+   "pos": "cụm từ",
+   "ipa": "/jʊr ˈwelkəm/",
+   "vi": "Không có gì.",
+   "line": 15,
+   "ex": "You're welcome. So, what will you get?",
+   "exvi": "Không có gì. Vậy bạn sẽ gọi món gì?"
+  },
+  {
+   "w": "hamburger",
+   "pos": "danh từ",
+   "ipa": "/ˈhæmbɜːrɡər/",
+   "vi": "bánh hăm-bơ-gơ",
+   "line": 16,
+   "ex": "a hamburger, a hamburger, yes, and ice cream.",
+   "exvi": "Một cái hamburger, một cái hamburger, đúng vậy, và kem."
+  },
+  {
+   "w": "ice cream",
+   "pos": "danh từ",
+   "ipa": "/ˈaɪs kriːm/",
+   "vi": "kem",
+   "line": 16,
+   "ex": "a hamburger, a hamburger, yes, and ice cream.",
+   "exvi": "Một cái hamburger, một cái hamburger, đúng vậy, và kem."
+  },
+  {
+   "w": "scrambled eggs",
+   "pos": "danh từ",
+   "ipa": "/ˈskræmbld eɡz/",
+   "vi": "trứng bác",
+   "ex": "I'd like scrambled eggs with toast.",
+   "exvi": "Tôi muốn trứng bác với bánh mì nướng."
+  },
+  {
+   "w": "omelet",
+   "pos": "danh từ",
+   "ipa": "/ˈɑːmlət/",
+   "vi": "trứng ốp-lết (trứng chiên cuộn)",
+   "ex": "She made a cheese omelet.",
+   "exvi": "Cô ấy làm món trứng ốp-lết phô mai."
+  },
+  {
+   "w": "pancake",
+   "pos": "danh từ",
+   "ipa": "/ˈpænkeɪk/",
+   "vi": "bánh kếp",
+   "ex": "I had pancakes for breakfast.",
+   "exvi": "Tôi ăn bánh kếp cho bữa sáng."
+  },
+  {
+   "w": "vitamin",
+   "pos": "danh từ",
+   "ipa": "/ˈvaɪtəmɪn/",
+   "vi": "vi-ta-min",
+   "ex": "Fruit has many vitamins.",
+   "exvi": "Trái cây có nhiều vi-ta-min."
+  }
+ ],
+ "016": [
+  {
+   "w": "order",
+   "pos": "động từ",
+   "ipa": "/ˈɔːrdər/",
+   "vi": "gọi món",
+   "line": 4,
+   "ex": "Thank you. You guys ready to order?",
+   "exvi": "Cảm ơn. Các bạn sẵn sàng gọi món chưa?"
+  },
+  {
+   "w": "omelet",
+   "pos": "danh từ",
+   "ipa": "/ˈɑːmlət/",
+   "vi": "trứng ốp-lết",
+   "line": 6,
+   "ex": "Um, I usually like to have an omelet.",
+   "exvi": "Ừm, tôi thường thích ăn trứng cuộn."
+  },
+  {
+   "w": "pancake",
+   "pos": "danh từ",
+   "ipa": "/ˈpænkeɪk/",
+   "vi": "bánh kếp",
+   "line": 9,
+   "ex": "Do you have pancakes?",
+   "exvi": "Bạn có bánh kếp không?"
+  },
+  {
+   "w": "bacon",
+   "pos": "danh từ",
+   "ipa": "/ˈbeɪkən/",
+   "vi": "thịt xông khói",
+   "line": 11,
+   "ex": "Three please. And bacon.",
+   "exvi": "Ba cái, làm ơn. Và thịt xông khói."
+  },
+  {
+   "w": "toast",
+   "pos": "danh từ",
+   "ipa": "/toʊst/",
+   "vi": "bánh mì nướng",
+   "line": 14,
+   "ex": "Toast sounds good. Yes. Three pieces of toast.",
+   "exvi": "Bánh mì nướng nghe hay đấy. Vâng. Ba lát bánh mì nướng."
+  },
+  {
+   "w": "fruit salad",
+   "pos": "danh từ",
+   "ipa": "/fruːt ˈsæləd/",
+   "vi": "salad trái cây",
+   "line": 17,
+   "ex": "Today we have fruit salad.",
+   "exvi": "Hôm nay chúng tôi có salad trái cây."
+  },
+  {
+   "w": "Would you like anything else?",
+   "pos": "cụm từ",
+   "ipa": "/wʊd juː laɪk ˈeniθɪŋ els/",
+   "vi": "Bạn dùng thêm gì nữa không?",
+   "line": 15,
+   "ex": "Would you like anything else?",
+   "exvi": "Bạn có muốn gọi thêm gì nữa không?"
+  },
+  {
+   "w": "usually",
+   "pos": "trạng từ",
+   "ipa": "/ˈjuːʒuəli/",
+   "vi": "thường",
+   "line": 6,
+   "ex": "Um, I usually like to have an omelet.",
+   "exvi": "Ừm, tôi thường thích ăn trứng cuộn."
+  },
+  {
+   "w": "crazy",
+   "pos": "tính từ",
+   "ipa": "/ˈkreɪzi/",
+   "vi": "điên, khùng",
+   "line": 24,
+   "ex": "Are you crazy?",
+   "exvi": "Bạn điên à?"
+  },
+  {
+   "w": "Excuse me?",
+   "pos": "cụm từ",
+   "ipa": "/ɪkˈskjuːz miː/",
+   "vi": "Xin lỗi, bạn nói gì ạ?",
+   "line": 21,
+   "ex": "Excuse me?",
+   "exvi": "Xin lỗi, bạn nói gì cơ?"
+  },
+  {
+   "w": "vanilla",
+   "pos": "danh từ",
+   "ipa": "/vəˈnɪlə/",
+   "vi": "vani",
+   "line": 28,
+   "ex": "Let's see. We have chocolate, vanilla, and strawberry.",
+   "exvi": "Để xem nào. Chúng tôi có sô-cô-la, vani và dâu."
+  },
+  {
+   "w": "What kind of...?",
+   "pos": "cụm từ",
+   "ipa": "/wʌt kaɪnd əv/",
+   "vi": "Loại... nào?",
+   "line": 26,
+   "ex": "Okay. One hamburger. What kind of ice cream do you want?",
+   "exvi": "Được. Một hamburger. Bạn muốn loại kem nào?"
+  }
+ ]
+}

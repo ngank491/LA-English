@@ -1,0 +1,521 @@
+### 017
+0	Unit 8. How's your car?
+1	Hey, Al. Is your car?
+2	No. I took it to the repair shop.
+3	Oh, did you have an accident?
+4	No. I left it with a mechanic for a tune-up.
+5	When will it be ready?
+6	The mechanic said it will be ready on Monday.
+7	That's such a long time.
+8	Yeah, it is a long time.
+9	Are you planning on going on a trip?
+10	No, I just take it to the mechanics every 3,000 km or so.
+11	Why do you do that?
+12	It's very old. It needs a lot of care.
+13	How old is your car?
+14	It's a 1975 model.
+15	Ha! That's not so old. My grandmother was born in 1912.
+16	Well, I guess compared to your grandmother, my car isn't that old.
+17	Hey, wait a minute. How are we going to get to the movie?
+18	Well, we can walk or go by train. Up to you.
+19	Are you crazy? Walk? The shopping mall is much too far.
+20	In that case, we'll go by train.
+21	Hey, Al. Where's your car?
+22	I took it to the repair shop.
+23	Did you have an accident?
+24	No, I left it with a mechanic for a tune-up.
+25	And when will it be ready?
+26	How old is your car?
+### 018
+0	Unit 7, meeting a friend.
+1	Bob, isn't that Michelle?
+2	Michelle who?
+3	Michelle LaVette. We all went to school together.
+4	Here she comes.
+5	Hi. Hey, Michelle.
+6	Hi.
+7	Hi. Um, how can I help you?
+8	It's me, Al! We went to school together!
+9	Right, Al, right, and...
+10	Oh, my God! Paul Breeder!
+11	Stop! I haven't seen you in years! How are you?
+12	I'm fine. Did you?
+13	I've missed you so much! Wow!
+14	Thank you.
+15	I thought I'd never see you again!
+16	It's some surprise.
+17	Oh, you bet! How's life? Are you married?
+18	No, I'm not married yet.
+19	So you're single then?
+20	Free and single. How about you? Are you working?
+21	Yeah, I have a shop at the mall.
+22	Really? What do you sell?
+23	Well, it's a mobile phone shop, so I sell mobile phones and accessories at the mall.
+24	Hey, Bob and I are going to go see a movie at the mall today.
+25	Interesting. Anyways...
+26	And Bob is going to buy a phone today.
+27	Really? Well, then you can come to my shop.
+28	What's your shop called?
+29	It's called Ring Me.
+30	I know that shop. Where is it?
+31	It's on the third floor at the mall.
+32	Okay.
+33	Well, I'm sorry, but I have to go now.
+34	I hope to see you later, Bobby.
+35	Bye.
+36	See you, too. Bye.
+37	Bye.
+38	Hi Bob isn't that Michelle it's me Al we went to school together
+39	Bob I haven't seen you in years how are you are you married no I'm not married yet
+40	How about you? Are you working?
+41	I have a shot at the mall.
+### 019
+0	Unit 6. Check, please.
+1	That was a good breakfast.
+2	Yes, it was. Are you full?
+3	I'm very full.
+4	You ate a lot.
+5	I was so hungry, I could have eaten a horse.
+6	Good thing we didn't go to the race track.
+7	Ha ha ha.
+8	Ah, that reminds me. What are we doing today?
+9	Let's go see a movie.
+10	Let's pay the bill first.
+11	Then we'll go see a movie.
+12	Okay. We'll see a movie.
+13	Juanita, check please.
+14	Okay, just a moment.
+15	Would you guys like to be together or separate?
+16	Oh, my God. I forgot my money.
+17	Oh, that's okay. I have enough. Together, please.
+18	Okay. The total for your breakfast is $10.30.
+19	My aunt usually gives me a 50% discount.
+20	Oh, I'm sorry. I forgot. That'll be $5.15.
+21	Okay. Here's $7. You can keep the change.
+22	Really? Keep the change?
+23	Yes, it's a tip for you.
+24	Thank you, Al.
+25	Yeah, thanks, Al. I'll pay you back when we get to an ATM.
+26	Don't worry, it's just breakfast.
+27	I'll get lunch.
+28	Are you sure? I eat a lot.
+29	I forgot about that.
+30	That was a good breakfast.
+31	Yes, it was. Are you full?
+32	What are we doing today?
+33	Let's go see a movie.
+34	Let's pay the bill first.
+35	Juanita, check please.
+36	The total for your breakfast is $10.30.
+37	My aunt usually gives me a 50% discount.
+38	I'll pay you back when we get to an ATM.
+### 020
+0	5-11. Buying a phone.
+1	Hey, Michelle.
+2	Hi, Al. Hi, Bob.
+3	Hi. Nice to see you again.
+4	Nice to see you, too.
+5	Hey, Al. Are those new shoes?
+6	Why, yes, they are. Thank you for noticing.
+7	Hmm, Al got a new pair of shoes and I'm going to get a new mobile phone today.
+8	Well, you've come to the right place. Have you ever had a mobile phone before?
+9	No, this will be my first phone.
+10	Don't worry, it's easy. May I ask, why do you want a phone?
+11	Oh, because Al won't let me borrow his anymore.
+12	That's a good reason. Why else?
+13	Well, everybody else seems to have a mobile phone. Maybe I should have one too.
+14	That's another good reason. So what features would you like?
+15	A loud ringtone like...
+16	Take it easy.
+17	And it should vibrate.
+18	I recommend this one.
+19	This one?
+20	Great, thanks. I'll take it.
+21	Hey Al, do you like my new phone?
+22	Al, is something wrong?
+23	Hi, nice to see you again.
+24	Well, you've come to the right place.
+25	Have you ever had a mobile phone before?
+26	May I ask, why do you want a phone?
+27	What features would you like?
+28	I recommend this one.
+29	Hey Al, do you like my new phone?
+30	Al, is something wrong?
+31	Well...
+### 021
+0	Unit 10. A pair of shoes.
+1	Hi. Those shoes are lovely. Can I see them?
+2	Which ones do you like?
+3	That back pair looks really cool.
+4	The black ones.
+5	The black ones. They're quite lovely.
+6	imported from Italy I've been to Italy how much are they these shoes are $80
+7	$80 that's so expensive not so expensive only $40 for one shoe do you have another
+8	Another pair of black shoes?
+9	This pair, only twenty dollars.
+10	Why are these shoes so much cheaper?
+11	Because they're made here.
+12	Made here.
+13	What about the quality?
+14	The quality is very good.
+15	These shoes will last a long time.
+16	How about fifteen dollars for the pair?
+17	Oh, I'm sorry. Not enough. Eighteen.
+18	I'll give you sixteen.
+19	Okay. For you, special price. Sixteen dollars.
+20	Would you like a bag?
+21	No, that's okay.
+22	Thanks anyway. I'll wear them.
+23	Thank you.
+24	Oh, those shoes are lovely.
+25	Can I see them?
+26	Which ones do you like?
+27	How much are they?
+28	Do you have another pair of black shoes?
+29	Why are these shoes so much cheaper?
+30	The quality is very good.
+31	These shoes will last a long time.
+### 022
+0	It's nice. About the train.
+1	So, Bob, do you take the train often?
+2	Yes, Al. Almost every day.
+3	Almost every day? It's a lot.
+4	Well, I enjoy the train. It's very convenient.
+5	I see.
+6	And it's the fastest way to travel across town.
+7	Now, are there many people on the train during the rush hour?
+8	Well, there are many people in the morning before work,
+9	and there are many people in the evening afterward.
+10	What about other times?
+11	At other times, no, not so many people.
+12	And there's never a traffic jam?
+13	On the train? There's never any traffic jam.
+14	That's good. That's the fastest way to travel.
+15	Yeah, you know, I think it's faster than driving a car.
+16	And the train is not very expensive.
+17	Hey, Bob, look at that sign.
+18	The university? Uh-oh.
+19	We're waiting for the wrong train.
+20	We're on the wrong platform, teacher?
+21	Yes, we're on the wrong platform.
+22	So now, what do we do?
+23	Well, we can take a taxi. Taxis are good.
+24	Yes. Taxis are good.
+25	Let's take a taxi.
+26	And we won't waste our time waiting for the wrong train.
+27	Do you take the train often?
+28	Yes, Al. Almost every day.
+29	Are there many people on the train during the rush hour?
+30	And the train is not very expensive.
+31	Hey, Bob.
+32	Wow, look at that sign.
+33	So now, what do we do?
+### 023
+0	Unit 12, directions to the toilet.
+1	Al, is something wrong?
+2	No, I'm okay. Do you have a toilet here?
+3	Oh no, I'm so sorry. There is no toilet in this shop.
+4	Okay, where is a toilet?
+5	There is a public toilet close to here.
+6	Where? Where is it?
+7	Oh, it's really hard to find if you don't know where it is.
+8	Hurry, please!
+9	Okay, okay. Go out the door and take a left.
+10	Okay, okay. Out the door, left, and then?
+11	And then walk 15 meters until you see a pet fish shop.
+12	Okay, okay. Pet shop and then?
+13	And then you'll see a staircase there. Go down the stairs.
+14	Okay, okay. Up the stairs and then?
+15	No, no, no, not up the stairs, down the stairs.
+16	I'll carry them down the stairs.
+17	And then?
+18	And then you'll see a waterfall.
+19	And then?
+20	And then take a right.
+21	OK, OK, right at the waterfall.
+22	And then?
+23	And the toilet is there.
+24	Thank you, thank you.
+25	So out the door, is it right or left?
+26	Maybe I should draw you a map.
+27	Never mind.
+28	I'll find the toilet myself.
+29	Hey, good luck. Call me if you get lost.
+30	Do you have a toilet here?
+31	Well, there is a public toilet close to here.
+32	Go out the door and take a left.
+33	And then walk 15 meters until you see a pet fish shop.
+34	Right at the waterfall. And then?
+35	Maybe I should draw you a map.
+36	Never mind! I'll find the toilet myself.
+### 024
+0	Spin 13. Make an appointment for later.
+1	That was not easy, but I finally found the toilet.
+2	Are you ready to go, Bob?
+3	Yes, Al. I am ready.
+4	Do you want to invite Michelle?
+5	Yeah. Hey, Michelle. Would you like to go see a movie with us?
+6	Wow. That sounds like fun. When will you go?
+7	Well, we'll be going in about another ten minutes.
+8	Ten minutes? Oh, that is too soon. I have to wait for the staff to arrive.
+9	When will your staff arrive?
+10	About an hour. Please go on without me.
+11	Oh, no, no, no, no. We can wait.
+12	No, go on without me.
+13	What about after the movie?
+14	Would you be free then, Michelle?
+15	Well, I'm supposed to meet a friend in about two hours,
+16	and then I'm just going to go home.
+17	Oh, so you're busy then.
+18	Well, why don't you stop here after the movie and tell me how it was.
+19	Yeah, that would be great.
+20	Okay, we'll see you here after the movie in about two hours, okay?
+21	Sounds great.
+22	Okay, okay, bye.
+23	Bye.
+24	Bye, Bob.
+25	Are you ready to go, Bob?
+26	Bob, do you want to invite Michelle?
+27	Michelle, would you like to go see a movie with us?
+28	Where will you go?
+29	When will your staff arrive?
+30	Please go on without me.
+31	What about after the movie?
+32	Will you be free then, Michelle?
+33	We'll see you here after the movie
+34	in about two hours, okay?
+### 025
+0	Unit 14. Choosing a movie.
+1	Wow. This sure is a big theater.
+2	Yeah. They have ten movie screens.
+3	Do you want to see every movie?
+4	I don't think so. I think one movie is enough.
+5	What's this about? Iron Ladies 2.
+6	Oh, that's a foreign film. It's about a transsexual volleyball team. I've seen it.
+7	Well, how about The Trek? Have you seen The Trek?
+8	Not yet.
+9	It's an action movie.
+10	Yeah, I want to see that too.
+11	Oh, but it's not out yet.
+12	Oh, yeah, coming soon.
+13	Have you seen Our Two Hearts?
+14	What's that about?
+15	Oh, it's a love story about this man and this woman, and they're walking away.
+16	Enough, enough. If it's a love story, I don't want to watch it.
+17	Why not? They're so sad and romantic.
+18	That's right. And the last time we watched a love story, you cried.
+19	I remember that. That was such a good story.
+20	Let's watch a comedy.
+21	Okay, I like to laugh.
+22	How about Fool School?
+23	I read about that in the newspaper.
+24	It's supposed to be very funny.
+25	Okay, let's watch Fool School.
+26	But we better hurry. It starts in ten minutes.
+27	Perfect. Just enough time to get tickets and to go to the snack bar.
+28	Well, how about the trek?
+29	Have you seen the trek?
+30	I want to see that too.
+31	Oh.
+32	But it's not out yet.
+33	Have you seen Our Two Hearts?
+34	What's that about?
+35	Let's watch a comedy.
+36	Okay, I like to laugh.
+37	How about Fool School?
+38	But we better hurry, it starts in 10 minutes.
+### 026
+0	Unit 15. What a coincidence.
+1	Hey, Michelle. We're back.
+2	Hey, there.
+3	Hi, Michelle. I forgot my phone.
+4	I know. I kept it for you.
+5	Did you like the movie?
+6	Yeah, it was really funny.
+7	I laughed a lot.
+8	What movie was it?
+9	It was called Fool School.
+10	Oh.
+11	That's a very nice theater upstairs.
+12	Yeah.
+13	And it's really comfortable.
+14	And Al ate a lot.
+15	The food there is really good.
+16	Oh, excuse me.
+17	Hello?
+18	Okay.
+19	Sure. See you soon. Bye-bye.
+20	That was my friend. She's coming soon.
+21	Where is she now?
+22	Upstairs.
+23	Upstairs? We were just upstairs.
+24	The theater is upstairs.
+25	You know, I can't wait to go back and visit that snack bar there.
+26	He's my friend.
+27	Juanita?
+28	Hello, Al. Hey, Bob.
+29	You know each other?
+30	I've known Juanita for a long time.
+31	And I met Juanita just today.
+32	You're kidding. Juanita is my roommate.
+33	Yeah, we're roommates.
+34	What? A coincidence?
+35	Yeah, that's quite a coincidence.
+36	Hey, we should all go out sometime.
+37	It could be fun.
+38	That sounds like a great idea.
+39	Why don't we have dinner or something?
+40	Sounds great.
+41	Okay.
+42	Ah, sorry. Not tonight. I am too tired.
+43	What? How about later in the week?
+44	Perfect.
+45	Did you like the movie?
+46	What movie was it?
+47	That was my friend. She's coming soon.
+48	Where is she now?
+49	I've known Juanita for a long time.
+50	You're kidding. Juanita is my roommate.
+51	What a coincidence.
+52	We should all go out sometime.
+53	It could be fun.
+### 027
+0	Unit 16, Making a Date
+1	Hello.
+2	Hi, Michelle. This is Al.
+3	Hi, Al. How are you?
+4	Fine, thank you. I'm calling to see if you and Juanita are free this Thursday.
+5	Why? What's happening this Thursday?
+6	Well, if you and Juanita are free, I would like to invite you to dinner.
+7	Oh, dinner? This Thursday?
+8	Um, well, I'm not free, but Juanita is.
+9	Oh, that's too bad. I'm sure Bob will be sorry to hear that.
+10	Oh, Bob will be there too?
+11	Yes, of course.
+12	Okay, let me check my schedule one more time.
+13	Okay.
+14	Hey, guess what? I am free that evening.
+15	Super. And how about Juanita?
+16	Let me ask her.
+17	Yes. Yes, she seems to be free too.
+18	Great. Can we meet at 7 p.m.?
+19	Yes. Where shall we meet?
+20	How about KFC?
+21	KFC?
+22	I'm just joking. Actually, I'm making reservations at the Chateau Demi.
+23	Isn't that an expensive French restaurant?
+24	Yes, but I have a coupon. Eat for pay too.
+25	Wow, that's great.
+26	So can we meet there at 7pm?
+27	7pm this Thursday. We will be there.
+28	Okay, bye-bye.
+29	I'm calling to see if you and Juanita are free this Thursday.
+30	Well, if you and Juanita are free, I would like to invite you to dinner.
+31	Okay, let me check my schedule one more time.
+32	Hey, guess what? I am free that evening.
+33	Can we meet at 7pm?
+34	Yes, where shall we meet?
+35	Actually, I'm making reservations at the Chateau de Mi.
+36	Isn't that an expensive French restaurant?
+### 028
+0	Unit 17, going to the shop.
+1	Michelle, I'm going to the corner store. Do you want anything?
+2	Wait, where are you going?
+3	The corner store, you know, 7-Eleven. Do you want anything?
+4	Yeah, um, I'd like a loaf of bread.
+5	a loaf of bread. Okay, I'll be right back. Wait, wait. Um, yeah?
+6	It was something else. A loaf of bread and something else.
+7	Thinking.
+8	Huh. I know. A roll of tissue.
+9	Right. I'm so glad you said that. We're out of tissue. Okay, I'll be right back.
+10	Wait, wait, wait. Can you check whether they have today's newspaper?
+11	I think by now they're probably out of today's paper.
+12	Well, if they have it, great. If they don't, forget about it.
+13	Okay, I'll be back.
+14	Wait! I just remembered something. Can you get me some toothpaste?
+15	Some toothpaste. Yes, mint flavor. Okay, I'll be back. And a large box of
+16	laundry soap. Do you have a pen?
+17	There you go. I better write this down. Okay, well bread.
+18	Bread.
+19	Right.
+20	Bread and tissue.
+21	Mm-hmm.
+22	And a newspaper.
+23	If they have them.
+24	Mm-hmm.
+25	Um, soap, right?
+26	Mm-hmm.
+27	Oh, I know.
+28	A light bulb for my closet.
+29	A light bulb for your closet.
+30	Wait.
+31	I changed my mind.
+32	changed your mind yeah I'll go by myself tomorrow I'm going to the corner store
+33	do you want anything wait where are you going can you check whether they have
+34	today's newspaper. Can you get me some toothpaste? Do you have a pen? I changed my mind. I'll
+### 029
+0	Unit 18, postponing.
+1	Juanita? Yes? I have bad news.
+2	Bad news? What is it?
+3	I cannot go to the dinner tomorrow.
+4	Can't you go to the dinner? Why not?
+5	I forgot. I have a dentist appointment.
+6	Oh, that's no problem. Just cancel it.
+7	I can't.
+8	Sure you can. It's easy. Just call the dentist's office and cancel it.
+9	No, you don't understand. He's a popular dentist.
+10	It will take me another month just to make another appointment.
+11	Well, why are you going to the dentist? Are you in pain?
+12	No. I have to have a cavity filled.
+13	That's no problem. I can fill it for you right here.
+14	What?
+15	Oh, that's alright. I was just really excited about going to dinner with Al.
+16	I know. I feel terrible.
+17	That's okay. Um, are you free on Friday?
+18	Yeah, in the evening.
+19	Me too.
+20	Hey, maybe we can move the date to Friday.
+21	Good idea. I'll call Al and see if we can postpone until Friday.
+22	That sounds perfect.
+23	I cannot go to the dinner tomorrow.
+24	I forgot I have a dentist appointment.
+25	Oh, that's no problem. Just cancel it.
+26	Why are you going to the dentist?
+27	I have to have a cavity filled.
+28	Are you free on Friday?
+29	Maybe we can move the date to Friday.
+30	I'll call Al and see if we can postpone until Friday.
+### 030
+0	Unit 19, passing a message.
+1	Hello?
+2	Hi, Al, it's Juanita.
+3	Oh, hey, Juanita. How are you this evening?
+4	Mmm, not so good, sorry to say.
+5	Oh, really? What's wrong? Are you okay?
+6	Well, I'm fine, but I was calling to see if we can postpone our date.
+7	You want to postpone our date?
+8	Yeah, see, Michelle has a dental appointment and she can't cancel it.
+9	Oh, I see. Well, that does sound important.
+10	It's rather important.
+11	So, when do you want to postpone our date to?
+12	Um, is Friday okay?
+13	Friday? This Friday? The day after tomorrow?
+14	Yeah, is that okay?
+15	Yeah, that's great. I'm so happy. I thought you were going to postpone it longer.
+16	No way. I've really been looking forward to going out to dinner with you and Bob.
+17	And Michelle?
+18	I know she's been looking forward to it too.
+19	That's great.
+20	Can you please tell Bob if you see him?
+21	Yeah, sure. I'll tell Bob that we've postponed dinner until Friday.
+22	Okay. That's all. Thanks.
+23	Well, thank you too. Bye.
+24	Bob, we've postponed dinner until Friday.
+25	Friday?
+26	Okay, no problem.
+27	How are you this evening?
+28	Not so good, sorry to say.
+29	You want to postpone our date?
+30	So, when do you want to postpone our date, too?
+31	Can you please tell Bob if you see him?
+32	Bob, we've postponed dinner until Friday.

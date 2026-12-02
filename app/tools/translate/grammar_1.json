@@ -1,0 +1,1562 @@
+{
+ "001": {
+  "topic": "Thì quá khứ đơn – động từ bất quy tắc, câu hỏi với Did",
+  "level": "Sơ cấp",
+  "summary": "Bài nói về những việc đã làm hôm qua, tối qua và học các động từ bất quy tắc như swim, drink, eat, buy, sing. Bạn học cách hỏi và trả lời ở quá khứ.",
+  "points": [
+   {
+    "title": "Động từ bất quy tắc ở quá khứ",
+    "formula": "S + V2 (dạng quá khứ bất quy tắc)",
+    "explain": "Nhiều động từ thường dùng không thêm -ed mà đổi dạng hẳn: swim–swam, drink–drank, eat–ate, buy–bought, sing–sang, sleep–slept, go–went. Bạn phải học thuộc từng từ. Dạng quá khứ dùng cho mọi chủ ngữ, không đổi theo ngôi.",
+    "examples": [
+     {
+      "line": 10,
+      "en": "She drank at the pub."
+     },
+     {
+      "line": 11,
+      "en": "We ate at the restaurant."
+     },
+     {
+      "line": 12,
+      "en": "You bought food at the store."
+     }
+    ],
+    "extra": [
+     {
+      "en": "He went to Hanoi last year.",
+      "vi": "Năm ngoái anh ấy đã đến Hà Nội."
+     }
+    ]
+   },
+   {
+    "title": "Câu hỏi Yes/No với Did",
+    "formula": "Did + S + V (nguyên mẫu) …?",
+    "explain": "Để hỏi về quá khứ, đặt Did trước chủ ngữ và giữ động từ chính ở dạng nguyên mẫu. Trả lời ngắn: Yes, S did. / No, S didn't. Khi trả lời đầy đủ, động từ lại về dạng quá khứ.",
+    "examples": [
+     {
+      "line": 14,
+      "en": "Did you swim at the park?"
+     },
+     {
+      "line": 15,
+      "en": "No, I didn't. I swam at home."
+     },
+     {
+      "line": 16,
+      "en": "Did he sleep at the hotel?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Did she call you yesterday?",
+      "vi": "Hôm qua cô ấy có gọi cho bạn không?"
+     }
+    ]
+   },
+   {
+    "title": "Câu hỏi Wh- với did",
+    "formula": "Wh- + did + S + V (nguyên mẫu) …?",
+    "explain": "Đặt từ để hỏi (What, Where, When) ở đầu rồi theo sau là did + chủ ngữ + động từ nguyên mẫu. Where hỏi nơi chốn, When hỏi thời gian, What hỏi sự việc.",
+    "examples": [
+     {
+      "line": 30,
+      "en": "Where did you swim yesterday?"
+     },
+     {
+      "line": 44,
+      "en": "When did you buy a car?"
+     },
+     {
+      "line": 52,
+      "en": "What did you buy at the market?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Where did you meet her?",
+      "vi": "Bạn đã gặp cô ấy ở đâu?"
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What did you do last night?",
+    "vi": "Tối qua bạn đã làm gì?",
+    "use": "Hỏi về hoạt động đã làm trong quá khứ."
+   },
+   {
+    "en": "Was it fun?",
+    "vi": "Có vui không?",
+    "use": "Hỏi cảm nhận về một sự việc đã qua."
+   },
+   {
+    "en": "Did you eat breakfast?",
+    "vi": "Bạn đã ăn sáng chưa?",
+    "use": "Hỏi nhanh về một việc đã làm."
+   },
+   {
+    "en": "Where did you go this morning?",
+    "vi": "Sáng nay bạn đã đi đâu?",
+    "use": "Hỏi nơi đã đến."
+   },
+   {
+    "en": "When did you sell your car?",
+    "vi": "Bạn bán xe khi nào?",
+    "use": "Hỏi thời điểm của hành động quá khứ."
+   }
+  ],
+  "mistakes": [
+   "Sau did/didn't dùng động từ nguyên mẫu: nói “Did you swim?”, không nói “Did you swam?”.",
+   "Không thêm -ed vào động từ bất quy tắc: nói “I ate”, không nói “I eated”.",
+   "Câu phủ định dùng didn't + V nguyên mẫu: “He didn't sleep”, không nói “He didn't slept”."
+  ]
+ },
+ "003": {
+  "topic": "Thì hiện tại đơn – Do/Does và động từ live, like",
+  "level": "Sơ cấp",
+  "summary": "Hội thoại hỏi bạn có thích trường học không, học gì, và sống ở đâu. Bài luyện câu hỏi Do/Does và chia động từ live theo ngôi.",
+  "points": [
+   {
+    "title": "Câu hỏi Yes/No với Do/Does",
+    "formula": "Do/Does + S + V (nguyên mẫu) …?",
+    "explain": "Dùng Do với I, you, we, they và Does với he, she, it, tên riêng số ít. Sau Do/Does, động từ luôn ở dạng nguyên mẫu, không thêm -s. Trả lời ngắn: Yes, I do. / No, she doesn't.",
+    "examples": [
+     {
+      "line": 1,
+      "en": "Do you like school?"
+     },
+     {
+      "line": 2,
+      "en": "Yes, I do."
+     },
+     {
+      "line": 22,
+      "en": "Do you live in Los Angeles?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Does he study English?",
+      "vi": "Anh ấy có học tiếng Anh không?"
+     }
+    ]
+   },
+   {
+    "title": "Thêm -s/-es với he, she, it",
+    "formula": "S (số ít) + V-s/es",
+    "explain": "Ở câu khẳng định hiện tại đơn, với he/she/it động từ thêm -s: live → lives. Với I, you, we, they thì giữ nguyên: I live, they live.",
+    "examples": [
+     {
+      "line": 13,
+      "en": "I live in Los Angeles."
+     },
+     {
+      "line": 15,
+      "en": "We live on First Street."
+     },
+     {
+      "line": 19,
+      "en": "He lives in Tokyo."
+     }
+    ],
+    "extra": [
+     {
+      "en": "She works in a bank.",
+      "vi": "Cô ấy làm việc ở ngân hàng."
+     }
+    ]
+   },
+   {
+    "title": "Where + do/does để hỏi nơi ở",
+    "formula": "Where + do/does + S + live?",
+    "explain": "Dùng Where để hỏi địa điểm sống. Trả lời bằng in + thành phố/quốc gia, hoặc on + tên đường: in Tokyo, on First Street.",
+    "examples": [
+     {
+      "line": 12,
+      "en": "Where do you live?"
+     },
+     {
+      "line": 16,
+      "en": "Where do they live?"
+     },
+     {
+      "line": 18,
+      "en": "Where does he live?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Where does your sister live?",
+      "vi": "Chị bạn sống ở đâu?"
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Do you like school?",
+    "vi": "Bạn có thích trường học không?",
+    "use": "Mở đầu chủ đề học tập."
+   },
+   {
+    "en": "What do you study?",
+    "vi": "Bạn học ngành gì?",
+    "use": "Hỏi chuyên ngành."
+   },
+   {
+    "en": "What do you like about it?",
+    "vi": "Bạn thích điều gì ở nó?",
+    "use": "Hỏi thêm lý do thích."
+   },
+   {
+    "en": "Where do you live?",
+    "vi": "Bạn sống ở đâu?",
+    "use": "Hỏi nơi ở."
+   },
+   {
+    "en": "We live on First Street.",
+    "vi": "Chúng tôi sống ở phố First.",
+    "use": "Nói địa chỉ đường phố."
+   }
+  ],
+  "mistakes": [
+   "Sau does dùng động từ nguyên mẫu: nói “Does she live?”, không nói “Does she lives?”.",
+   "Dùng đúng giới từ: “in Los Angeles”, “on First Street”, không dùng “at” cho cả hai.",
+   "Đừng quên -s với he/she: “He lives in Tokyo”, không nói “He live in Tokyo”."
+  ]
+ },
+ "004": {
+  "topic": "Tương lai với will và going to; hiện tại đơn với like",
+  "level": "Sơ cấp",
+  "summary": "Bài hỏi và nói về kế hoạch ngày mai, dùng going to và will. Sau đó luyện câu hỏi về sở thích với like.",
+  "points": [
+   {
+    "title": "Tương lai với will",
+    "formula": "S + will + V (nguyên mẫu)",
+    "explain": "Will đi với mọi chủ ngữ, theo sau là động từ nguyên mẫu. Hay viết tắt: I'll, he'll, they'll. Phủ định là will not hoặc won't. Câu hỏi đảo will lên trước chủ ngữ.",
+    "examples": [
+     {
+      "line": 10,
+      "en": "I will go home."
+     },
+     {
+      "line": 12,
+      "en": "He will play tennis."
+     },
+     {
+      "line": 19,
+      "en": "I'll come to school tomorrow."
+     }
+    ],
+    "extra": [
+     {
+      "en": "I will call you tonight.",
+      "vi": "Tối nay tôi sẽ gọi cho bạn."
+     }
+    ]
+   },
+   {
+    "title": "Kế hoạch với be going to",
+    "formula": "S + am/is/are + going to + V",
+    "explain": "Dùng going to cho kế hoạch, dự định đã có từ trước. Chia am/is/are theo chủ ngữ. Hỏi: What are you going to do tomorrow?",
+    "examples": [
+     {
+      "line": 1,
+      "en": "What are you going to do tomorrow?"
+     },
+     {
+      "line": 2,
+      "en": "I'm going to go play volleyball at the beach."
+     },
+     {
+      "line": 3,
+      "en": "Who are you going to go with?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "She is going to visit her aunt.",
+      "vi": "Cô ấy sẽ đi thăm dì."
+     }
+    ]
+   },
+   {
+    "title": "Hỏi sở thích với do/does + like",
+    "formula": "What kind of + N + do/does + S + like?",
+    "explain": "Dùng What kind of để hỏi loại gì (phim, món ăn). Với he/she dùng does và like giữ nguyên; ở câu trả lời, he/she likes thêm -s.",
+    "examples": [
+     {
+      "line": 77,
+      "en": "What kind of movies do you like?"
+     },
+     {
+      "line": 78,
+      "en": "I like action movies."
+     },
+     {
+      "line": 79,
+      "en": "What kind of movies does she like?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "What kind of music do you like?",
+      "vi": "Bạn thích loại nhạc nào?"
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What are you going to do tomorrow?",
+    "vi": "Ngày mai bạn định làm gì?",
+    "use": "Hỏi kế hoạch."
+   },
+   {
+    "en": "Why don't you come with us?",
+    "vi": "Sao bạn không đi cùng chúng tôi?",
+    "use": "Rủ rê, gợi ý thân mật."
+   },
+   {
+    "en": "When will you come to school?",
+    "vi": "Khi nào bạn sẽ đến trường?",
+    "use": "Hỏi thời gian trong tương lai."
+   },
+   {
+    "en": "What kind of food do you like?",
+    "vi": "Bạn thích loại món ăn nào?",
+    "use": "Hỏi sở thích ăn uống."
+   },
+   {
+    "en": "How do you like your eggs?",
+    "vi": "Bạn thích trứng làm kiểu nào?",
+    "use": "Hỏi cách chế biến yêu thích."
+   }
+  ],
+  "mistakes": [
+   "Sau will dùng động từ nguyên mẫu: “He will play”, không nói “He will plays”.",
+   "Nhớ chia be trong going to: “I'm going to stay”, không bỏ “am”.",
+   "Với does thì động từ không có -s: “Does she like?”, không nói “Does she likes?”."
+  ]
+ },
+ "005": {
+  "topic": "Thì quá khứ đơn – động từ to be và câu hỏi với did",
+  "level": "Sơ cấp",
+  "summary": "Hội thoại kể về việc đi xem phim và đi ăn với gia đình hôm qua, hỏi cảm nhận về phim và đồ ăn.",
+  "points": [
+   {
+    "title": "Hỏi và kể việc đã làm với did",
+    "formula": "What did + S + do/see/…?",
+    "explain": "Dùng did + động từ nguyên mẫu để hỏi, và động từ quá khứ để trả lời: What did you see? – I saw Star Wars. Chú ý động từ bất quy tắc: go–went, see–saw.",
+    "examples": [
+     {
+      "line": 1,
+      "en": "What did you do yesterday?"
+     },
+     {
+      "line": 2,
+      "en": "I went to see a movie."
+     },
+     {
+      "line": 3,
+      "en": "What did you see?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "What did you eat?",
+      "vi": "Bạn đã ăn gì?"
+     }
+    ]
+   },
+   {
+    "title": "Was/Were để nhận xét",
+    "formula": "Was + it/the food + adj …?",
+    "explain": "Dùng was (I, he, she, it) và were (you, we, they) để hỏi hoặc nhận xét về trạng thái trong quá khứ. Trả lời: Yes, it was. / No, it wasn't.",
+    "examples": [
+     {
+      "line": 5,
+      "en": "Was it good?"
+     },
+     {
+      "line": 6,
+      "en": "Yes, it was very exciting."
+     },
+     {
+      "line": 11,
+      "en": "Was the food good?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Was the movie boring?",
+      "vi": "Phim có chán không?"
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What did you do yesterday?",
+    "vi": "Hôm qua bạn đã làm gì?",
+    "use": "Hỏi chuyện hôm qua."
+   },
+   {
+    "en": "I went to see a movie.",
+    "vi": "Tôi đã đi xem phim.",
+    "use": "Kể việc đã làm."
+   },
+   {
+    "en": "Was it good?",
+    "vi": "Nó có hay không?",
+    "use": "Hỏi cảm nhận."
+   },
+   {
+    "en": "Yes, it was very exciting.",
+    "vi": "Có, nó rất hấp dẫn.",
+    "use": "Nhận xét tích cực."
+   },
+   {
+    "en": "Where did you go?",
+    "vi": "Bạn đã đi đâu?",
+    "use": "Hỏi địa điểm."
+   }
+  ],
+  "mistakes": [
+   "Sau did dùng nguyên mẫu: “What did you see?”, không nói “What did you saw?”.",
+   "Kể chuyện đã qua dùng “went”, không dùng “go”: “I went to see a movie”.",
+   "Câu hỏi nhận xét dùng was, không dùng did: “Was it good?”, không nói “Did it good?”."
+  ]
+ },
+ "006": {
+  "topic": "Tương lai với be going to",
+  "level": "Sơ cấp",
+  "summary": "Bài kể việc đã làm hôm nay (quá khứ đơn) rồi luyện nói kế hoạch tương lai với am/is/are going to và going + nơi chốn.",
+  "points": [
+   {
+    "title": "Be going to + động từ",
+    "formula": "S + am/is/are + going to + V",
+    "explain": "Dùng để nói dự định sắp làm. Chia am/is/are theo chủ ngữ. Câu hỏi đảo be lên trước. Trả lời ngắn: Yes, I am. / No, he isn't.",
+    "examples": [
+     {
+      "line": 49,
+      "en": "Are you going to eat?"
+     },
+     {
+      "line": 50,
+      "en": "Yes, I am."
+     },
+     {
+      "line": 51,
+      "en": "Is he going to swim?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "They are going to play football.",
+      "vi": "Họ sẽ chơi bóng đá."
+     }
+    ]
+   },
+   {
+    "title": "Be going + nơi chốn",
+    "formula": "S + be + going to + nơi chốn",
+    "explain": "Khi sau going to là nơi chốn, có thể nói gọn: I'm going to school. Cả hai cách I'm going to go to school và I'm going to school đều đúng và có nghĩa gần nhau.",
+    "examples": [
+     {
+      "line": 6,
+      "en": "He is going to the store tonight."
+     },
+     {
+      "line": 8,
+      "en": "She is going to work tomorrow."
+     },
+     {
+      "line": 14,
+      "en": "We are going to Paris next month."
+     }
+    ],
+    "extra": [
+     {
+      "en": "We're going to Da Nang next week.",
+      "vi": "Tuần sau chúng tôi sẽ đi Đà Nẵng."
+     }
+    ]
+   },
+   {
+    "title": "Câu hỏi Wh- với going to",
+    "formula": "Wh- + am/is/are + S + going to + V?",
+    "explain": "Đặt từ để hỏi lên đầu, rồi be + chủ ngữ + going to + động từ. When hỏi thời gian, What hỏi việc sẽ làm.",
+    "examples": [
+     {
+      "line": 19,
+      "en": "What are you going to do next week?"
+     },
+     {
+      "line": 25,
+      "en": "What are they going to do Saturday?"
+     },
+     {
+      "line": 35,
+      "en": "When are you going to swim?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Where are you going to stay?",
+      "vi": "Bạn sẽ ở đâu?"
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What are you going to do next week?",
+    "vi": "Tuần sau bạn định làm gì?",
+    "use": "Hỏi kế hoạch."
+   },
+   {
+    "en": "I'm going to school.",
+    "vi": "Tôi sẽ đi học.",
+    "use": "Nói nơi sẽ đến."
+   },
+   {
+    "en": "When are you going to swim?",
+    "vi": "Khi nào bạn sẽ đi bơi?",
+    "use": "Hỏi thời điểm."
+   },
+   {
+    "en": "Are you going to eat?",
+    "vi": "Bạn sắp ăn à?",
+    "use": "Hỏi dự định ngắn."
+   },
+   {
+    "en": "Yes, I am.",
+    "vi": "Vâng, đúng vậy.",
+    "use": "Trả lời ngắn khẳng định."
+   }
+  ],
+  "mistakes": [
+   "Không bỏ be: nói “He is going to swim”, không nói “He going to swim”.",
+   "Sau going to dùng nguyên mẫu: “She is going to come”, không nói “She is going to comes”.",
+   "Trả lời ngắn dùng be, không dùng do: “Yes, I am”, không nói “Yes, I do”."
+  ]
+ },
+ "007": {
+  "topic": "Hỏi nơi ở và quê quán: Where … from?",
+  "level": "Sơ cấp",
+  "summary": "Hội thoại hỏi nhau sống ở đâu, quê ở đâu; học cách nói be from và used to live.",
+  "points": [
+   {
+    "title": "Where + be + from",
+    "formula": "Where + am/is/are + S + from?",
+    "explain": "Hỏi quê quán, quốc gia. Trả lời: S + be + from + địa điểm. Chia be theo chủ ngữ: I'm from, he's from, they're from.",
+    "examples": [
+     {
+      "line": 15,
+      "en": "Where are you from?"
+     },
+     {
+      "line": 16,
+      "en": "I'm from New York."
+     },
+     {
+      "line": 17,
+      "en": "Where is he from?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Where is your teacher from?",
+      "vi": "Giáo viên của bạn đến từ đâu?"
+     }
+    ]
+   },
+   {
+    "title": "Câu hỏi Yes/No với be",
+    "formula": "Be + S + from + địa điểm?",
+    "explain": "Đảo be lên trước chủ ngữ. Trả lời ngắn: Yes, I am. / No, I'm not. / Yes, she is. / No, they aren't.",
+    "examples": [
+     {
+      "line": 23,
+      "en": "Are you from England?"
+     },
+     {
+      "line": 24,
+      "en": "No, I'm from Spain."
+     },
+     {
+      "line": 25,
+      "en": "Is she from America?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Is he from France?",
+      "vi": "Anh ấy đến từ Pháp à?"
+     }
+    ]
+   },
+   {
+    "title": "Used to + động từ",
+    "formula": "S + used to + V",
+    "explain": "Diễn tả thói quen hoặc trạng thái trong quá khứ nay không còn nữa. Dùng cho mọi chủ ngữ, sau used to là động từ nguyên mẫu.",
+    "examples": [
+     {
+      "line": 10,
+      "en": "Oh, I used to live in Oxford. I like it very much."
+     },
+     {
+      "line": 11,
+      "en": "Yes, I used to live there too. It's very beautiful."
+     }
+    ],
+    "extra": [
+     {
+      "en": "I used to play the piano.",
+      "vi": "Trước đây tôi hay chơi piano."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Where are you from?",
+    "vi": "Bạn đến từ đâu?",
+    "use": "Hỏi quê quán."
+   },
+   {
+    "en": "I'm from New York.",
+    "vi": "Tôi đến từ New York.",
+    "use": "Giới thiệu quê quán."
+   },
+   {
+    "en": "Where do your parents live?",
+    "vi": "Bố mẹ bạn sống ở đâu?",
+    "use": "Hỏi nơi ở của người khác."
+   },
+   {
+    "en": "I used to live in Oxford.",
+    "vi": "Trước đây tôi từng sống ở Oxford.",
+    "use": "Nói về nơi từng sống."
+   },
+   {
+    "en": "It's very beautiful.",
+    "vi": "Nó rất đẹp.",
+    "use": "Khen một nơi chốn."
+   }
+  ],
+  "mistakes": [
+   "Không bỏ be: “I'm from Spain”, không nói “I from Spain”.",
+   "Dùng đúng đại từ: “She's from England” (cô ấy), không nhầm với “He's”.",
+   "Sau used to dùng nguyên mẫu: “used to live”, không nói “used to lived”."
+  ]
+ },
+ "008": {
+  "topic": "Động từ khuyết thiếu can – khả năng",
+  "level": "Sơ cấp",
+  "summary": "Bài chào hỏi cơ bản rồi luyện can/can't để nói về khả năng: nấu ăn, bơi, chơi nhạc cụ, nói ngoại ngữ.",
+  "points": [
+   {
+    "title": "Khẳng định và phủ định với can",
+    "formula": "S + can/can't/cannot + V",
+    "explain": "Can đi với mọi chủ ngữ, không thêm -s với he/she, và theo sau là động từ nguyên mẫu không có to. Phủ định là cannot (viết liền) hoặc can't.",
+    "examples": [
+     {
+      "line": 14,
+      "en": "I can cook Thai food."
+     },
+     {
+      "line": 15,
+      "en": "You can swim."
+     },
+     {
+      "line": 16,
+      "en": "He can play tennis."
+     }
+    ],
+    "extra": [
+     {
+      "en": "She can speak French.",
+      "vi": "Cô ấy nói được tiếng Pháp."
+     }
+    ]
+   },
+   {
+    "title": "Câu hỏi với can",
+    "formula": "Can + S + V …?",
+    "explain": "Đảo can lên trước chủ ngữ. Trả lời ngắn: Yes, I can. / No, he can't. Không dùng do/does.",
+    "examples": [
+     {
+      "line": 26,
+      "en": "Can you swim?"
+     },
+     {
+      "line": 27,
+      "en": "Yes, I can."
+     },
+     {
+      "line": 28,
+      "en": "Can they speak German?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Can you drive a car?",
+      "vi": "Bạn lái được ô tô không?"
+     }
+    ]
+   },
+   {
+    "title": "Hỏi thăm và đáp lời chào",
+    "formula": "How are you today? – I'm fine, thanks.",
+    "explain": "Đây là mẫu hỏi thăm sức khỏe. Hỏi lại ngắn gọn bằng And you? Where are you from? dùng để hỏi quê quán.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "How are you today?"
+     },
+     {
+      "line": 4,
+      "en": "I'm fine thanks."
+     },
+     {
+      "line": 7,
+      "en": "Where are you from?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "How are you? – Not bad, thanks.",
+      "vi": "Bạn khỏe không? – Cũng ổn, cảm ơn."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "How are you today?",
+    "vi": "Hôm nay bạn thế nào?",
+    "use": "Hỏi thăm."
+   },
+   {
+    "en": "I'm fine thanks.",
+    "vi": "Tôi khỏe, cảm ơn.",
+    "use": "Đáp lại lời hỏi thăm."
+   },
+   {
+    "en": "Can you swim?",
+    "vi": "Bạn biết bơi không?",
+    "use": "Hỏi khả năng."
+   },
+   {
+    "en": "Yes, I can.",
+    "vi": "Có, tôi biết.",
+    "use": "Trả lời ngắn khẳng định."
+   },
+   {
+    "en": "No, they can't.",
+    "vi": "Không, họ không thể.",
+    "use": "Trả lời ngắn phủ định."
+   }
+  ],
+  "mistakes": [
+   "Không thêm -s sau can: “He can play”, không nói “He cans play”.",
+   "Không dùng to sau can: “I can swim”, không nói “I can to swim”.",
+   "Không dùng do/does với can: “Can you swim?”, không nói “Do you can swim?”."
+  ]
+ },
+ "010": {
+  "topic": "Thời tiết với be; used to; will và going to",
+  "level": "Sơ cấp",
+  "summary": "Bài nói về việc từng sống ở nơi khác (used to) và hỏi đáp về thời tiết hôm nay, hôm qua, ngày mai.",
+  "points": [
+   {
+    "title": "Hỏi và nói về thời tiết",
+    "formula": "How's the weather? – It's + tính từ",
+    "explain": "Dùng It's/It was/It will be + tính từ (rainy, sunny, cold, windy…). Chủ ngữ it chỉ thời tiết. Quá khứ dùng was, tương lai dùng will be hoặc is going to be.",
+    "examples": [
+     {
+      "line": 4,
+      "en": "How's the weather today?"
+     },
+     {
+      "line": 6,
+      "en": "How was the weather yesterday?"
+     },
+     {
+      "line": 7,
+      "en": "It was sunny."
+     }
+    ],
+    "extra": [
+     {
+      "en": "It's very hot today.",
+      "vi": "Hôm nay trời rất nóng."
+     }
+    ]
+   },
+   {
+    "title": "Câu hỏi Yes/No về thời tiết",
+    "formula": "Is/Was/Will it be + adj …?",
+    "explain": "Đảo be hoặc will lên trước it. Trả lời ngắn: Yes, it is. / No, it wasn't. / Yes, it will. / No, it won't.",
+    "examples": [
+     {
+      "line": 12,
+      "en": "Is it cold today?"
+     },
+     {
+      "line": 14,
+      "en": "Was it warm yesterday?"
+     },
+     {
+      "line": 16,
+      "en": "Will it be cloudy tomorrow?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Is it humid today?",
+      "vi": "Hôm nay có ẩm không?"
+     }
+    ]
+   },
+   {
+    "title": "Used to chỉ thói quen quá khứ",
+    "formula": "S + used to + V/be + …",
+    "explain": "Dùng để nói về điều từng đúng hay hay làm trong quá khứ nhưng nay không còn. Sau used to là động từ nguyên mẫu.",
+    "examples": [
+     {
+      "line": 0,
+      "en": "dialogue 11 do you live in Los Angeles no I live in Chicago but I used to live"
+     },
+     {
+      "line": 1,
+      "en": "in Los Angeles what did you do there I used to be an actor I used to be rich"
+     }
+    ],
+    "extra": [
+     {
+      "en": "I used to be shy.",
+      "vi": "Trước đây tôi hay ngại."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "How's the weather today?",
+    "vi": "Hôm nay thời tiết thế nào?",
+    "use": "Hỏi thời tiết."
+   },
+   {
+    "en": "It was sunny.",
+    "vi": "Trời đã nắng.",
+    "use": "Nói thời tiết quá khứ."
+   },
+   {
+    "en": "It's going to be snowy.",
+    "vi": "Trời sắp có tuyết.",
+    "use": "Dự báo thời tiết."
+   },
+   {
+    "en": "Will it be cloudy tomorrow?",
+    "vi": "Ngày mai trời có nhiều mây không?",
+    "use": "Hỏi dự báo."
+   },
+   {
+    "en": "I used to be an actor.",
+    "vi": "Trước đây tôi từng là diễn viên.",
+    "use": "Nói nghề nghiệp đã qua."
+   }
+  ],
+  "mistakes": [
+   "Dùng chủ ngữ it: “It's rainy”, không nói “Is rainy”.",
+   "Nhớ be sau will: “It will be hot”, không nói “It will hot”.",
+   "Sau used to dùng nguyên mẫu: “used to live”, không nói “used to living”."
+  ]
+ },
+ "011": {
+  "topic": "Động từ want – want + danh từ và want to + V",
+  "level": "Sơ cấp",
+  "summary": "Bài hỏi về thời tiết rồi luyện want: muốn có một vật gì và muốn làm một việc gì.",
+  "points": [
+   {
+    "title": "Want + danh từ",
+    "formula": "S + want(s) + a/an/some + N",
+    "explain": "Dùng want để nói muốn có thứ gì. Với he/she/it dùng wants. Dùng a/an với danh từ đếm được số ít, some với số nhiều hoặc không đếm được.",
+    "examples": [
+     {
+      "line": 4,
+      "en": "I want an apple."
+     },
+     {
+      "line": 5,
+      "en": "You want some medicine."
+     },
+     {
+      "line": 6,
+      "en": "They want some money."
+     }
+    ],
+    "extra": [
+     {
+      "en": "I want some water.",
+      "vi": "Tôi muốn một ít nước."
+     }
+    ]
+   },
+   {
+    "title": "Want to + động từ",
+    "formula": "S + want(s) + to + V",
+    "explain": "Muốn làm một việc gì: want to eat, wants to swim. Sau to là động từ nguyên mẫu. Với he/she chỉ thêm -s vào want, không thêm vào động từ sau to.",
+    "examples": [
+     {
+      "line": 18,
+      "en": "I want to eat."
+     },
+     {
+      "line": 19,
+      "en": "You want to play."
+     },
+     {
+      "line": 20,
+      "en": "We want to study."
+     }
+    ],
+    "extra": [
+     {
+      "en": "They want to travel.",
+      "vi": "Họ muốn đi du lịch."
+     }
+    ]
+   },
+   {
+    "title": "Câu hỏi với do/does + want",
+    "formula": "Do/Does + S + want (to + V) …?",
+    "explain": "Dùng do với I/you/we/they và does với he/she. Sau do/does, want giữ nguyên mẫu. Trả lời ngắn: Yes, I do. / No, she doesn't.",
+    "examples": [
+     {
+      "line": 10,
+      "en": "Do you want an apple?"
+     },
+     {
+      "line": 12,
+      "en": "Does she want some apples?"
+     },
+     {
+      "line": 24,
+      "en": "Do you want to play?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Does he want some tea?",
+      "vi": "Anh ấy có muốn uống chút trà không?"
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "How's the weather today?",
+    "vi": "Hôm nay thời tiết thế nào?",
+    "use": "Hỏi thời tiết."
+   },
+   {
+    "en": "What was the weather like yesterday?",
+    "vi": "Hôm qua thời tiết thế nào?",
+    "use": "Hỏi thời tiết quá khứ."
+   },
+   {
+    "en": "Do you want an apple?",
+    "vi": "Bạn có muốn quả táo không?",
+    "use": "Mời hoặc hỏi nhu cầu."
+   },
+   {
+    "en": "I want to eat.",
+    "vi": "Tôi muốn ăn.",
+    "use": "Nói điều muốn làm."
+   },
+   {
+    "en": "Do you want to play?",
+    "vi": "Bạn có muốn chơi không?",
+    "use": "Rủ rê."
+   }
+  ],
+  "mistakes": [
+   "He/she cần wants: “He wants a car”, không nói “He want a car”.",
+   "Sau want dùng to + V: “I want to eat”, không nói “I want eat”.",
+   "Sau does bỏ -s: “Does she want?”, không nói “Does she wants?”."
+  ]
+ },
+ "012": {
+  "topic": "Gọi điện thoại, rủ rê và hỏi đề xuất",
+  "level": "Sơ cấp",
+  "summary": "Hội thoại gọi điện rủ bạn đi chơi vào cuối tuần. Bạn học cách mở đầu cuộc gọi, hỏi bạn có rảnh không và đưa ra gợi ý.",
+  "points": [
+   {
+    "title": "Hỏi và mời với Would you like to",
+    "formula": "Would you like to + V …?",
+    "explain": "Cách mời lịch sự, nhẹ nhàng hơn Do you want to. Trả lời: That sounds good. / I'd love to. Sau to là động từ nguyên mẫu.",
+    "examples": [
+     {
+      "line": 11,
+      "en": "Would you like to do something together today?"
+     },
+     {
+      "line": 12,
+      "en": "That sounds good. What do you want to do?"
+     },
+     {
+      "line": 21,
+      "en": "Would you like to do something together today?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Would you like to have dinner with me?",
+      "vi": "Bạn có muốn ăn tối với tôi không?"
+     }
+    ]
+   },
+   {
+    "title": "Gợi ý với Why don't you",
+    "formula": "Why don't you + V …?",
+    "explain": "Dùng để đưa gợi ý hoặc lời khuyên thân mật. Sau Why don't you là động từ nguyên mẫu, không có to.",
+    "examples": [
+     {
+      "line": 14,
+      "en": "Well, I don't know either. Why don't you come to my house and we'll think of something."
+     },
+     {
+      "line": 24,
+      "en": "Why don't you come to my house and we'll think of something."
+     }
+    ],
+    "extra": [
+     {
+      "en": "Why don't you try this soup?",
+      "vi": "Sao bạn không thử món súp này?"
+     }
+    ]
+   },
+   {
+    "title": "Hiện tại tiếp diễn và tương lai gần",
+    "formula": "S + am/is/are + V-ing; I'll + V",
+    "explain": "Dùng am/is/are + V-ing cho việc đang diễn ra. I'll + V dùng khi quyết định hoặc hứa hẹn ngay lúc nói. Dùng Are you free …? để hỏi có rảnh không.",
+    "examples": [
+     {
+      "line": 3,
+      "en": "This is Al. Al, this is Bob. What are you doing?"
+     },
+     {
+      "line": 4,
+      "en": "Bob, I'm sleeping. What time is it?"
+     },
+     {
+      "line": 9,
+      "en": "Hey, are you free today?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "I'm studying now.",
+      "vi": "Bây giờ tôi đang học."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Is Albert there?",
+    "vi": "Albert có đó không?",
+    "use": "Hỏi người nghe máy khi gọi điện."
+   },
+   {
+    "en": "What are you doing?",
+    "vi": "Bạn đang làm gì?",
+    "use": "Hỏi hoạt động hiện tại."
+   },
+   {
+    "en": "Are you free today?",
+    "vi": "Hôm nay bạn rảnh không?",
+    "use": "Hỏi lịch rảnh."
+   },
+   {
+    "en": "Would you like to do something together today?",
+    "vi": "Hôm nay bạn có muốn làm gì cùng nhau không?",
+    "use": "Mời lịch sự."
+   },
+   {
+    "en": "That sounds good.",
+    "vi": "Nghe hay đấy.",
+    "use": "Đồng ý."
+   },
+   {
+    "en": "I'll be there in about an hour.",
+    "vi": "Khoảng một tiếng nữa tôi sẽ có mặt.",
+    "use": "Hẹn giờ đến."
+   }
+  ],
+  "mistakes": [
+   "Sau Would you like to dùng nguyên mẫu: “Would you like to go?”, không nói “Would you like to going?”.",
+   "Đừng quên to: “Would you like to do something?”, không nói “Would you like do something?”.",
+   "Sau Why don't you không dùng to: “Why don't you come?”, không nói “Why don't you to come?”."
+  ]
+ },
+ "013": {
+  "topic": "Thì hiện tại hoàn thành – yet, have you … yet?",
+  "level": "Sơ - trung cấp",
+  "summary": "Bob đến thăm bạn và hai người hỏi nhau đã ăn sáng chưa, có đồ uống gì không. Bài luyện hiện tại hoàn thành và lời mời lịch sự.",
+  "points": [
+   {
+    "title": "Hiện tại hoàn thành với yet",
+    "formula": "Have/Has + S + V3/V-ed + yet?",
+    "explain": "Dùng để hỏi việc đã xảy ra tính đến bây giờ hay chưa. Yet thường đứng cuối câu hỏi và câu phủ định. Trả lời: Yes, I have. / No, I haven't.",
+    "examples": [
+     {
+      "line": 7,
+      "en": "I'm still a little bit sleepy. I haven't had my coffee yet."
+     },
+     {
+      "line": 15,
+      "en": "Have you had breakfast yet?"
+     },
+     {
+      "line": 16,
+      "en": "No. Have you?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Have you finished your homework yet?",
+      "vi": "Bạn làm xong bài tập chưa?"
+     }
+    ]
+   },
+   {
+    "title": "Hỏi và mời đồ uống",
+    "formula": "Do you have any …? / Would you like some …?",
+    "explain": "Dùng Do you have any + danh từ để hỏi có thứ gì không. Dùng Would you like some để mời lịch sự. I'm out of … nghĩa là đã hết món đó.",
+    "examples": [
+     {
+      "line": 9,
+      "en": "Do you want something to drink?"
+     },
+     {
+      "line": 10,
+      "en": "Do you have any fresh squeezed orange juice?"
+     },
+     {
+      "line": 11,
+      "en": "No. I'm out of orange juice. Would you like some grape juice?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Do you have any tea?",
+      "vi": "Bạn có trà không?"
+     }
+    ]
+   },
+   {
+    "title": "Let's + động từ",
+    "formula": "Let's + V",
+    "explain": "Dùng để rủ người cùng làm việc gì. Sau Let's là động từ nguyên mẫu.",
+    "examples": [
+     {
+      "line": 18,
+      "en": "Yes, I am. Let's go out and get something to eat."
+     },
+     {
+      "line": 20,
+      "en": "Great. Let's go there."
+     },
+     {
+      "line": 21,
+      "en": "Okay. Let's go."
+     }
+    ],
+    "extra": [
+     {
+      "en": "Let's go to the park.",
+      "vi": "Mình đi công viên đi."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Come on in.",
+    "vi": "Vào đi.",
+    "use": "Mời ai vào nhà."
+   },
+   {
+    "en": "Do you want something to drink?",
+    "vi": "Bạn muốn uống gì không?",
+    "use": "Mời đồ uống."
+   },
+   {
+    "en": "I'm out of orange juice.",
+    "vi": "Tôi hết nước cam rồi.",
+    "use": "Báo hết hàng."
+   },
+   {
+    "en": "Have you had breakfast yet?",
+    "vi": "Bạn ăn sáng chưa?",
+    "use": "Hỏi đã ăn chưa."
+   },
+   {
+    "en": "Let's go out and get something to eat.",
+    "vi": "Mình ra ngoài ăn gì đó đi.",
+    "use": "Rủ đi ăn."
+   }
+  ],
+  "mistakes": [
+   "Dùng V3 sau have: “Have you eaten?”, không nói “Have you eat?”.",
+   "Yet đứng cuối câu: “Have you eaten yet?”, không đặt giữa câu.",
+   "Trả lời ngắn dùng have: “No, I haven't”, không nói “No, I don't”."
+  ]
+ },
+ "014": {
+  "topic": "Giới thiệu bạn bè và gọi đồ uống lịch sự",
+  "level": "Sơ cấp",
+  "summary": "Hội thoại gặp bạn mới ở quán và gọi đồ uống với nhân viên. Bài luyện lời chào, giới thiệu và cách hỏi mời.",
+  "points": [
+   {
+    "title": "Giới thiệu người khác",
+    "formula": "This is + tên.",
+    "explain": "Dùng This is … để giới thiệu ai. Đáp lại bằng Nice to meet you. hoặc Nice to meet you too.",
+    "examples": [
+     {
+      "line": 16,
+      "en": "This is Bob. We went to school together."
+     },
+     {
+      "line": 17,
+      "en": "Hi. Nice to meet you, Juanita."
+     },
+     {
+      "line": 18,
+      "en": "Hi. Nice to meet you too."
+     }
+    ],
+    "extra": [
+     {
+      "en": "This is my friend, Lan.",
+      "vi": "Đây là bạn tôi, Lan."
+     }
+    ]
+   },
+   {
+    "title": "Hỏi và gọi đồ với Can I / Would you like",
+    "formula": "Can I get you anything to drink? / Would you like …?",
+    "explain": "Can I get you …? là cách nhân viên phục vụ hỏi khách. Would you like … là lời mời lịch sự. Khách đáp bằng I'll have … để gọi món.",
+    "examples": [
+     {
+      "line": 8,
+      "en": "Can I get you anything to drink?"
+     },
+     {
+      "line": 9,
+      "en": "I'll have coffee please."
+     },
+     {
+      "line": 10,
+      "en": "Okay, would you like sugar and milk?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "I'll have a glass of water, please.",
+      "vi": "Cho tôi một ly nước."
+     }
+    ]
+   },
+   {
+    "title": "Sở thích với like + tính từ",
+    "formula": "I like my coffee + tính từ",
+    "explain": "Cấu trúc I like my + danh từ + tính từ nói cách bạn thích món đó: I like my coffee black. Dùng We don't have any … để nói không có.",
+    "examples": [
+     {
+      "line": 11,
+      "en": "I like my coffee black."
+     },
+     {
+      "line": 14,
+      "en": "We don't have any orange juice. I'll be right back."
+     },
+     {
+      "line": 21,
+      "en": "I like my coffee black"
+     }
+    ],
+    "extra": [
+     {
+      "en": "I like my tea sweet.",
+      "vi": "Tôi thích trà ngọt."
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Nice to meet you.",
+    "vi": "Rất vui được gặp bạn.",
+    "use": "Chào khi gặp lần đầu."
+   },
+   {
+    "en": "Can I get you anything to drink?",
+    "vi": "Quý khách dùng gì không?",
+    "use": "Nhân viên hỏi khách."
+   },
+   {
+    "en": "I'll have coffee please.",
+    "vi": "Cho tôi cà phê.",
+    "use": "Gọi món lịch sự."
+   },
+   {
+    "en": "Would you like sugar and milk?",
+    "vi": "Bạn có muốn đường và sữa không?",
+    "use": "Hỏi gia vị."
+   },
+   {
+    "en": "We don't have any orange juice.",
+    "vi": "Chúng tôi không còn nước cam.",
+    "use": "Báo hết món."
+   }
+  ],
+  "mistakes": [
+   "Dùng I'll have để gọi món, không nói “I want” quá thẳng với người phục vụ.",
+   "Dùng any trong câu phủ định: “We don't have any juice”, không nói “some juice”.",
+   "Sau Would you like dùng danh từ hoặc to + V: “Would you like some milk?”."
+  ]
+ },
+ "015": {
+  "topic": "Gợi ý món ăn và hỏi sở thích",
+  "level": "Sơ cấp",
+  "summary": "Hội thoại hỏi và gợi ý món cho bữa sáng như pancake, trứng, omelet, trái cây. Bạn học cách hỏi sở thích và đưa ra gợi ý.",
+  "points": [
+   {
+    "title": "Hỏi sở thích ăn uống",
+    "formula": "What do you like to + V …?",
+    "explain": "Dùng What do you like to eat for breakfast? để hỏi thói quen ưa thích. Trả lời: I like + danh từ / I like to + V.",
+    "examples": [
+     {
+      "line": 1,
+      "en": "What do you like to eat for breakfast?"
+     },
+     {
+      "line": 2,
+      "en": "I like a large breakfast."
+     },
+     {
+      "line": 3,
+      "en": "I like a large lunch."
+     }
+    ],
+    "extra": [
+     {
+      "en": "What do you like to drink in the morning?",
+      "vi": "Buổi sáng bạn thích uống gì?"
+     }
+    ]
+   },
+   {
+    "title": "Gợi ý với could và recommend",
+    "formula": "You could + V; What do you recommend?",
+    "explain": "You could + động từ nguyên mẫu là gợi ý lịch sự. What do you recommend …? dùng để xin gợi ý. Recommend là gợi ý, giới thiệu.",
+    "examples": [
+     {
+      "line": 5,
+      "en": "Anyway, what do you recommend for breakfast?"
+     },
+     {
+      "line": 11,
+      "en": "You could have a cup of coffee and a blueberry muffin."
+     }
+    ],
+    "extra": [
+     {
+      "en": "You could try the soup.",
+      "vi": "Bạn có thể thử món súp."
+     }
+    ]
+   },
+   {
+    "title": "Câu hỏi với do you know what",
+    "formula": "Do you know what + S + V?",
+    "explain": "Câu hỏi lồng: sau what dùng trật tự câu khẳng định, không đảo. Trả lời: Yes, I do. So, what will you get? dùng will để hỏi quyết định.",
+    "examples": [
+     {
+      "line": 13,
+      "en": "So, do you know what you want to get?"
+     },
+     {
+      "line": 14,
+      "en": "Yes, I do. And thank you for your recommendations."
+     },
+     {
+      "line": 15,
+      "en": "You're welcome. So, what will you get?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "Do you know where he lives?",
+      "vi": "Bạn có biết anh ấy sống ở đâu không?"
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What do you like to eat for breakfast?",
+    "vi": "Bữa sáng bạn thích ăn gì?",
+    "use": "Hỏi sở thích."
+   },
+   {
+    "en": "What do you recommend for breakfast?",
+    "vi": "Bữa sáng bạn gợi ý món gì?",
+    "use": "Xin gợi ý."
+   },
+   {
+    "en": "You could have a cup of coffee and a blueberry muffin.",
+    "vi": "Bạn có thể uống cà phê và ăn bánh muffin việt quất.",
+    "use": "Gợi ý món."
+   },
+   {
+    "en": "So, do you know what you want to get?",
+    "vi": "Vậy bạn biết mình muốn gọi gì chưa?",
+    "use": "Hỏi quyết định."
+   },
+   {
+    "en": "You're welcome.",
+    "vi": "Không có chi.",
+    "use": "Đáp lời cảm ơn."
+   }
+  ],
+  "mistakes": [
+   "Sau could dùng nguyên mẫu: “You could have”, không nói “You could to have”.",
+   "Câu hỏi lồng không đảo: “Do you know what you want?”, không nói “Do you know what do you want?”.",
+   "Dùng for với bữa ăn: “for breakfast”, không nói “to breakfast”."
+  ]
+ },
+ "016": {
+  "topic": "Gọi món ở nhà hàng – would like, how many, what kind",
+  "level": "Sơ cấp",
+  "summary": "Hội thoại gọi món ăn sáng ở nhà hàng. Bài luyện Would you like, How many và What kind of để hỏi và gọi món.",
+  "points": [
+   {
+    "title": "Gọi món với would like",
+    "formula": "I'd like + món / Would you like + món?",
+    "explain": "I would like là cách gọi món lịch sự. Would you like … hỏi khách muốn gì. Hay dùng với danh từ hoặc to + V.",
+    "examples": [
+     {
+      "line": 13,
+      "en": "Would you like toast? Toast."
+     },
+     {
+      "line": 15,
+      "en": "Would you like anything else?"
+     },
+     {
+      "line": 19,
+      "en": "Fruit salad. How about you, Bob? What would you like to eat?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "I would like a salad, please.",
+      "vi": "Cho tôi một phần salad."
+     }
+    ]
+   },
+   {
+    "title": "Hỏi số lượng và loại",
+    "formula": "How many + N đếm được …? / What kind of + N …?",
+    "explain": "How many hỏi số lượng danh từ đếm được số nhiều. What kind of hỏi loại. Trả lời bằng số hoặc tên loại.",
+    "examples": [
+     {
+      "line": 10,
+      "en": "Yes, how many would you like?"
+     },
+     {
+      "line": 11,
+      "en": "Three please. And bacon."
+     },
+     {
+      "line": 26,
+      "en": "Okay. One hamburger. What kind of ice cream do you want?"
+     }
+    ],
+    "extra": [
+     {
+      "en": "How many eggs would you like?",
+      "vi": "Bạn muốn mấy quả trứng?"
+     }
+    ]
+   },
+   {
+    "title": "Do you have …? và thói quen với usually",
+    "formula": "Do you have any …? / I usually like to + V",
+    "explain": "Do you have + danh từ để hỏi quán có món đó không. Usually đứng trước động từ chính, chỉ thói quen thường làm.",
+    "examples": [
+     {
+      "line": 6,
+      "en": "Um, I usually like to have an omelet."
+     },
+     {
+      "line": 9,
+      "en": "Do you have pancakes?"
+     },
+     {
+      "line": 16,
+      "en": "Do you have any fresh fruit? Yes."
+     }
+    ],
+    "extra": [
+     {
+      "en": "Do you have any tea?",
+      "vi": "Bạn có trà không?"
+     }
+    ]
+   }
+  ],
+  "phrases": [
+   {
+    "en": "You guys ready to order?",
+    "vi": "Các bạn sẵn sàng gọi món chưa?",
+    "use": "Nhân viên hỏi khách."
+   },
+   {
+    "en": "What would you like to eat?",
+    "vi": "Bạn muốn ăn gì?",
+    "use": "Hỏi món."
+   },
+   {
+    "en": "I would like hamburger and ice cream, please.",
+    "vi": "Cho tôi bánh hamburger và kem.",
+    "use": "Gọi món lịch sự."
+   },
+   {
+    "en": "How many would you like?",
+    "vi": "Bạn muốn bao nhiêu?",
+    "use": "Hỏi số lượng."
+   },
+   {
+    "en": "What kind of ice cream do you want?",
+    "vi": "Bạn muốn loại kem nào?",
+    "use": "Hỏi loại."
+   }
+  ],
+  "mistakes": [
+   "Sau would like dùng danh từ hoặc to + V: “I would like a hamburger” hoặc “I would like to eat”.",
+   "How many đi với danh từ đếm được số nhiều: “how many pancakes”.",
+   "Nói “a hamburger” (a trước phụ âm), “an omelet” (an trước nguyên âm)."
+  ]
+ }
+}

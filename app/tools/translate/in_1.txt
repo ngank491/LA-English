@@ -1,0 +1,555 @@
+### 001
+0	What did you do last night?
+1	I played football with my friends.
+2	Was it fun?
+3	It was very fun.
+4	And what did you do?
+5	I cooked dinner for my family.
+6	What did you cook?
+7	I cooked pasta and soup.
+8	past tense irregular I ran home
+9	you swam at home he slept at the hotel
+10	She drank at the pub.
+11	We ate at the restaurant.
+12	You bought food at the store.
+13	They sang at the church.
+14	Did you swim at the park?
+15	No, I didn't. I swam at home.
+16	Did he sleep at the hotel?
+17	Yes, he did.
+18	Did she drink at the restaurant?
+19	No, she didn't. She drank at the pub.
+20	Did you eat at the restaurant?
+21	Yes, we did.
+22	Did you buy food at the mall?
+23	No, we didn't. We bought food at the store.
+24	Did they sing at the church?
+25	Yes, they did.
+26	Did he drive home?
+27	No, he didn't. He walked.
+28	Did you eat breakfast?
+29	Yes, I did.
+30	Where did you swim yesterday?
+31	I swam at the park.
+32	Where did he sleep?
+33	He slept at the hotel.
+34	Where did she drink?
+35	She drank at the pub.
+36	Where did you eat?
+37	We ate at the restaurant.
+38	Where did you buy food?
+39	We bought food at the store.
+40	Where did they sing?
+41	They sang at the church.
+42	Where did you go this morning?
+43	I went to the market.
+44	When did you buy a car?
+45	I bought a car yesterday.
+46	When did you sell your car?
+47	I sold my car last week.
+48	When did they come?
+49	They came last week.
+50	When did he eat?
+51	He ate at one o'clock.
+52	What did you buy at the market?
+53	I bought some chicken and vegetables.
+54	What did they do yesterday?
+55	They went to the beach.
+56	What did she study?
+57	She studied biology.
+58	What did he say?
+59	He said no.
+### 003
+0	Dialog 6
+1	Do you like school?
+2	Yes, I do.
+3	What do you study?
+4	I study business.
+5	Do you like business?
+6	Yes, of course.
+7	What do you like about it?
+8	I like the money.
+9	And do you like homework?
+10	No!
+11	Live
+12	Where do you live?
+13	I live in Los Angeles.
+14	Where do you live?
+15	We live on First Street.
+16	Where do they live?
+17	They live on Pine Avenue.
+18	Where does he live?
+19	He lives in Tokyo.
+20	Where does she live?
+21	She lives in England.
+22	Do you live in Los Angeles?
+23	Yes, I do.
+24	Do you live on Main Street?
+25	No, we don't.
+26	Do they live on Pine Avenue?
+27	Yes, they do.
+28	Does she live in Australia?
+29	No, she doesn't.
+30	Does he live in Tokyo?
+31	Thank you.
+32	Yes.
+### 004
+0	Dialog 5
+1	What are you going to do tomorrow?
+2	I'm going to go play volleyball at the beach.
+3	Who are you going to go with?
+4	I'm going to go with my friends from the university.
+5	What are you going to do tomorrow?
+6	I'm going to stay home.
+7	Why are you going to stay home? Why don't you come with us?
+8	I'm going to do some work.
+9	future tense will
+10	I will go home.
+11	You will come to school.
+12	He will play tennis.
+13	She will swim.
+14	John will run.
+15	Mary will go to work.
+16	We will sing.
+17	They will run.
+18	When will you come to school?
+19	I'll come to school tomorrow.
+20	When will he play tennis?
+21	He'll play tennis tonight.
+22	When will she swim?
+23	She'll swim next week.
+24	When will John run?
+25	John will run this afternoon.
+26	When will Mary go to work?
+27	Mary will go to work next week.
+28	When will you sing?
+29	Will sing Tuesday evening.
+30	When will they run?
+31	They'll run tomorrow.
+32	Will you come to school?
+33	No, I will not.
+34	No, I won't.
+35	Will he play tennis?
+36	Yes, he will.
+37	Will she swim?
+38	No, she will not.
+39	No, she won't.
+40	Will John run?
+41	Yes, he will.
+42	Will Mary go to work?
+43	No, she will not.
+44	No, she won't.
+45	Will you sing?
+46	Yes, we will.
+47	Will they run?
+48	No, they will not.
+49	No, they won't.
+50	What will you do this morning?
+51	I'll go to school.
+52	What will he do tonight?
+53	He'll play tennis.
+54	What will she do next week?
+55	She'll swim.
+56	What will John do this afternoon?
+57	John'll run.
+58	What will Mary do next month?
+59	Mary'll go to work.
+60	What will you do Tuesday evening?
+61	We'll sing.
+62	What will they do tomorrow?
+63	They'll run.
+64	I like mountains.
+65	You like the beach.
+66	He likes the forest.
+67	She likes flowers.
+68	They like rivers.
+69	Do you like mountains?
+70	Yes, I do.
+71	Do they like mountains?
+72	No, they don't.
+73	Does he like the beach?
+74	No, he doesn't.
+75	Does she like flowers?
+76	Yes, she does.
+77	What kind of movies do you like?
+78	I like action movies.
+79	What kind of movies does she like?
+80	She likes scary movies.
+81	What kind of movies does he like?
+82	He likes dramatic movies.
+83	What kind of movies does Jane like?
+84	Jane likes science fiction movies.
+85	What kind of food do you like?
+86	I like Italian food.
+87	What kind of food does she like?
+88	She likes spicy food.
+89	What kind of food does he like?
+90	He likes Chinese food.
+91	What kind of food does Tom like?
+92	He likes all kinds of food.
+93	What do you like to eat for breakfast?
+94	I like to eat bread and drink coffee.
+95	What do you like to do on the weekends?
+96	I like to play badminton and go swimming.
+97	How do you like your eggs?
+98	I like them boiled.
+99	How do they like to travel?
+100	They like to travel by train.
+101	Who does she like?
+102	She likes Brad Pitt.
+103	Who do they like?
+104	They like Madonna.
+105	Do you like Brad Pitt?
+106	No.
+107	Do you like Madonna?
+108	Of course.
+109	Do you like her?
+110	Yes, I do.
+111	Do you like them?
+112	Yes, I do, but I don't like their dog.
+113	Does she like you?
+114	Yes, she does.
+115	Does he like Susan?
+116	Yes, he does.
+### 005
+0	Dialogue 3
+1	What did you do yesterday?
+2	I went to see a movie.
+3	What did you see?
+4	I saw Star Wars.
+5	Was it good?
+6	Yes, it was very exciting.
+7	What did you do?
+8	I went to eat with my family.
+9	Where did you go?
+10	We went to Sizzlers.
+11	Was the food good?
+12	Yes, it was good.
+### 006
+0	Dialogue four. What did you do today John? I went to the library and I read some
+1	books. What did you read? I read about dinosaurs. Did you eat lunch? Yes, I did.
+2	What did you eat? I ate pizza. Was it good? Yes, it was.
+3	future tense going to I am going to go home tomorrow
+4	I am going home tomorrow You are going to go to school next week
+5	You are going to school next week He is going to go to the store tonight
+6	He is going to the store tonight.
+7	She is going to go to work tomorrow.
+8	She is going to work tomorrow.
+9	John is going to go to the park this afternoon.
+10	John is going to the park this afternoon.
+11	Mary is going to go to the mall this evening.
+12	Mary is going to the mall this evening.
+13	We are going to go to Paris next month.
+14	We are going to Paris next month.
+15	You are going to go to New York next Monday.
+16	You are going to New York next Monday.
+17	They are going to go to the restaurant on Saturday.
+18	They are going to the restaurant on Saturday.
+19	What are you going to do next week?
+20	I'm going to school.
+21	What are you going to do next month?
+22	We're going to Paris.
+23	What are you going to do next Monday?
+24	I'm going to New York.
+25	What are they going to do Saturday?
+26	They're going to the restaurant.
+27	What is he going to do tonight?
+28	He's going to the store.
+29	What is she going to do tomorrow?
+30	She's going to work.
+31	What is John going to do this evening?
+32	He's going to the park.
+33	What is Mary going to do this morning?
+34	She's going to the mall.
+35	When are you going to swim?
+36	I'm going to swim this afternoon.
+37	When are you going to go?
+38	We're going to go this evening.
+39	When are they going to work?
+40	They're going to work Tuesday evening.
+41	When is he going to play tennis?
+42	He's going to play tennis tonight.
+43	When is she going to sing?
+44	She's going to sing Saturday.
+45	When is John going home?
+46	John's going home next month.
+47	When is Mary going to come?
+48	Mary's going to come next year.
+49	Are you going to eat?
+50	Yes, I am.
+51	Is he going to swim?
+52	No, he isn't.
+53	Is she going to come?
+54	Yes, she is.
+55	Is John going to sing?
+56	No, he isn't.
+57	Is Mary going to play tennis?
+58	Yes, she is.
+59	Are you going to work?
+60	No, we aren't.
+### 007
+0	Hello, where do you live?
+1	I live in London.
+2	Where do you live?
+3	I live in Birmingham.
+4	Do you like it?
+5	Yes it's all right.
+6	Do you like London?
+7	Yes, but I don't like the weather.
+8	Where do your parents live?
+9	They live in Oxford.
+10	Oh, I used to live in Oxford. I like it very much.
+11	Yes, I used to live there too. It's very beautiful.
+12	She's from England.
+13	We're from India.
+14	They're from Japan.
+15	Where are you from?
+16	I'm from New York.
+17	Where is he from?
+18	He's from Italy.
+19	Where are they from?
+20	They're from Japan.
+21	Where's Helen from?
+22	She's from England.
+23	Are you from England?
+24	No, I'm from Spain.
+25	Is she from America?
+26	Yes, she is.
+27	Are they from China?
+28	No, they're from Japan.
+29	Are you from India?
+30	Yes, we are.
+### 008
+0	Dialog 8.
+1	Hello.
+2	Hello.
+3	How are you today?
+4	I'm fine thanks.
+5	And you?
+6	Very well.
+7	Where are you from?
+8	I'm from Portland.
+9	And you?
+10	I'm from Medford.
+11	Oh, Medford is very beautiful.
+12	Yes, it is.
+13	Can
+14	I can cook Thai food.
+15	You can swim.
+16	He can play tennis.
+17	She can write very beautifully.
+18	We can play the guitar.
+19	They can speak Chinese.
+20	I can't jump high.
+21	You cannot cook Italian food.
+22	He cannot play snooker.
+23	She can't drive.
+24	We cannot sing.
+25	They can't speak Japanese.
+26	Can you swim?
+27	Yes, I can.
+28	Can they speak German?
+29	No, they can't.
+30	Can he play tennis?
+31	Yes, he can.
+32	Can she cook Italian food?
+33	No, she can't.
+34	Can John use a computer?
+35	Yes, he can.
+36	Can Susan drive?
+37	No, she can't.
+### 010
+0	dialogue 11 do you live in Los Angeles no I live in Chicago but I used to live
+1	in Los Angeles what did you do there I used to be an actor I used to be rich
+2	and famous
+3	Weather
+4	How's the weather today?
+5	It's rainy.
+6	How was the weather yesterday?
+7	It was sunny.
+8	How will the weather be?
+9	It'll be hot.
+10	How's the weather going to be?
+11	It's going to be snowy.
+12	Is it cold today?
+13	Yes, it is.
+14	Was it warm yesterday?
+15	No, it wasn't. It was chilly.
+16	Will it be cloudy tomorrow?
+17	Yes, it will.
+18	Is it going to be windy tomorrow?
+19	No, it won't.
+### 011
+0	Dialog 12. How's the weather today? It's a little rainy. Is it cold? No, it's cool
+1	but not cold. What was the weather like yesterday? It was sunny and pleasant.
+2	What will the weather be like tomorrow?
+3	It will be rainy.
+4	I want an apple.
+5	You want some medicine.
+6	They want some money.
+7	He wants a pencil.
+8	She wants some pencils.
+9	He wants a car.
+10	Do you want an apple?
+11	Yes, I do.
+12	Does she want some apples?
+13	No, she doesn't.
+14	Do you want a car?
+15	Yes, we do.
+16	Do they want some cars?
+17	No, they don't.
+18	I want to eat.
+19	You want to play.
+20	We want to study.
+21	They want to stay home.
+22	He wants to swim.
+23	She wants to run.
+24	Do you want to play?
+25	No, I don't.
+26	Do you want to study?
+27	Yes, we do.
+28	Do they want to go out?
+29	No, they don't.
+30	Does she want to sleep?
+31	No, she doesn't.
+32	Does he want to swim?
+33	Yes, he does.
+34	Do you want to play?
+### 012
+0	Unit 1. Making a phone call.
+1	Hello.
+2	Good morning. Is Albert there?
+3	This is Al. Al, this is Bob. What are you doing?
+4	Bob, I'm sleeping. What time is it?
+5	It's 8 a.m. Time to rise and shine.
+6	8 a.m.? Huh? Oh no, I'll be late for work.
+7	No, no, no, no. Today's Saturday. You do not have to work today.
+8	Saturday. That's right, no work today. That's good.
+9	Hey, are you free today?
+10	Today is Saturday. Yeah, I'm free.
+11	Would you like to do something together today?
+12	That sounds good. What do you want to do?
+13	I don't know. What do you want to do?
+14	Well, I don't know either. Why don't you come to my house and we'll think of something.
+15	Okay. I'll be there in about an hour.
+16	Okay. See you later.
+17	See ya, Al.
+18	Good morning. Is Albert there?
+19	What are you doing?
+20	Hey, are you free today?
+21	Would you like to do something together today?
+22	That sounds good.
+23	Uh, what do you want to do?
+24	Why don't you come to my house and we'll think of something.
+25	Okay, I'll be there in about an hour.
+### 013
+0	Unit 2. Visiting a friend.
+1	Hello, who is it?
+2	It's me, Bob.
+3	Hey, Bob. Come on in. I've been waiting for you.
+4	Hi.
+5	How are you?
+6	I'm okay.
+7	I'm still a little bit sleepy. I haven't had my coffee yet.
+8	I understand.
+9	Do you want something to drink?
+10	Do you have any fresh squeezed orange juice?
+11	No. I'm out of orange juice. Would you like some grape juice?
+12	Grape juice. That would be great.
+13	Oh, sorry. Out of grape juice, too.
+14	That's too bad.
+15	Have you had breakfast yet?
+16	No. Have you?
+17	No, I haven't. Are you hungry?
+18	Yes, I am. Let's go out and get something to eat.
+19	Okay. That sounds good. My aunt has a breakfast shop near here.
+20	Great. Let's go there.
+21	Okay. Let's go.
+22	Hey, Bob. Come on in. I've been waiting for you.
+23	do you want something to drink do you have any fresh squeezed orange juice no
+24	I'm out of orange juice would you like some grape juice have you had breakfast
+25	yet? Let's go out and get something to eat!
+### 014
+0	Hi, Al. How are you? I'm fine, thank you. And you? I'm doing good. Who's your friend?
+1	Oh, this is Bob. We went to school together. Bob, this is Juanita. Hi, nice to meet you, Juanita.
+2	Hi, nice to meet you too.
+3	You have a beautiful smile.
+4	Thank you. You're not that handsome, but you look okay.
+5	Wow, thanks. Juanita, is my aunt here?
+6	No, she isn't. She should be in around ten.
+7	Here's some menus. Thank you.
+8	Can I get you anything to drink?
+9	I'll have coffee please.
+10	Okay, would you like sugar and milk?
+11	I like my coffee black.
+12	Okay, one black coffee.
+13	I'll have fresh squeezed orange juice please.
+14	We don't have any orange juice. I'll be right back.
+15	Who's your friend?
+16	This is Bob. We went to school together.
+17	Hi. Nice to meet you, Juanita.
+18	Hi. Nice to meet you too.
+19	Can I get you anything to drink?
+20	Would you like sugar and milk?
+21	I like my coffee black
+### 015
+0	Unit 4. Breakfast recommendation.
+1	What do you like to eat for breakfast?
+2	I like a large breakfast.
+3	I like a large lunch.
+4	Large lunch makes me sleepy.
+5	Anyway, what do you recommend for breakfast?
+6	The pancakes are good. Pancakes. Delicious. What else? Um, do you like eggs? Yes, I like
+7	eggs. You could have some scrambled eggs with toast. Or sunny side up eggs. Yummy. Or sunny
+8	side up, right? Or an omelet? Omelets. I love omelets. Cheese omelets, ham omelets,
+9	vegetable omelets. Mmm. Mixed fruit. Mixed fruit with yogurt makes a good
+10	breakfast. That's right. And fruit has many vitamins too. What else? What else?
+11	You could have a cup of coffee and a blueberry muffin.
+12	Mmm, muffin. And a cup of coffee. Sounds good.
+13	So, do you know what you want to get?
+14	Yes, I do. And thank you for your recommendations.
+15	You're welcome. So, what will you get?
+16	a hamburger, a hamburger, yes, and ice cream.
+17	What do you like to eat for breakfast? What do you recommend for breakfast? Do you
+18	like eggs, mixed fruit with yogurt makes a good breakfast. So, do you know what you want
+19	to get? Yes, I do. And thank you for your recommendation. You're welcome. So, what
+20	when you get.
+### 016
+0	Unit 5, ordering food.
+1	Here is your coffee, Al.
+2	Thank you.
+3	And here's your water.
+4	Thank you. You guys ready to order?
+5	What do you like to have for breakfast?
+6	Um, I usually like to have an omelet.
+7	Hmm, that sounds good. I'll have a cheese omelet.
+8	Okay, one omelet.
+9	Do you have pancakes?
+10	Yes, how many would you like?
+11	Three please. And bacon.
+12	Three pancakes and bacon.
+13	Would you like toast? Toast.
+14	Toast sounds good. Yes. Three pieces of toast.
+15	Would you like anything else?
+16	Do you have any fresh fruit? Yes.
+17	Today we have fruit salad.
+18	Okay, fruit salad and that's all.
+19	Fruit salad. How about you, Bob? What would you like to eat?
+20	I would like hamburger and ice cream.
+21	Excuse me?
+22	I would like hamburger and ice cream, please.
+23	A hamburger and ice cream for breakfast?
+24	Are you crazy?
+25	No, I'm hungry.
+26	Okay. One hamburger. What kind of ice cream do you want?
+27	What kind of ice cream do you have?
+28	Let's see. We have chocolate, vanilla, and strawberry.
+29	Vanilla, please.
+30	Vanilla. Okay.
+31	What do you like to have for breakfast?
+32	Um, I usually like to have an omelet.
+33	That sounds good. I'll have a cheese omelet.
+34	Do you have pancakes?
+35	Yes, how many would you like?
+36	How about you Bob, what would you like to eat?
+37	What kind of ice cream do you want?

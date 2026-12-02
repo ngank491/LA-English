@@ -1,0 +1,541 @@
+001	0	Tối qua bạn đã làm gì?
+001	1	Tôi chơi bóng đá với bạn bè.
+001	2	Có vui không?
+001	3	Rất vui.
+001	4	Còn bạn thì làm gì?
+001	5	Tôi nấu bữa tối cho gia đình.
+001	6	Bạn đã nấu món gì?
+001	7	Tôi nấu mì ống và súp.
+001	8	Thì quá khứ bất quy tắc: Tôi chạy về nhà.
+001	9	Bạn bơi ở nhà, anh ấy ngủ ở khách sạn.
+001	10	Cô ấy uống ở quán rượu.
+001	11	Chúng tôi ăn ở nhà hàng.
+001	12	Bạn đã mua đồ ăn ở cửa hàng.
+001	13	Họ hát ở nhà thờ.
+001	14	Bạn có bơi ở công viên không?
+001	15	Không. Tôi bơi ở nhà.
+001	16	Anh ấy có ngủ ở khách sạn không?
+001	17	Có, anh ấy có ngủ ở đó.
+001	18	Cô ấy có uống ở nhà hàng không?
+001	19	Không. Cô ấy uống ở quán rượu.
+001	20	Bạn có ăn ở nhà hàng không?
+001	21	Có, chúng tôi có ăn ở đó.
+001	22	Bạn có mua đồ ăn ở trung tâm mua sắm không?
+001	23	Không. Chúng tôi mua đồ ăn ở cửa hàng.
+001	24	Họ có hát ở nhà thờ không?
+001	25	Có, họ có hát ở đó.
+001	26	Anh ấy có lái xe về nhà không?
+001	27	Không. Anh ấy đi bộ.
+001	28	Bạn đã ăn sáng chưa?
+001	29	Rồi, tôi ăn rồi.
+001	30	Hôm qua bạn bơi ở đâu?
+001	31	Tôi bơi ở công viên.
+001	32	Anh ấy đã ngủ ở đâu?
+001	33	Anh ấy ngủ ở khách sạn.
+001	34	Cô ấy đã uống ở đâu?
+001	35	Cô ấy uống ở quán rượu.
+001	36	Bạn đã ăn ở đâu?
+001	37	Chúng tôi ăn ở nhà hàng.
+001	38	Bạn đã mua đồ ăn ở đâu?
+001	39	Chúng tôi mua đồ ăn ở cửa hàng.
+001	40	Họ đã hát ở đâu?
+001	41	Họ hát ở nhà thờ.
+001	42	Sáng nay bạn đã đi đâu?
+001	43	Tôi đã đi chợ.
+001	44	Bạn mua xe hơi khi nào?
+001	45	Tôi mua xe hôm qua.
+001	46	Bạn bán xe của mình khi nào?
+001	47	Tôi bán xe tuần trước.
+001	48	Họ đến khi nào?
+001	49	Họ đến vào tuần trước.
+001	50	Anh ấy ăn lúc nào?
+001	51	Anh ấy ăn lúc một giờ.
+001	52	Bạn đã mua gì ở chợ?
+001	53	Tôi mua một ít thịt gà và rau.
+001	54	Hôm qua họ đã làm gì?
+001	55	Họ đã đi biển.
+001	56	Cô ấy đã học môn gì?
+001	57	Cô ấy học môn sinh học.
+001	58	Anh ấy đã nói gì?
+001	59	Anh ấy nói không.
+003	0	Hội thoại 6
+003	1	Bạn có thích trường học không?
+003	2	Có, tôi thích.
+003	3	Bạn học ngành gì?
+003	4	Tôi học kinh doanh.
+003	5	Bạn có thích kinh doanh không?
+003	6	Có, dĩ nhiên rồi.
+003	7	Bạn thích điều gì ở nó?
+003	8	Tôi thích tiền.
+003	9	Còn bạn có thích bài tập về nhà không?
+003	10	Không!
+003	11	Sống
+003	12	Bạn sống ở đâu?
+003	13	Tôi sống ở Los Angeles.
+003	14	Các bạn sống ở đâu?
+003	15	Chúng tôi sống ở Đường First.
+003	16	Họ sống ở đâu?
+003	17	Họ sống ở Đại lộ Pine.
+003	18	Anh ấy sống ở đâu?
+003	19	Anh ấy sống ở Tokyo.
+003	20	Cô ấy sống ở đâu?
+003	21	Cô ấy sống ở Anh.
+003	22	Bạn có sống ở Los Angeles không?
+003	23	Có, tôi có.
+003	24	Bạn có sống ở Đường Main không?
+003	25	Không, chúng tôi không.
+003	26	Họ có sống ở Đại lộ Pine không?
+003	27	Có, họ có.
+003	28	Cô ấy có sống ở Úc không?
+003	29	Không, cô ấy không.
+003	30	Anh ấy có sống ở Tokyo không?
+003	31	Cảm ơn bạn.
+003	32	Có.
+004	0	Hội thoại 5
+004	1	Ngày mai bạn định làm gì?
+004	2	Tôi định đi chơi bóng chuyền ở bãi biển.
+004	3	Bạn định đi với ai?
+004	4	Tôi định đi với các bạn ở trường đại học.
+004	5	Ngày mai bạn định làm gì?
+004	6	Tôi định ở nhà.
+004	7	Sao bạn lại định ở nhà? Sao bạn không đi với chúng tôi?
+004	8	Tôi định làm một ít việc.
+004	9	Thì tương lai với will
+004	10	Tôi sẽ về nhà.
+004	11	Bạn sẽ đến trường.
+004	12	Anh ấy sẽ chơi tennis.
+004	13	Cô ấy sẽ đi bơi.
+004	14	John sẽ chạy bộ.
+004	15	Mary sẽ đi làm.
+004	16	Chúng tôi sẽ hát.
+004	17	Họ sẽ chạy.
+004	18	Khi nào bạn sẽ đến trường?
+004	19	Ngày mai tôi sẽ đến trường.
+004	20	Khi nào anh ấy sẽ chơi tennis?
+004	21	Tối nay anh ấy sẽ chơi tennis.
+004	22	Khi nào cô ấy sẽ đi bơi?
+004	23	Tuần sau cô ấy sẽ đi bơi.
+004	24	Khi nào John sẽ chạy bộ?
+004	25	Chiều nay John sẽ chạy bộ.
+004	26	Khi nào Mary sẽ đi làm?
+004	27	Tuần sau Mary sẽ đi làm.
+004	28	Khi nào bạn sẽ hát?
+004	29	Chúng tôi sẽ hát vào tối thứ Ba.
+004	30	Khi nào họ sẽ chạy?
+004	31	Ngày mai họ sẽ chạy.
+004	32	Bạn sẽ đến trường chứ?
+004	33	Không, tôi sẽ không đến.
+004	34	Không, tôi sẽ không.
+004	35	Anh ấy sẽ chơi tennis chứ?
+004	36	Có, anh ấy sẽ chơi.
+004	37	Cô ấy sẽ đi bơi chứ?
+004	38	Không, cô ấy sẽ không đi.
+004	39	Không, cô ấy sẽ không.
+004	40	John sẽ chạy bộ chứ?
+004	41	Có, anh ấy sẽ chạy.
+004	42	Mary sẽ đi làm chứ?
+004	43	Không, cô ấy sẽ không đi.
+004	44	Không, cô ấy sẽ không.
+004	45	Bạn sẽ hát chứ?
+004	46	Có, chúng tôi sẽ hát.
+004	47	Họ sẽ chạy chứ?
+004	48	Không, họ sẽ không chạy.
+004	49	Không, họ sẽ không.
+004	50	Sáng nay bạn sẽ làm gì?
+004	51	Tôi sẽ đi học.
+004	52	Tối nay anh ấy sẽ làm gì?
+004	53	Anh ấy sẽ chơi tennis.
+004	54	Tuần sau cô ấy sẽ làm gì?
+004	55	Cô ấy sẽ đi bơi.
+004	56	Chiều nay John sẽ làm gì?
+004	57	John sẽ chạy bộ.
+004	58	Tháng sau Mary sẽ làm gì?
+004	59	Mary sẽ đi làm.
+004	60	Tối thứ Ba bạn sẽ làm gì?
+004	61	Chúng tôi sẽ hát.
+004	62	Ngày mai họ sẽ làm gì?
+004	63	Họ sẽ chạy.
+004	64	Tôi thích núi.
+004	65	Bạn thích bãi biển.
+004	66	Anh ấy thích rừng.
+004	67	Cô ấy thích hoa.
+004	68	Họ thích sông.
+004	69	Bạn có thích núi không?
+004	70	Có, tôi thích.
+004	71	Họ có thích núi không?
+004	72	Không, họ không thích.
+004	73	Anh ấy có thích bãi biển không?
+004	74	Không, anh ấy không thích.
+004	75	Cô ấy có thích hoa không?
+004	76	Có, cô ấy thích.
+004	77	Bạn thích thể loại phim nào?
+004	78	Tôi thích phim hành động.
+004	79	Cô ấy thích thể loại phim nào?
+004	80	Cô ấy thích phim kinh dị.
+004	81	Anh ấy thích thể loại phim nào?
+004	82	Anh ấy thích phim chính kịch.
+004	83	Jane thích thể loại phim nào?
+004	84	Jane thích phim khoa học viễn tưởng.
+004	85	Bạn thích loại đồ ăn nào?
+004	86	Tôi thích đồ ăn Ý.
+004	87	Cô ấy thích loại đồ ăn nào?
+004	88	Cô ấy thích đồ ăn cay.
+004	89	Anh ấy thích loại đồ ăn nào?
+004	90	Anh ấy thích đồ ăn Trung Quốc.
+004	91	Tom thích loại đồ ăn nào?
+004	92	Anh ấy thích đủ loại đồ ăn.
+004	93	Bạn thích ăn gì vào bữa sáng?
+004	94	Tôi thích ăn bánh mì và uống cà phê.
+004	95	Cuối tuần bạn thích làm gì?
+004	96	Tôi thích chơi cầu lông và đi bơi.
+004	97	Bạn thích trứng làm thế nào?
+004	98	Tôi thích trứng luộc.
+004	99	Họ thích đi du lịch bằng gì?
+004	100	Họ thích đi du lịch bằng tàu hỏa.
+004	101	Cô ấy thích ai?
+004	102	Cô ấy thích Brad Pitt.
+004	103	Họ thích ai?
+004	104	Họ thích Madonna.
+004	105	Bạn có thích Brad Pitt không?
+004	106	Không.
+004	107	Bạn có thích Madonna không?
+004	108	Dĩ nhiên rồi.
+004	109	Bạn có thích cô ấy không?
+004	110	Có, tôi thích.
+004	111	Bạn có thích họ không?
+004	112	Có, tôi thích, nhưng tôi không thích con chó của họ.
+004	113	Cô ấy có thích bạn không?
+004	114	Có, cô ấy thích.
+004	115	Anh ấy có thích Susan không?
+004	116	Có, anh ấy thích.
+005	0	Hội thoại 3
+005	1	Hôm qua bạn đã làm gì?
+005	2	Tôi đã đi xem phim.
+005	3	Bạn đã xem phim gì?
+005	4	Tôi xem Star Wars.
+005	5	Phim hay không?
+005	6	Có, rất hấp dẫn.
+005	7	Còn bạn đã làm gì?
+005	8	Tôi đã đi ăn với gia đình.
+005	9	Bạn đã đi đâu?
+005	10	Chúng tôi đã đến Sizzlers.
+005	11	Đồ ăn có ngon không?
+005	12	Có, ngon lắm.
+006	0	Hội thoại bốn. Hôm nay bạn đã làm gì, John? Tôi đã đến thư viện và đọc vài cuốn
+006	1	sách. Bạn đã đọc gì? Tôi đọc về khủng long. Bạn đã ăn trưa chưa? Rồi, tôi ăn rồi.
+006	2	Bạn đã ăn gì? Tôi ăn pizza. Có ngon không? Có, ngon.
+006	3	Thì tương lai với going to: Ngày mai tôi sẽ về nhà
+006	4	Ngày mai tôi sẽ về nhà. Tuần sau bạn sẽ đi học.
+006	5	Tuần sau bạn sẽ đi học. Tối nay anh ấy sẽ đến cửa hàng.
+006	6	Tối nay anh ấy sẽ đến cửa hàng.
+006	7	Ngày mai cô ấy sẽ đi làm.
+006	8	Ngày mai cô ấy sẽ đi làm.
+006	9	Chiều nay John sẽ đến công viên.
+006	10	Chiều nay John sẽ đến công viên.
+006	11	Tối nay Mary sẽ đến trung tâm mua sắm.
+006	12	Tối nay Mary sẽ đến trung tâm mua sắm.
+006	13	Tháng sau chúng tôi sẽ đi Paris.
+006	14	Tháng sau chúng tôi sẽ đi Paris.
+006	15	Thứ Hai tới bạn sẽ đi New York.
+006	16	Thứ Hai tới bạn sẽ đi New York.
+006	17	Thứ Bảy họ sẽ đến nhà hàng.
+006	18	Thứ Bảy họ sẽ đến nhà hàng.
+006	19	Tuần sau bạn định làm gì?
+006	20	Tôi sẽ đi học.
+006	21	Tháng sau bạn định làm gì?
+006	22	Chúng tôi sẽ đi Paris.
+006	23	Thứ Hai tới bạn định làm gì?
+006	24	Tôi sẽ đi New York.
+006	25	Thứ Bảy họ định làm gì?
+006	26	Họ sẽ đến nhà hàng.
+006	27	Tối nay anh ấy định làm gì?
+006	28	Anh ấy sẽ đến cửa hàng.
+006	29	Ngày mai cô ấy định làm gì?
+006	30	Cô ấy sẽ đi làm.
+006	31	Tối nay John định làm gì?
+006	32	Anh ấy sẽ đến công viên.
+006	33	Sáng nay Mary định làm gì?
+006	34	Cô ấy sẽ đến trung tâm mua sắm.
+006	35	Khi nào bạn định đi bơi?
+006	36	Chiều nay tôi sẽ đi bơi.
+006	37	Khi nào bạn định đi?
+006	38	Tối nay chúng tôi sẽ đi.
+006	39	Khi nào họ sẽ đi làm?
+006	40	Họ sẽ đi làm vào tối thứ Ba.
+006	41	Khi nào anh ấy sẽ chơi tennis?
+006	42	Tối nay anh ấy sẽ chơi tennis.
+006	43	Khi nào cô ấy sẽ hát?
+006	44	Cô ấy sẽ hát vào thứ Bảy.
+006	45	Khi nào John về nhà?
+006	46	Tháng sau John sẽ về nhà.
+006	47	Khi nào Mary sẽ đến?
+006	48	Năm sau Mary sẽ đến.
+006	49	Bạn định ăn không?
+006	50	Có, tôi định ăn.
+006	51	Anh ấy định đi bơi không?
+006	52	Không, anh ấy không.
+006	53	Cô ấy định đến không?
+006	54	Có, cô ấy định đến.
+006	55	John định hát không?
+006	56	Không, anh ấy không.
+006	57	Mary định chơi tennis không?
+006	58	Có, cô ấy định chơi.
+006	59	Bạn định đi làm không?
+006	60	Không, chúng tôi không.
+007	0	Xin chào, bạn sống ở đâu?
+007	1	Tôi sống ở London.
+007	2	Còn bạn sống ở đâu?
+007	3	Tôi sống ở Birmingham.
+007	4	Bạn có thích nơi đó không?
+007	5	Cũng được.
+007	6	Bạn có thích London không?
+007	7	Có, nhưng tôi không thích thời tiết.
+007	8	Bố mẹ bạn sống ở đâu?
+007	9	Họ sống ở Oxford.
+007	10	Ồ, tôi từng sống ở Oxford. Tôi rất thích nơi đó.
+007	11	Vâng, tôi cũng từng sống ở đó. Nơi đó rất đẹp.
+007	12	Cô ấy đến từ Anh.
+007	13	Chúng tôi đến từ Ấn Độ.
+007	14	Họ đến từ Nhật Bản.
+007	15	Bạn đến từ đâu?
+007	16	Tôi đến từ New York.
+007	17	Anh ấy đến từ đâu?
+007	18	Anh ấy đến từ Ý.
+007	19	Họ đến từ đâu?
+007	20	Họ đến từ Nhật Bản.
+007	21	Helen đến từ đâu?
+007	22	Cô ấy đến từ Anh.
+007	23	Bạn đến từ Anh phải không?
+007	24	Không, tôi đến từ Tây Ban Nha.
+007	25	Cô ấy đến từ Mỹ phải không?
+007	26	Đúng vậy.
+007	27	Họ đến từ Trung Quốc phải không?
+007	28	Không, họ đến từ Nhật Bản.
+007	29	Các bạn đến từ Ấn Độ phải không?
+007	30	Đúng vậy, chúng tôi đến từ Ấn Độ.
+008	0	Hội thoại 8.
+008	1	Xin chào.
+008	2	Xin chào.
+008	3	Hôm nay bạn khỏe không?
+008	4	Tôi khỏe, cảm ơn.
+008	5	Còn bạn thì sao?
+008	6	Rất tốt.
+008	7	Bạn đến từ đâu?
+008	8	Tôi đến từ Portland.
+008	9	Còn bạn?
+008	10	Tôi đến từ Medford.
+008	11	Ồ, Medford rất đẹp.
+008	12	Vâng, đúng vậy.
+008	13	Có thể (can)
+008	14	Tôi có thể nấu món Thái.
+008	15	Bạn có thể bơi.
+008	16	Anh ấy có thể chơi tennis.
+008	17	Cô ấy có thể viết rất đẹp.
+008	18	Chúng tôi có thể chơi guitar.
+008	19	Họ có thể nói tiếng Trung.
+008	20	Tôi không thể nhảy cao.
+008	21	Bạn không thể nấu món Ý.
+008	22	Anh ấy không thể chơi bi-a snooker.
+008	23	Cô ấy không biết lái xe.
+008	24	Chúng tôi không thể hát.
+008	25	Họ không thể nói tiếng Nhật.
+008	26	Bạn biết bơi không?
+008	27	Có, tôi biết.
+008	28	Họ có nói được tiếng Đức không?
+008	29	Không, họ không nói được.
+008	30	Anh ấy có chơi được tennis không?
+008	31	Có, anh ấy chơi được.
+008	32	Cô ấy có nấu được món Ý không?
+008	33	Không, cô ấy không nấu được.
+008	34	John có biết dùng máy tính không?
+008	35	Có, anh ấy biết.
+008	36	Susan có biết lái xe không?
+008	37	Không, cô ấy không biết.
+010	0	Hội thoại 11: Bạn có sống ở Los Angeles không? Không, tôi sống ở Chicago nhưng trước đây tôi từng sống
+010	1	ở Los Angeles. Bạn đã làm gì ở đó? Tôi từng là diễn viên. Tôi từng giàu có
+010	2	và nổi tiếng.
+010	3	Thời tiết
+010	4	Hôm nay thời tiết thế nào?
+010	5	Trời mưa.
+010	6	Hôm qua thời tiết thế nào?
+010	7	Trời nắng.
+010	8	Thời tiết sẽ thế nào?
+010	9	Trời sẽ nóng.
+010	10	Thời tiết sắp tới sẽ thế nào?
+010	11	Trời sắp có tuyết.
+010	12	Hôm nay trời có lạnh không?
+010	13	Có, lạnh.
+010	14	Hôm qua trời có ấm không?
+010	15	Không, không ấm. Trời se lạnh.
+010	16	Ngày mai trời có nhiều mây không?
+010	17	Có, sẽ có mây.
+010	18	Ngày mai trời có gió không?
+010	19	Không, sẽ không có gió.
+011	0	Hội thoại 12. Hôm nay thời tiết thế nào? Hơi mưa một chút. Trời có lạnh không? Không, mát
+011	1	nhưng không lạnh. Hôm qua thời tiết thế nào? Trời nắng và dễ chịu.
+011	2	Ngày mai thời tiết sẽ thế nào?
+011	3	Trời sẽ mưa.
+011	4	Tôi muốn một quả táo.
+011	5	Bạn muốn một ít thuốc.
+011	6	Họ muốn một ít tiền.
+011	7	Anh ấy muốn một cây bút chì.
+011	8	Cô ấy muốn một ít bút chì.
+011	9	Anh ấy muốn một chiếc xe hơi.
+011	10	Bạn có muốn một quả táo không?
+011	11	Có, tôi muốn.
+011	12	Cô ấy có muốn một ít táo không?
+011	13	Không, cô ấy không muốn.
+011	14	Bạn có muốn một chiếc xe hơi không?
+011	15	Có, chúng tôi muốn.
+011	16	Họ có muốn một ít xe hơi không?
+011	17	Không, họ không muốn.
+011	18	Tôi muốn ăn.
+011	19	Bạn muốn chơi.
+011	20	Chúng tôi muốn học.
+011	21	Họ muốn ở nhà.
+011	22	Anh ấy muốn đi bơi.
+011	23	Cô ấy muốn chạy.
+011	24	Bạn có muốn chơi không?
+011	25	Không, tôi không muốn.
+011	26	Bạn có muốn học không?
+011	27	Có, chúng tôi muốn.
+011	28	Họ có muốn ra ngoài chơi không?
+011	29	Không, họ không muốn.
+011	30	Cô ấy có muốn ngủ không?
+011	31	Không, cô ấy không muốn.
+011	32	Anh ấy có muốn đi bơi không?
+011	33	Có, anh ấy muốn.
+011	34	Bạn có muốn chơi không?
+012	0	Bài 1. Gọi điện thoại.
+012	1	Alo.
+012	2	Chào buổi sáng. Albert có ở đó không?
+012	3	Al đây. Al, Bob đây. Bạn đang làm gì vậy?
+012	4	Bob à, tôi đang ngủ. Mấy giờ rồi?
+012	5	Tám giờ sáng. Đến lúc dậy rồi.
+012	6	Tám giờ sáng á? Hả? Ôi không, tôi sẽ đi làm trễ mất.
+012	7	Không, không, không. Hôm nay là thứ Bảy. Bạn không phải đi làm hôm nay.
+012	8	Thứ Bảy. Đúng rồi, hôm nay không phải đi làm. Tốt quá.
+012	9	Này, hôm nay bạn rảnh không?
+012	10	Hôm nay là thứ Bảy. Ừ, tôi rảnh.
+012	11	Hôm nay bạn có muốn cùng làm gì đó không?
+012	12	Nghe hay đấy. Bạn muốn làm gì?
+012	13	Tôi không biết. Bạn muốn làm gì?
+012	14	Ừm, tôi cũng không biết. Sao bạn không đến nhà tôi rồi chúng ta nghĩ xem làm gì?
+012	15	Được. Khoảng một tiếng nữa tôi sẽ tới.
+012	16	Được. Gặp lại sau nhé.
+012	17	Hẹn gặp lại, Al.
+012	18	Chào buổi sáng. Albert có ở đó không?
+012	19	Bạn đang làm gì vậy?
+012	20	Này, hôm nay bạn rảnh không?
+012	21	Hôm nay bạn có muốn cùng làm gì đó không?
+012	22	Nghe hay đấy.
+012	23	Ừm, bạn muốn làm gì?
+012	24	Sao bạn không đến nhà tôi rồi chúng ta nghĩ xem làm gì?
+012	25	Được, khoảng một tiếng nữa tôi sẽ tới.
+013	0	Bài 2. Đến thăm một người bạn.
+013	1	Xin chào, ai đấy?
+013	2	Là tôi, Bob.
+013	3	Chào Bob. Vào đi. Tôi đã đợi bạn nãy giờ.
+013	4	Chào.
+013	5	Bạn khỏe không?
+013	6	Tôi ổn.
+013	7	Tôi vẫn còn hơi buồn ngủ. Tôi chưa uống cà phê.
+013	8	Tôi hiểu.
+013	9	Bạn có muốn uống gì không?
+013	10	Bạn có nước cam vắt tươi không?
+013	11	Không. Tôi hết nước cam rồi. Bạn có muốn nước nho không?
+013	12	Nước nho. Tuyệt quá.
+013	13	Ồ, xin lỗi. Nước nho cũng hết rồi.
+013	14	Tiếc thật.
+013	15	Bạn đã ăn sáng chưa?
+013	16	Chưa. Còn bạn?
+013	17	Chưa, tôi chưa. Bạn có đói không?
+013	18	Có. Chúng ta ra ngoài ăn gì đó đi.
+013	19	Được. Nghe hay đấy. Dì tôi có một quán bữa sáng gần đây.
+013	20	Tuyệt. Mình đến đó đi.
+013	21	Được. Đi thôi.
+013	22	Chào Bob. Vào đi. Tôi đã đợi bạn nãy giờ.
+013	23	Bạn có muốn uống gì không? Bạn có nước cam vắt tươi không? Không,
+013	24	tôi hết nước cam rồi. Bạn có muốn nước nho không? Bạn đã ăn sáng
+013	25	chưa? Chúng ta ra ngoài ăn gì đó đi!
+014	0	Chào Al. Bạn khỏe không? Tôi khỏe, cảm ơn. Còn bạn? Tôi vẫn ổn. Bạn của bạn là ai vậy?
+014	1	Ồ, đây là Bob. Chúng tôi học cùng trường. Bob, đây là Juanita. Chào, rất vui được gặp bạn, Juanita.
+014	2	Chào, tôi cũng rất vui được gặp bạn.
+014	3	Bạn có nụ cười thật đẹp.
+014	4	Cảm ơn. Bạn không đẹp trai lắm, nhưng trông cũng được.
+014	5	Chà, cảm ơn. Juanita, dì tôi có ở đây không?
+014	6	Không, bà ấy không có ở đây. Khoảng mười giờ bà ấy sẽ vào.
+014	7	Đây là thực đơn. Cảm ơn bạn.
+014	8	Bạn muốn uống gì không?
+014	9	Tôi muốn một ly cà phê.
+014	10	Được, bạn có muốn thêm đường và sữa không?
+014	11	Tôi thích uống cà phê đen.
+014	12	Được, một cà phê đen.
+014	13	Tôi muốn một ly nước cam vắt tươi.
+014	14	Chúng tôi không có nước cam. Tôi sẽ quay lại ngay.
+014	15	Bạn của bạn là ai vậy?
+014	16	Đây là Bob. Chúng tôi học cùng trường.
+014	17	Chào. Rất vui được gặp bạn, Juanita.
+014	18	Chào. Tôi cũng rất vui được gặp bạn.
+014	19	Bạn muốn uống gì không?
+014	20	Bạn có muốn thêm đường và sữa không?
+014	21	Tôi thích uống cà phê đen.
+015	0	Bài 4. Gợi ý bữa sáng.
+015	1	Bạn thích ăn gì vào bữa sáng?
+015	2	Tôi thích bữa sáng thịnh soạn.
+015	3	Tôi thích bữa trưa thịnh soạn.
+015	4	Bữa trưa thịnh soạn làm tôi buồn ngủ.
+015	5	Dù sao thì, bạn gợi ý món gì cho bữa sáng?
+015	6	Bánh kếp rất ngon. Bánh kếp. Ngon tuyệt. Còn gì nữa? Ừm, bạn có thích trứng không? Có, tôi thích
+015	7	trứng. Bạn có thể ăn trứng bác với bánh mì nướng. Hoặc trứng ốp la. Ngon đó. Hoặc ốp la, đúng không? Hay
+015	8	trứng cuộn? Trứng cuộn. Tôi rất thích trứng cuộn. Trứng cuộn phô mai, trứng cuộn giăm bông,
+015	9	trứng cuộn rau. Ừm. Trái cây trộn. Trái cây trộn với sữa chua là một
+015	10	bữa sáng ngon. Đúng vậy. Và trái cây cũng có nhiều vitamin. Còn gì nữa? Còn gì nữa?
+015	11	Bạn có thể uống một tách cà phê và ăn một chiếc bánh muffin việt quất.
+015	12	Ừm, bánh muffin. Và một tách cà phê. Nghe hay đấy.
+015	13	Vậy, bạn biết mình muốn gọi gì chưa?
+015	14	Rồi. Và cảm ơn bạn đã gợi ý.
+015	15	Không có gì. Vậy bạn sẽ gọi món gì?
+015	16	Một cái hamburger, một cái hamburger, đúng vậy, và kem.
+015	17	Bạn thích ăn gì vào bữa sáng? Bạn gợi ý món gì cho bữa sáng? Bạn có
+015	18	thích trứng không? Trái cây trộn với sữa chua là một bữa sáng ngon. Vậy, bạn biết mình muốn
+015	19	gọi gì chưa? Rồi. Và cảm ơn bạn đã gợi ý. Không có gì. Vậy, bạn
+015	20	sẽ gọi món gì?
+016	0	Bài 5, gọi món ăn.
+016	1	Cà phê của bạn đây, Al.
+016	2	Cảm ơn.
+016	3	Và nước của bạn đây.
+016	4	Cảm ơn. Các bạn sẵn sàng gọi món chưa?
+016	5	Bạn thích ăn gì vào bữa sáng?
+016	6	Ừm, tôi thường thích ăn trứng cuộn.
+016	7	Ừm, nghe hay đấy. Tôi sẽ ăn trứng cuộn phô mai.
+016	8	Được, một trứng cuộn.
+016	9	Bạn có bánh kếp không?
+016	10	Có, bạn muốn mấy cái?
+016	11	Ba cái, làm ơn. Và thịt xông khói.
+016	12	Ba bánh kếp và thịt xông khói.
+016	13	Bạn có muốn bánh mì nướng không? Bánh mì nướng.
+016	14	Bánh mì nướng nghe hay đấy. Vâng. Ba lát bánh mì nướng.
+016	15	Bạn có muốn gọi thêm gì nữa không?
+016	16	Bạn có trái cây tươi không? Có.
+016	17	Hôm nay chúng tôi có salad trái cây.
+016	18	Được, salad trái cây và chỉ vậy thôi.
+016	19	Salad trái cây. Còn bạn thì sao, Bob? Bạn muốn ăn gì?
+016	20	Tôi muốn hamburger và kem.
+016	21	Xin lỗi, bạn nói gì cơ?
+016	22	Tôi muốn hamburger và kem, làm ơn.
+016	23	Hamburger và kem cho bữa sáng á?
+016	24	Bạn điên à?
+016	25	Không, tôi đói.
+016	26	Được. Một hamburger. Bạn muốn loại kem nào?
+016	27	Bạn có những loại kem nào?
+016	28	Để xem nào. Chúng tôi có sô-cô-la, vani và dâu.
+016	29	Vani, làm ơn.
+016	30	Vani. Được rồi.
+016	31	Bạn thích ăn gì vào bữa sáng?
+016	32	Ừm, tôi thường thích ăn trứng cuộn.
+016	33	Nghe hay đấy. Tôi sẽ ăn trứng cuộn phô mai.
+016	34	Bạn có bánh kếp không?
+016	35	Có, bạn muốn mấy cái?
+016	36	Còn bạn thì sao Bob, bạn muốn ăn gì?
+016	37	Bạn muốn loại kem nào?

@@ -1,0 +1,1515 @@
+{
+ "031": [
+  {
+   "w": "make a reservation",
+   "pos": "cụm từ",
+   "ipa": "/meɪk ə ˌrezərˈveɪʃn/",
+   "vi": "đặt chỗ trước",
+   "line": 6,
+   "ex": "Hello. I'd like to make a reservation, please.",
+   "exvi": "Xin chào. Tôi muốn đặt chỗ."
+  },
+  {
+   "w": "party",
+   "pos": "danh từ",
+   "ipa": "/ˈpɑːrti/",
+   "vi": "nhóm khách",
+   "line": 9,
+   "ex": "Friday, yes sir. How many people in your party?",
+   "exvi": "Thứ Sáu, vâng thưa ông. Nhóm của ông có bao nhiêu người?"
+  },
+  {
+   "w": "I'm afraid",
+   "pos": "cụm từ",
+   "ipa": "/aɪm əˈfreɪd/",
+   "vi": "tôi e là",
+   "line": 13,
+   "ex": "I'm afraid I do not have anything available for 7 p.m. sir I do have a table",
+   "exvi": "Tôi e là không còn bàn trống lúc 7 giờ tối, thưa ông. Tôi có một bàn"
+  },
+  {
+   "w": "available",
+   "pos": "tính từ",
+   "ipa": "/əˈveɪləbl/",
+   "vi": "còn trống, sẵn có",
+   "line": 25,
+   "ex": "I am afraid I do not have anything available for 7pm sir.",
+   "exvi": "Tôi e là không còn bàn trống lúc 7 giờ tối, thưa ông."
+  },
+  {
+   "w": "prefer",
+   "pos": "động từ",
+   "ipa": "/prɪˈfɜːr/",
+   "vi": "thích hơn",
+   "line": 26,
+   "ex": "Would you prefer smoking or non-smoking?",
+   "exvi": "Ông muốn khu hút thuốc hay không hút thuốc?"
+  },
+  {
+   "w": "smoking",
+   "pos": "tính từ",
+   "ipa": "/ˈsmoʊkɪŋ/",
+   "vi": "khu hút thuốc",
+   "line": 26,
+   "ex": "Would you prefer smoking or non-smoking?",
+   "exvi": "Ông muốn khu hút thuốc hay không hút thuốc?"
+  },
+  {
+   "w": "non-smoking",
+   "pos": "tính từ",
+   "ipa": "/ˌnɑːnˈsmoʊkɪŋ/",
+   "vi": "không hút thuốc",
+   "line": 16,
+   "ex": "Non-smoking. Thank you.",
+   "exvi": "Không hút thuốc. Cảm ơn."
+  },
+  {
+   "w": "arrive",
+   "pos": "động từ",
+   "ipa": "/əˈraɪv/",
+   "vi": "đến nơi",
+   "line": 12,
+   "ex": "We will arrive at 7 p.m.",
+   "exvi": "Chúng tôi sẽ đến lúc 7 giờ tối."
+  },
+  {
+   "w": "table",
+   "pos": "danh từ",
+   "ipa": "/ˈteɪbl/",
+   "vi": "bàn ăn",
+   "line": 13,
+   "ex": "I'm afraid I do not have anything available for 7 p.m. sir I do have a table",
+   "exvi": "Tôi e là không còn bàn trống lúc 7 giờ tối, thưa ông. Tôi có một bàn"
+  },
+  {
+   "w": "My pleasure",
+   "pos": "cụm từ",
+   "ipa": "/maɪ ˈpleʒər/",
+   "vi": "rất hân hạnh, không có chi",
+   "line": 21,
+   "ex": "My pleasure, sir.",
+   "exvi": "Rất hân hạnh, thưa ông."
+  },
+  {
+   "w": "forget",
+   "pos": "động từ",
+   "ipa": "/fərˈɡet/",
+   "vi": "quên",
+   "line": 3,
+   "ex": "Well, yes, but I forgot to make a reservation.",
+   "exvi": "Ừ, đúng vậy, nhưng tôi quên đặt chỗ mất."
+  }
+ ],
+ "032": [
+  {
+   "w": "invite",
+   "pos": "động từ",
+   "ipa": "/ɪnˈvaɪt/",
+   "vi": "mời",
+   "line": 2,
+   "ex": "Yes, thank you for inviting us.",
+   "exvi": "Vâng, cảm ơn bạn đã mời chúng tôi."
+  },
+  {
+   "w": "delicious",
+   "pos": "tính từ",
+   "ipa": "/dɪˈlɪʃəs/",
+   "vi": "ngon",
+   "line": 3,
+   "ex": "I hear the food is delicious.",
+   "exvi": "Tôi nghe nói đồ ăn ở đây rất ngon."
+  },
+  {
+   "w": "gift",
+   "pos": "danh từ",
+   "ipa": "/ɡɪft/",
+   "vi": "món quà",
+   "line": 5,
+   "ex": "Bob, do you have your gift ready?",
+   "exvi": "Bob, bạn chuẩn bị quà chưa?"
+  },
+  {
+   "w": "You shouldn't have",
+   "pos": "thành ngữ",
+   "ipa": "/juː ˈʃʊdnt hæv/",
+   "vi": "bạn không cần phải làm vậy đâu",
+   "line": 8,
+   "ex": "Oh, you shouldn't have.",
+   "exvi": "Ồ, các bạn không cần phải làm vậy đâu."
+  },
+  {
+   "w": "boring",
+   "pos": "tính từ",
+   "ipa": "/ˈbɔːrɪŋ/",
+   "vi": "nhàm chán",
+   "line": 9,
+   "ex": "Well, we decided flowers are too boring and chocolate will make you fat.",
+   "exvi": "Ừ, chúng tôi thấy hoa thì chán quá còn sô-cô-la thì làm bạn béo lên."
+  },
+  {
+   "w": "put our heads together",
+   "pos": "thành ngữ",
+   "ipa": "/pʊt aʊər hedz təˈɡeðər/",
+   "vi": "cùng nhau nghĩ ra",
+   "line": 10,
+   "ex": "So we put our heads together to come up with some really exciting gifts.",
+   "exvi": "Nên chúng tôi cùng nhau nghĩ ra vài món quà thật thú vị."
+  },
+  {
+   "w": "come up with",
+   "pos": "cụm động từ",
+   "ipa": "/kʌm ʌp wɪð/",
+   "vi": "nghĩ ra",
+   "line": 10,
+   "ex": "So we put our heads together to come up with some really exciting gifts.",
+   "exvi": "Nên chúng tôi cùng nhau nghĩ ra vài món quà thật thú vị."
+  },
+  {
+   "w": "exciting",
+   "pos": "tính từ",
+   "ipa": "/ɪkˈsaɪtɪŋ/",
+   "vi": "thú vị, hấp dẫn",
+   "line": 10,
+   "ex": "So we put our heads together to come up with some really exciting gifts.",
+   "exvi": "Nên chúng tôi cùng nhau nghĩ ra vài món quà thật thú vị."
+  },
+  {
+   "w": "thoughtful",
+   "pos": "tính từ",
+   "ipa": "/ˈθɔːtfl/",
+   "vi": "chu đáo",
+   "line": 12,
+   "ex": "Yes, you two are so very thoughtful.",
+   "exvi": "Vâng, hai bạn thật chu đáo."
+  },
+  {
+   "w": "I don't mind if I do",
+   "pos": "thành ngữ",
+   "ipa": "/aɪ doʊnt maɪnd ɪf aɪ duː/",
+   "vi": "vâng, tôi rất sẵn lòng",
+   "line": 14,
+   "ex": "Yes, Al. I don't mind if I do.",
+   "exvi": "Được chứ, Al. Tôi sẵn lòng."
+  },
+  {
+   "w": "disgusting",
+   "pos": "tính từ",
+   "ipa": "/dɪsˈɡʌstɪŋ/",
+   "vi": "kinh tởm",
+   "line": 20,
+   "ex": "That's disgusting! Wow! That's cool!",
+   "exvi": "Ghê quá! Ồ! Hay thật!"
+  }
+ ],
+ "033": [
+  {
+   "w": "make a toast",
+   "pos": "cụm từ",
+   "ipa": "/meɪk ə toʊst/",
+   "vi": "nâng ly chúc mừng",
+   "line": 19,
+   "ex": "Let's make a toast to everybody liking everybody else and a beautiful friendship.",
+   "exvi": "Nào cùng nâng ly chúc mọi người đều thích nhau và một tình bạn đẹp."
+  },
+  {
+   "w": "company",
+   "pos": "danh từ",
+   "ipa": "/ˈkʌmpəni/",
+   "vi": "sự có mặt của bạn bè, bạn đồng hành",
+   "line": 2,
+   "ex": "And the company was excellent.",
+   "exvi": "Và bạn bè thật tuyệt vời."
+  },
+  {
+   "w": "can't wait to",
+   "pos": "cụm từ",
+   "ipa": "/kænt weɪt tuː/",
+   "vi": "nóng lòng muốn",
+   "line": 5,
+   "ex": "I like my fish. I can't wait to feed it.",
+   "exvi": "Tôi thích con cá của mình. Tôi nóng lòng muốn cho nó ăn."
+  },
+  {
+   "w": "feed",
+   "pos": "động từ",
+   "ipa": "/fiːd/",
+   "vi": "cho ăn",
+   "line": 5,
+   "ex": "I like my fish. I can't wait to feed it.",
+   "exvi": "Tôi thích con cá của mình. Tôi nóng lòng muốn cho nó ăn."
+  },
+  {
+   "w": "especially",
+   "pos": "trạng từ",
+   "ipa": "/ɪˈspeʃəli/",
+   "vi": "đặc biệt là",
+   "line": 9,
+   "ex": "Yes, especially the way you like Michelle, but I like you.",
+   "exvi": "Đúng vậy, nhất là chuyện bạn thích Michelle, nhưng tôi lại thích bạn."
+  },
+  {
+   "w": "dizzy",
+   "pos": "tính từ",
+   "ipa": "/ˈdɪzi/",
+   "vi": "chóng mặt",
+   "line": 11,
+   "ex": "It makes me dizzy just thinking about it.",
+   "exvi": "Chỉ nghĩ đến thôi cũng thấy chóng mặt."
+  },
+  {
+   "w": "confused",
+   "pos": "tính từ",
+   "ipa": "/kənˈfjuːzd/",
+   "vi": "bối rối",
+   "line": 12,
+   "ex": "Wait, I'm confused. I don't know whether like Al or Bob.",
+   "exvi": "Khoan, tôi rối quá. Tôi không biết mình thích Al hay Bob."
+  },
+  {
+   "w": "trade",
+   "pos": "động từ",
+   "ipa": "/treɪd/",
+   "vi": "trao đổi",
+   "line": 16,
+   "ex": "And don't forget that it's okay to trade with each other.",
+   "exvi": "Và đừng quên là trao đổi quà với nhau cũng không sao đâu."
+  },
+  {
+   "w": "thank",
+   "pos": "động từ",
+   "ipa": "/θæŋk/",
+   "vi": "cảm ơn",
+   "line": 18,
+   "ex": "I have to thank you all for a wonderful time.",
+   "exvi": "Tôi phải cảm ơn tất cả các bạn vì khoảng thời gian tuyệt vời."
+  },
+  {
+   "w": "forever",
+   "pos": "trạng từ",
+   "ipa": "/fərˈevər/",
+   "vi": "mãi mãi",
+   "line": 20,
+   "ex": "May it last forever.",
+   "exvi": "Mong nó kéo dài mãi mãi."
+  },
+  {
+   "w": "Cheers",
+   "pos": "cụm từ",
+   "ipa": "/tʃɪrz/",
+   "vi": "cạn ly!",
+   "line": 22,
+   "ex": "Cheers.",
+   "exvi": "Cạn ly."
+  }
+ ],
+ "034": [
+  {
+   "w": "travel agent",
+   "pos": "danh từ",
+   "ipa": "/ˈtrævl ˌeɪdʒənt/",
+   "vi": "đại lý du lịch",
+   "line": 0,
+   "ex": "Unit 1. At the travel agent.",
+   "exvi": "Bài 1. Ở công ty du lịch."
+  },
+  {
+   "w": "time off",
+   "pos": "cụm từ",
+   "ipa": "/taɪm ɔːf/",
+   "vi": "thời gian nghỉ phép",
+   "line": 3,
+   "ex": "Well, I have some time off from work next month, and I was thinking of going to Australia.",
+   "exvi": "À, tháng sau tôi được nghỉ làm một thời gian, và tôi đang nghĩ đến việc đi Úc."
+  },
+  {
+   "w": "brochure",
+   "pos": "danh từ",
+   "ipa": "/broʊˈʃʊr/",
+   "vi": "tờ rơi giới thiệu",
+   "line": 6,
+   "ex": "Okay. Here's our Sydney brochure. Have a look and see if there's a hotel that you like.",
+   "exvi": "Được rồi. Đây là tờ rơi về Sydney của chúng tôi. Ông xem thử có khách sạn nào ông thích không."
+  },
+  {
+   "w": "booking",
+   "pos": "danh từ",
+   "ipa": "/ˈbʊkɪŋ/",
+   "vi": "việc đặt chỗ",
+   "line": 9,
+   "ex": "Would you like me to make the booking now, sir?",
+   "exvi": "Ông có muốn tôi đặt phòng ngay bây giờ không, thưa ông?"
+  },
+  {
+   "w": "stopover",
+   "pos": "danh từ",
+   "ipa": "/ˈstɑːpˌoʊvər/",
+   "vi": "điểm dừng quá cảnh",
+   "line": 46,
+   "ex": "There are seats available on this Qantas Airways flight, but there is a three-hour stop over",
+   "exvi": "Còn ghế trên chuyến bay của Qantas Airways này, nhưng có điểm dừng ba tiếng"
+  },
+  {
+   "w": "direct flight",
+   "pos": "cụm từ",
+   "ipa": "/dəˌrekt ˈflaɪt/",
+   "vi": "chuyến bay thẳng",
+   "line": 48,
+   "ex": "Is there a direct flight that I can take?",
+   "exvi": "Có chuyến bay thẳng nào tôi đi được không?"
+  },
+  {
+   "w": "depart",
+   "pos": "động từ",
+   "ipa": "/dɪˈpɑːrt/",
+   "vi": "khởi hành",
+   "line": 50,
+   "ex": "That flight departs at 7 o'clock on Saturday morning",
+   "exvi": "Chuyến đó khởi hành lúc 7 giờ sáng thứ Bảy"
+  },
+  {
+   "w": "time difference",
+   "pos": "cụm từ",
+   "ipa": "/taɪm ˈdɪfrəns/",
+   "vi": "chênh lệch múi giờ",
+   "line": 62,
+   "ex": "Don't forget the time difference.",
+   "exvi": "Đừng quên chênh lệch múi giờ."
+  },
+  {
+   "w": "return flight",
+   "pos": "cụm từ",
+   "ipa": "/rɪˌtɜːrn ˈflaɪt/",
+   "vi": "chuyến bay về",
+   "line": 63,
+   "ex": "Can I have the details of the return flight?",
+   "exvi": "Cho tôi xem chi tiết chuyến bay về được không?"
+  },
+  {
+   "w": "single room",
+   "pos": "cụm từ",
+   "ipa": "/ˈsɪŋɡl ruːm/",
+   "vi": "phòng đơn",
+   "line": 65,
+   "ex": "Now let's reserve a room for you at the Four Seasons. Do you want a single or a double room?",
+   "exvi": "Bây giờ hãy đặt phòng cho ông ở Four Seasons. Ông muốn phòng đơn hay phòng đôi?"
+  },
+  {
+   "w": "view",
+   "pos": "danh từ",
+   "ipa": "/vjuː/",
+   "vi": "tầm nhìn, cảnh quan",
+   "line": 81,
+   "ex": "Will it have a view of the harbor?",
+   "exvi": "Phòng có nhìn ra bến cảng không?"
+  },
+  {
+   "w": "collect",
+   "pos": "động từ",
+   "ipa": "/kəˈlekt/",
+   "vi": "lấy, nhận",
+   "line": 85,
+   "ex": "When will I be able to collect my ticket?",
+   "exvi": "Khi nào tôi có thể lấy vé?"
+  }
+ ],
+ "035": [
+  {
+   "w": "check in",
+   "pos": "cụm động từ",
+   "ipa": "/tʃek ɪn/",
+   "vi": "làm thủ tục nhận phòng/lên máy bay",
+   "line": 5,
+   "ex": "Okay, and how many suitcases will you be checking in?",
+   "exvi": "Vâng, ông sẽ ký gửi mấy vali?"
+  },
+  {
+   "w": "suitcase",
+   "pos": "danh từ",
+   "ipa": "/ˈsuːtkeɪs/",
+   "vi": "va li",
+   "line": 6,
+   "ex": "Just one suitcase. Did you pack your bags yourself?",
+   "exvi": "Chỉ một vali. Ông tự đóng gói hành lý chứ?"
+  },
+  {
+   "w": "hand luggage",
+   "pos": "cụm từ",
+   "ipa": "/ˈhænd ˌlʌɡɪdʒ/",
+   "vi": "hành lý xách tay",
+   "line": 8,
+   "ex": "I have an electric shaver in my hand luggage. Is that okay?",
+   "exvi": "Tôi có một máy cạo râu điện trong hành lý xách tay. Vậy có được không?"
+  },
+  {
+   "w": "aisle seat",
+   "pos": "cụm từ",
+   "ipa": "/ˈaɪl siːt/",
+   "vi": "ghế cạnh lối đi",
+   "line": 11,
+   "ex": "Would you like a window or aisle seat?",
+   "exvi": "Ông muốn ngồi cạnh cửa sổ hay cạnh lối đi?"
+  },
+  {
+   "w": "departure gate",
+   "pos": "cụm từ",
+   "ipa": "/dɪˈpɑːrtʃər ɡeɪt/",
+   "vi": "cổng khởi hành",
+   "line": 24,
+   "ex": "This is your seat number and the departure gate.",
+   "exvi": "Đây là số ghế và cổng khởi hành của ông."
+  },
+  {
+   "w": "board",
+   "pos": "động từ",
+   "ipa": "/bɔːrd/",
+   "vi": "lên (máy bay, tàu)",
+   "line": 18,
+   "ex": "At what time will we be boarding?",
+   "exvi": "Mấy giờ chúng tôi lên máy bay?"
+  },
+  {
+   "w": "nervous",
+   "pos": "tính từ",
+   "ipa": "/ˈnɜːrvəs/",
+   "vi": "lo lắng",
+   "line": 31,
+   "ex": "I'm always a little nervous before flying.",
+   "exvi": "Tôi luôn hơi lo trước khi bay."
+  },
+  {
+   "w": "take off",
+   "pos": "cụm động từ",
+   "ipa": "/teɪk ɔːf/",
+   "vi": "cất cánh",
+   "line": 34,
+   "ex": "I know. I'm sure I'll be better after we take off.",
+   "exvi": "Tôi biết. Tôi chắc là sẽ khá hơn sau khi cất cánh."
+  },
+  {
+   "w": "duty-free goods",
+   "pos": "cụm từ",
+   "ipa": "/ˌduːti ˈfriː ɡʊdz/",
+   "vi": "hàng miễn thuế",
+   "line": 54,
+   "ex": "That's it. Would you like to order any duty-free goods?",
+   "exvi": "Đúng rồi. Ông có muốn đặt hàng miễn thuế nào không?"
+  },
+  {
+   "w": "exceed",
+   "pos": "động từ",
+   "ipa": "/ɪkˈsiːd/",
+   "vi": "vượt quá",
+   "line": 56,
+   "ex": "Yes. All major credit cards are accepted, but purchases must not exceed 500 US dollars.",
+   "exvi": "Được. Chúng tôi nhận các loại thẻ tín dụng chính, nhưng giá trị mua hàng không được vượt quá 500 đô la Mỹ."
+  },
+  {
+   "w": "declare",
+   "pos": "động từ",
+   "ipa": "/dɪˈkler/",
+   "vi": "khai báo (hải quan)",
+   "line": 75,
+   "ex": "Do you have anything to declare?",
+   "exvi": "Ông có gì cần khai báo không?"
+  },
+  {
+   "w": "on business",
+   "pos": "cụm từ",
+   "ipa": "/ɑːn ˈbɪznəs/",
+   "vi": "đi công tác",
+   "line": 79,
+   "ex": "Are you here on business or pleasure this time?",
+   "exvi": "Lần này ông đến đây công tác hay du lịch?"
+  }
+ ],
+ "036": [
+  {
+   "w": "baggage carousel",
+   "pos": "cụm từ",
+   "ipa": "/ˈbæɡɪdʒ ˌkærəˈsel/",
+   "vi": "băng chuyền hành lý",
+   "line": 2,
+   "ex": "Excuse me. I've just arrived here, and I've been waiting at the baggage carousel for my suitcase.",
+   "exvi": "Xin lỗi. Tôi vừa đến đây và đã đợi ở băng chuyền hành lý để lấy vali của mình."
+  },
+  {
+   "w": "lost",
+   "pos": "tính từ",
+   "ipa": "/lɔːst/",
+   "vi": "bị thất lạc",
+   "line": 3,
+   "ex": "I think it's lost.",
+   "exvi": "Tôi nghĩ nó bị thất lạc rồi."
+  },
+  {
+   "w": "description",
+   "pos": "danh từ",
+   "ipa": "/dɪˈskrɪpʃn/",
+   "vi": "sự mô tả",
+   "line": 8,
+   "ex": "What does your bag look like? Can you give me a description?",
+   "exvi": "Hành lý của ông trông thế nào? Ông có thể mô tả được không?"
+  },
+  {
+   "w": "label",
+   "pos": "danh từ",
+   "ipa": "/ˈleɪbl/",
+   "vi": "nhãn",
+   "line": 11,
+   "ex": "Yes, I wrote my name on the label. It's Martin Andrew White.",
+   "exvi": "Có, tôi đã viết tên mình trên nhãn. Là Martin Andrew White."
+  },
+  {
+   "w": "customs",
+   "pos": "danh từ",
+   "ipa": "/ˈkʌstəmz/",
+   "vi": "hải quan",
+   "line": 14,
+   "ex": "Sir, your bag is being held by customs. You can pick it up there.",
+   "exvi": "Thưa ông, hành lý của ông đang bị hải quan giữ. Ông có thể đến lấy ở đó."
+  },
+  {
+   "w": "corridor",
+   "pos": "danh từ",
+   "ipa": "/ˈkɔːrɪdər/",
+   "vi": "hành lang",
+   "line": 17,
+   "ex": "Just follow this corridor on your left.",
+   "exvi": "Ông cứ đi theo hành lang này, bên tay trái."
+  },
+  {
+   "w": "identify",
+   "pos": "động từ",
+   "ipa": "/aɪˈdentɪfaɪ/",
+   "vi": "nhận ra, xác định",
+   "line": 29,
+   "ex": "Can you identify which bag is yours?",
+   "exvi": "Ông có nhận ra cái nào là của ông không?"
+  },
+  {
+   "w": "sniffer dog",
+   "pos": "cụm từ",
+   "ipa": "/ˈsnɪfər dɔːɡ/",
+   "vi": "chó nghiệp vụ đánh hơi",
+   "line": 35,
+   "ex": "It's just that a sniffer dog has smelt something in your bag.",
+   "exvi": "Chỉ là chó nghiệp vụ đã ngửi thấy thứ gì đó trong hành lý của ông."
+  },
+  {
+   "w": "split",
+   "pos": "tính từ",
+   "ipa": "/splɪt/",
+   "vi": "bị rách, nứt",
+   "line": 39,
+   "ex": "I'm afraid you're carrying a packet of biscuits, and the packet is split.",
+   "exvi": "Tôi e là ông đang mang một gói bánh quy, và gói bị rách."
+  },
+  {
+   "w": "free to go",
+   "pos": "cụm từ",
+   "ipa": "/friː tuː ɡoʊ/",
+   "vi": "được phép đi",
+   "line": 41,
+   "ex": "Well, I can't see anything else, so you're free to go.",
+   "exvi": "Được rồi, tôi không thấy gì khác, nên ông được đi rồi."
+  },
+  {
+   "w": "catch the bus",
+   "pos": "cụm từ",
+   "ipa": "/kætʃ ðə bʌs/",
+   "vi": "đón xe buýt",
+   "line": 53,
+   "ex": "Excuse me. I'm trying to get to the city center. Where do I catch the bus?",
+   "exvi": "Xin lỗi. Tôi đang tìm đường vào trung tâm thành phố. Tôi bắt xe buýt ở đâu?"
+  },
+  {
+   "w": "follow",
+   "pos": "động từ",
+   "ipa": "/ˈfɑːloʊ/",
+   "vi": "đi theo, đi dọc theo",
+   "line": 17,
+   "ex": "Just follow this corridor on your left.",
+   "exvi": "Ông cứ đi theo hành lang này, bên tay trái."
+  }
+ ],
+ "037": [
+  {
+   "w": "check in",
+   "pos": "cụm động từ",
+   "ipa": "/tʃek ɪn/",
+   "vi": "nhận phòng",
+   "line": 15,
+   "ex": "I'd like to check in, please.",
+   "exvi": "Tôi muốn nhận phòng."
+  },
+  {
+   "w": "reservation",
+   "pos": "danh từ",
+   "ipa": "/ˌrezərˈveɪʃn/",
+   "vi": "việc đặt phòng",
+   "line": 4,
+   "ex": "Certainly, sir. Do you have a reservation?",
+   "exvi": "Vâng, thưa ông. Ông đã đặt phòng chưa?"
+  },
+  {
+   "w": "sign",
+   "pos": "động từ",
+   "ipa": "/saɪn/",
+   "vi": "ký tên",
+   "line": 7,
+   "ex": "Can you please sign your name in the registration book?",
+   "exvi": "Xin ông ký tên vào sổ đăng ký."
+  },
+  {
+   "w": "registration book",
+   "pos": "cụm từ",
+   "ipa": "/ˌredʒɪˈstreɪʃn bʊk/",
+   "vi": "sổ đăng ký",
+   "line": 17,
+   "ex": "Can you please sign your name in the registration book?",
+   "exvi": "Xin ông ký tên vào sổ đăng ký."
+  },
+  {
+   "w": "key card",
+   "pos": "cụm từ",
+   "ipa": "/ˈkiː kɑːrd/",
+   "vi": "thẻ khóa phòng",
+   "line": 8,
+   "ex": "Here is your key card. You are in room number 1004. It's on the 30th floor. You'll have a great view of the harbor from there.",
+   "exvi": "Đây là thẻ chìa khóa của ông. Ông ở phòng số 1004, trên tầng 30. Từ đó ông sẽ có tầm nhìn ra bến cảng rất đẹp."
+  },
+  {
+   "w": "floor",
+   "pos": "danh từ",
+   "ipa": "/flɔːr/",
+   "vi": "tầng",
+   "line": 8,
+   "ex": "Here is your key card. You are in room number 1004. It's on the 30th floor. You'll have a great view of the harbor from there.",
+   "exvi": "Đây là thẻ chìa khóa của ông. Ông ở phòng số 1004, trên tầng 30. Từ đó ông sẽ có tầm nhìn ra bến cảng rất đẹp."
+  },
+  {
+   "w": "be located",
+   "pos": "cụm từ",
+   "ipa": "/bi loʊˈkeɪtɪd/",
+   "vi": "nằm ở",
+   "line": 10,
+   "ex": "Our restaurant is located on the third floor. Dinner is served from seven.",
+   "exvi": "Nhà hàng của chúng tôi ở tầng ba. Bữa tối phục vụ từ bảy giờ."
+  },
+  {
+   "w": "bellboy",
+   "pos": "danh từ",
+   "ipa": "/ˈbelbɔɪ/",
+   "vi": "nhân viên khuân hành lý",
+   "line": 14,
+   "ex": "You're very welcome, sir. I'll just call a bellboy to show you to your room. I hope you enjoy your stay.",
+   "exvi": "Không có gì, thưa ông. Tôi sẽ gọi nhân viên hành lý đưa ông lên phòng. Chúc ông ở đây vui vẻ."
+  },
+  {
+   "w": "nearby",
+   "pos": "trạng từ",
+   "ipa": "/ˌnɪrˈbaɪ/",
+   "vi": "gần đây",
+   "line": 21,
+   "ex": "Is there anything interesting to see nearby?",
+   "exvi": "Gần đây có gì thú vị để xem không?"
+  },
+  {
+   "w": "craft shop",
+   "pos": "cụm từ",
+   "ipa": "/ˈkræft ʃɑːp/",
+   "vi": "cửa hàng thủ công",
+   "line": 25,
+   "ex": "There are a few small craft shops, and we have a morning market every Saturday and Sunday.",
+   "exvi": "Có vài cửa hàng thủ công nhỏ, và chúng tôi có chợ buổi sáng vào mỗi thứ Bảy và Chủ nhật."
+  },
+  {
+   "w": "stall",
+   "pos": "danh từ",
+   "ipa": "/stɔːl/",
+   "vi": "gian hàng",
+   "line": 26,
+   "ex": "The morning market sounds interesting. Are there many stalls?",
+   "exvi": "Chợ buổi sáng nghe thú vị đấy. Có nhiều quầy không?"
+  },
+  {
+   "w": "souvenir",
+   "pos": "danh từ",
+   "ipa": "/ˌsuːvəˈnɪr/",
+   "vi": "đồ lưu niệm",
+   "line": 27,
+   "ex": "Yes, it's very big. You can buy souvenirs, handicrafts, jewelry, clothes. It's very good.",
+   "exvi": "Có, chợ rất lớn. Ông có thể mua quà lưu niệm, đồ thủ công, trang sức, quần áo. Rất tốt."
+  }
+ ],
+ "038": [
+  {
+   "w": "dine",
+   "pos": "động từ",
+   "ipa": "/daɪn/",
+   "vi": "dùng bữa",
+   "line": 2,
+   "ex": "Hello, sir. Are you dining alone?",
+   "exvi": "Xin chào, thưa ông. Ông dùng bữa một mình ạ?"
+  },
+  {
+   "w": "table for one",
+   "pos": "cụm từ",
+   "ipa": "/ˈteɪbl fər wʌn/",
+   "vi": "bàn cho một người",
+   "line": 3,
+   "ex": "Yes. Table for one, please.",
+   "exvi": "Vâng. Cho tôi bàn một người."
+  },
+  {
+   "w": "wine list",
+   "pos": "cụm từ",
+   "ipa": "/ˈwaɪn lɪst/",
+   "vi": "danh sách rượu vang",
+   "line": 8,
+   "ex": "Can I see the wine list, please?",
+   "exvi": "Cho tôi xem danh sách rượu vang được không?"
+  },
+  {
+   "w": "recommend",
+   "pos": "động từ",
+   "ipa": "/ˌrekəˈmend/",
+   "vi": "giới thiệu, đề xuất",
+   "line": 9,
+   "ex": "I can recommend the House Red. It's a dry wine from the Hunter Valley, here in New South Wales.",
+   "exvi": "Tôi xin giới thiệu rượu House Red. Đó là rượu vang khô từ Hunter Valley, ngay ở New South Wales này."
+  },
+  {
+   "w": "order",
+   "pos": "danh từ",
+   "ipa": "/ˈɔːrdər/",
+   "vi": "món đã gọi, việc gọi món",
+   "line": 22,
+   "ex": "Are you ready for me to take your order? Yes.",
+   "exvi": "Ông sẵn sàng gọi món chưa ạ? Rồi."
+  },
+  {
+   "w": "medium rare",
+   "pos": "cụm từ",
+   "ipa": "/ˌmiːdiəm ˈrer/",
+   "vi": "tái vừa",
+   "line": 24,
+   "ex": "Medium rare.",
+   "exvi": "Tái vừa."
+  },
+  {
+   "w": "jacket potato",
+   "pos": "cụm từ",
+   "ipa": "/ˈdʒækɪt pəˌteɪtoʊ/",
+   "vi": "khoai tây nướng nguyên vỏ",
+   "line": 26,
+   "ex": "Jacket potato please. I haven't had a jacket potato in a long time.",
+   "exvi": "Cho tôi khoai tây nướng. Lâu lắm rồi tôi chưa ăn khoai tây nướng."
+  },
+  {
+   "w": "dessert",
+   "pos": "danh từ",
+   "ipa": "/dɪˈzɜːrt/",
+   "vi": "món tráng miệng",
+   "line": 33,
+   "ex": "Would you like some dessert?",
+   "exvi": "Ông có muốn tráng miệng không?"
+  },
+  {
+   "w": "charge it to your room",
+   "pos": "cụm từ",
+   "ipa": "/tʃɑːrdʒ ɪt tuː jʊr ruːm/",
+   "vi": "tính vào hóa đơn phòng",
+   "line": 50,
+   "ex": "Would you like to pay now, or shall I charge it to your room?",
+   "exvi": "Ông muốn thanh toán ngay bây giờ hay tôi ghi vào phòng của ông?"
+  },
+  {
+   "w": "I'd rather",
+   "pos": "cụm từ",
+   "ipa": "/aɪd ˈræðər/",
+   "vi": "tôi thích ... hơn",
+   "line": 51,
+   "ex": "I'd rather pay now, please.",
+   "exvi": "Tôi muốn thanh toán ngay bây giờ."
+  },
+  {
+   "w": "service included",
+   "pos": "cụm từ",
+   "ipa": "/ˈsɜːrvɪs ɪnˈkluːdɪd/",
+   "vi": "đã bao gồm phí phục vụ",
+   "line": 56,
+   "ex": "Is service included?",
+   "exvi": "Đã bao gồm phí phục vụ chưa?"
+  },
+  {
+   "w": "keep the change",
+   "pos": "cụm từ",
+   "ipa": "/kiːp ðə tʃeɪndʒ/",
+   "vi": "khỏi thối lại",
+   "line": 59,
+   "ex": "Here's $40. You can keep the change.",
+   "exvi": "Đây là 40 đô. Bạn cứ giữ tiền thừa."
+  }
+ ],
+ "039": [
+  {
+   "w": "room service",
+   "pos": "cụm từ",
+   "ipa": "/ˈruːm ˌsɜːrvɪs/",
+   "vi": "dịch vụ phục vụ tại phòng",
+   "line": 2,
+   "ex": "Good morning. Room service. How can I help you?",
+   "exvi": "Chào buổi sáng. Dịch vụ phòng đây. Tôi có thể giúp gì cho ông?"
+  },
+  {
+   "w": "cereal",
+   "pos": "danh từ",
+   "ipa": "/ˈsɪriəl/",
+   "vi": "ngũ cốc ăn sáng",
+   "line": 5,
+   "ex": "What cereals do you have?",
+   "exvi": "Bên bạn có những loại ngũ cốc nào?"
+  },
+  {
+   "w": "poached egg",
+   "pos": "cụm từ",
+   "ipa": "/poʊtʃt eɡ/",
+   "vi": "trứng chần",
+   "line": 9,
+   "ex": "Yes, I'd like two poached eggs on toast please.",
+   "exvi": "Có, cho tôi hai quả trứng chần trên bánh mì nướng."
+  },
+  {
+   "w": "exchange",
+   "pos": "động từ",
+   "ipa": "/ɪksˈtʃeɪndʒ/",
+   "vi": "đổi (tiền)",
+   "line": 25,
+   "ex": "I'd like to exchange some currency. Is there a bank nearby?",
+   "exvi": "Tôi muốn đổi ít tiền. Gần đây có ngân hàng không?"
+  },
+  {
+   "w": "currency",
+   "pos": "danh từ",
+   "ipa": "/ˈkɜːrənsi/",
+   "vi": "tiền tệ",
+   "line": 28,
+   "ex": "We do have a cashier service available here though. What currency would you like to change?",
+   "exvi": "Tuy nhiên, ở đây chúng tôi có dịch vụ thu ngân. Ông muốn đổi loại tiền nào?"
+  },
+  {
+   "w": "exchange rate",
+   "pos": "cụm từ",
+   "ipa": "/ɪksˈtʃeɪndʒ reɪt/",
+   "vi": "tỷ giá hối đoái",
+   "line": 30,
+   "ex": "Sure. Our exchange rate is 22.62 baht to the dollar. And our commission fee is 2%.",
+   "exvi": "Được ạ. Tỷ giá của chúng tôi là 22,62 baht ăn một đô la. Và phí hoa hồng là 2%."
+  },
+  {
+   "w": "commission fee",
+   "pos": "cụm từ",
+   "ipa": "/kəˈmɪʃn fiː/",
+   "vi": "phí hoa hồng",
+   "line": 30,
+   "ex": "Sure. Our exchange rate is 22.62 baht to the dollar. And our commission fee is 2%.",
+   "exvi": "Được ạ. Tỷ giá của chúng tôi là 22,62 baht ăn một đô la. Và phí hoa hồng là 2%."
+  },
+  {
+   "w": "cashier",
+   "pos": "danh từ",
+   "ipa": "/kæˈʃɪr/",
+   "vi": "thu ngân",
+   "line": 28,
+   "ex": "We do have a cashier service available here though. What currency would you like to change?",
+   "exvi": "Tuy nhiên, ở đây chúng tôi có dịch vụ thu ngân. Ông muốn đổi loại tiền nào?"
+  },
+  {
+   "w": "postcard",
+   "pos": "danh từ",
+   "ipa": "/ˈpoʊstkɑːrd/",
+   "vi": "bưu thiếp",
+   "line": 38,
+   "ex": "I'd like to send some postcards to my friends.",
+   "exvi": "Tôi muốn gửi vài tấm bưu thiếp cho bạn bè."
+  },
+  {
+   "w": "stamp",
+   "pos": "danh từ",
+   "ipa": "/stæmp/",
+   "vi": "tem thư",
+   "line": 39,
+   "ex": "Where can I buy postcards and stamps?",
+   "exvi": "Tôi có thể mua bưu thiếp và tem ở đâu?"
+  },
+  {
+   "w": "post box",
+   "pos": "cụm từ",
+   "ipa": "/ˈpoʊst bɑːks/",
+   "vi": "hòm thư",
+   "line": 51,
+   "ex": "Is there a post box nearby?",
+   "exvi": "Gần đây có hòm thư không?"
+  },
+  {
+   "w": "concierge",
+   "pos": "danh từ",
+   "ipa": "/ˌkɑːnsiˈerʒ/",
+   "vi": "nhân viên hướng dẫn khách sạn",
+   "line": 46,
+   "ex": "Well, the hotel has a concierge. His desk is over there by the door. He will be",
+   "exvi": "À, khách sạn có nhân viên hỗ trợ khách. Bàn của anh ấy ở đằng kia, cạnh cửa. Anh ấy sẽ"
+  }
+ ],
+ "040": [
+  {
+   "w": "advice",
+   "pos": "danh từ",
+   "ipa": "/ədˈvaɪs/",
+   "vi": "lời khuyên",
+   "line": 5,
+   "ex": "and I would like some advice on the local tourist spots. We offer a wide range",
+   "exvi": "và tôi muốn được tư vấn về các điểm du lịch địa phương. Chúng tôi có nhiều"
+  },
+  {
+   "w": "tourist spot",
+   "pos": "cụm từ",
+   "ipa": "/ˈtʊrɪst spɑːt/",
+   "vi": "điểm du lịch",
+   "line": 5,
+   "ex": "and I would like some advice on the local tourist spots. We offer a wide range",
+   "exvi": "và tôi muốn được tư vấn về các điểm du lịch địa phương. Chúng tôi có nhiều"
+  },
+  {
+   "w": "a wide range of",
+   "pos": "cụm từ",
+   "ipa": "/ə waɪd reɪndʒ əv/",
+   "vi": "nhiều loại",
+   "line": 5,
+   "ex": "and I would like some advice on the local tourist spots. We offer a wide range",
+   "exvi": "và tôi muốn được tư vấn về các điểm du lịch địa phương. Chúng tôi có nhiều"
+  },
+  {
+   "w": "leaflet",
+   "pos": "danh từ",
+   "ipa": "/ˈliːflət/",
+   "vi": "tờ rơi",
+   "line": 12,
+   "ex": "We offer a wide range of tours. Have a look at these leaflets and see if there's anything",
+   "exvi": "Chúng tôi có nhiều tour khác nhau. Ông xem các tờ rơi này và xem có"
+  },
+  {
+   "w": "wildlife",
+   "pos": "danh từ",
+   "ipa": "/ˈwaɪldlaɪf/",
+   "vi": "động vật hoang dã",
+   "line": 15,
+   "ex": "Australian wildlife.",
+   "exvi": "Động vật hoang dã của Úc."
+  },
+  {
+   "w": "sanctuary",
+   "pos": "danh từ",
+   "ipa": "/ˈsæŋktʃueri/",
+   "vi": "khu bảo tồn",
+   "line": 27,
+   "ex": "The leaflet says that that place is a koala sanctuary, too?",
+   "exvi": "Tờ rơi nói nơi đó cũng là khu bảo tồn gấu koala phải không?"
+  },
+  {
+   "w": "bushfire",
+   "pos": "danh từ",
+   "ipa": "/ˈbʊʃfaɪər/",
+   "vi": "cháy rừng",
+   "line": 28,
+   "ex": "Yes. New South Wales has a lot of bushfires in the summer.",
+   "exvi": "Vâng. New South Wales có rất nhiều vụ cháy rừng vào mùa hè."
+  },
+  {
+   "w": "book a place",
+   "pos": "cụm từ",
+   "ipa": "/bʊk ə pleɪs/",
+   "vi": "đặt chỗ",
+   "line": 30,
+   "ex": "Would you like me to book a place for you?",
+   "exvi": "Ông có muốn tôi đặt một chỗ cho ông không?"
+  },
+  {
+   "w": "pick up",
+   "pos": "cụm động từ",
+   "ipa": "/pɪk ʌp/",
+   "vi": "đón",
+   "line": 32,
+   "ex": "Will the bus pick me up from the hotel?",
+   "exvi": "Xe buýt có đón tôi ở khách sạn không?"
+  },
+  {
+   "w": "yours to keep",
+   "pos": "cụm từ",
+   "ipa": "/jɔːrz tə kiːp/",
+   "vi": "tặng bạn giữ lại",
+   "line": 37,
+   "ex": "It is yours to keep.",
+   "exvi": "Ông cứ giữ lấy."
+  },
+  {
+   "w": "availability",
+   "pos": "danh từ",
+   "ipa": "/əˌveɪləˈbɪləti/",
+   "vi": "tình trạng còn chỗ",
+   "line": 45,
+   "ex": "Well, here is a leaflet containing all the performances this month. You can check for availability of seats at the booking office whilst you're there.",
+   "exvi": "À, đây là tờ rơi có tất cả các buổi biểu diễn trong tháng này. Khi ở đó ông có thể kiểm tra còn ghế không tại phòng bán vé."
+  },
+  {
+   "w": "performance",
+   "pos": "danh từ",
+   "ipa": "/pərˈfɔːrməns/",
+   "vi": "buổi biểu diễn",
+   "line": 53,
+   "ex": "Here is a leaflet containing all the performances this month.",
+   "exvi": "Đây là tờ rơi có tất cả các buổi biểu diễn trong tháng này."
+  }
+ ],
+ "041": [
+  {
+   "w": "discount",
+   "pos": "danh từ",
+   "ipa": "/ˈdɪskaʊnt/",
+   "vi": "giảm giá",
+   "line": 5,
+   "ex": "I can give you a discount. Three shirts for fifteen dollars, okay?",
+   "exvi": "Tôi có thể giảm giá cho ông. Ba cái áo mười lăm đô, được không?"
+  },
+  {
+   "w": "bargain",
+   "pos": "danh từ",
+   "ipa": "/ˈbɑːrɡən/",
+   "vi": "món hời",
+   "line": 6,
+   "ex": "Okay, that sounds like a good bargain.",
+   "exvi": "Được, nghe có vẻ là món hời."
+  },
+  {
+   "w": "size",
+   "pos": "danh từ",
+   "ipa": "/saɪz/",
+   "vi": "cỡ, kích thước",
+   "line": 19,
+   "ex": "What sizes do you want?",
+   "exvi": "Ông muốn cỡ nào?"
+  },
+  {
+   "w": "design",
+   "pos": "danh từ",
+   "ipa": "/dɪˈzaɪn/",
+   "vi": "mẫu thiết kế",
+   "line": 20,
+   "ex": "What designs do you want?",
+   "exvi": "Ông muốn mẫu nào?"
+  },
+  {
+   "w": "be interested in",
+   "pos": "cụm từ",
+   "ipa": "/bi ˈɪntrəstɪd ɪn/",
+   "vi": "quan tâm đến",
+   "line": 23,
+   "ex": "Hi. I'm interested in seeing a ballet performance.",
+   "exvi": "Xin chào. Tôi muốn xem một buổi biểu diễn ba lê."
+  },
+  {
+   "w": "matinee",
+   "pos": "danh từ",
+   "ipa": "/ˌmætnˈeɪ/",
+   "vi": "suất diễn buổi chiều",
+   "line": 27,
+   "ex": "Yes. Let's see, we have evening performances at 7 during the week and on weekends we have a matinee that begins at 4.",
+   "exvi": "Được. Để xem nào, các buổi tối trong tuần diễn lúc 7 giờ và cuối tuần có buổi chiều bắt đầu lúc 4 giờ."
+  },
+  {
+   "w": "show times",
+   "pos": "cụm từ",
+   "ipa": "/ʃoʊ taɪmz/",
+   "vi": "giờ diễn, giờ chiếu",
+   "line": 44,
+   "ex": "Can you tell me the show times?",
+   "exvi": "Bạn cho tôi biết giờ diễn được không?"
+  },
+  {
+   "w": "stalls",
+   "pos": "danh từ",
+   "ipa": "/stɔːlz/",
+   "vi": "hàng ghế tầng trệt",
+   "line": 47,
+   "ex": "And would you like to sit in the stalls or the balcony?",
+   "exvi": "Và ông muốn ngồi ở khu ghế tầng dưới hay ban công?"
+  },
+  {
+   "w": "balcony",
+   "pos": "danh từ",
+   "ipa": "/ˈbælkəni/",
+   "vi": "ghế tầng lửng, ban công",
+   "line": 47,
+   "ex": "And would you like to sit in the stalls or the balcony?",
+   "exvi": "Và ông muốn ngồi ở khu ghế tầng dưới hay ban công?"
+  },
+  {
+   "w": "get lost",
+   "pos": "cụm từ",
+   "ipa": "/ɡet lɔːst/",
+   "vi": "bị lạc",
+   "line": 49,
+   "ex": "I hope I don't get lost.",
+   "exvi": "Tôi hy vọng mình không bị lạc."
+  },
+  {
+   "w": "sign",
+   "pos": "danh từ",
+   "ipa": "/saɪn/",
+   "vi": "biển báo",
+   "line": 51,
+   "ex": "There are signs along the way.",
+   "exvi": "Dọc đường có biển chỉ dẫn."
+  },
+  {
+   "w": "along the way",
+   "pos": "cụm từ",
+   "ipa": "/əˈlɔːŋ ðə weɪ/",
+   "vi": "dọc đường",
+   "line": 51,
+   "ex": "There are signs along the way.",
+   "exvi": "Dọc đường có biển chỉ dẫn."
+  }
+ ],
+ "042": [
+  {
+   "w": "describe",
+   "pos": "động từ",
+   "ipa": "/dɪˈskraɪb/",
+   "vi": "mô tả",
+   "line": 2,
+   "ex": "How would you describe your personality?",
+   "exvi": "Bạn mô tả tính cách của mình thế nào?"
+  },
+  {
+   "w": "personality",
+   "pos": "danh từ",
+   "ipa": "/ˌpɜːrsəˈnæləti/",
+   "vi": "tính cách",
+   "line": 2,
+   "ex": "How would you describe your personality?",
+   "exvi": "Bạn mô tả tính cách của mình thế nào?"
+  },
+  {
+   "w": "hard-working",
+   "pos": "tính từ",
+   "ipa": "/ˌhɑːrd ˈwɜːrkɪŋ/",
+   "vi": "chăm chỉ",
+   "line": 3,
+   "ex": "I'm hard-working, eager to learn.",
+   "exvi": "Tôi chăm chỉ và ham học hỏi."
+  },
+  {
+   "w": "eager to learn",
+   "pos": "cụm từ",
+   "ipa": "/ˈiːɡər tə lɜːrn/",
+   "vi": "ham học hỏi",
+   "line": 3,
+   "ex": "I'm hard-working, eager to learn.",
+   "exvi": "Tôi chăm chỉ và ham học hỏi."
+  },
+  {
+   "w": "challenge",
+   "pos": "danh từ",
+   "ipa": "/ˈtʃælɪndʒ/",
+   "vi": "thử thách",
+   "line": 4,
+   "ex": "I enjoy working with other people, and I love challenges.",
+   "exvi": "Tôi thích làm việc với người khác, và tôi yêu thích thử thách."
+  },
+  {
+   "w": "problem solving",
+   "pos": "cụm từ",
+   "ipa": "/ˈprɑːbləm ˌsɑːlvɪŋ/",
+   "vi": "giải quyết vấn đề",
+   "line": 11,
+   "ex": "I enjoy problem solving and challenging work.",
+   "exvi": "Tôi thích giải quyết vấn đề và công việc đầy thử thách."
+  },
+  {
+   "w": "serious about",
+   "pos": "cụm từ",
+   "ipa": "/ˈsɪriəs əˈbaʊt/",
+   "vi": "nghiêm túc với",
+   "line": 12,
+   "ex": "And I'm serious about my work, but I also like to have fun.",
+   "exvi": "Tôi nghiêm túc với công việc, nhưng tôi cũng thích vui vẻ."
+  },
+  {
+   "w": "originally from",
+   "pos": "cụm từ",
+   "ipa": "/əˈrɪdʒənəli frʌm/",
+   "vi": "vốn là người ở",
+   "line": 16,
+   "ex": "I'm originally from Boston, but I've lived in Seattle for eight years now.",
+   "exvi": "Tôi gốc Boston, nhưng tôi đã sống ở Seattle được tám năm rồi."
+  },
+  {
+   "w": "graduate",
+   "pos": "động từ",
+   "ipa": "/ˈɡrædʒueɪt/",
+   "vi": "tốt nghiệp",
+   "line": 20,
+   "ex": "I graduated from the University of Washington in June,",
+   "exvi": "Tôi đã tốt nghiệp Đại học Washington vào tháng Sáu,"
+  },
+  {
+   "w": "full-time job",
+   "pos": "cụm từ",
+   "ipa": "/ˌfʊl ˈtaɪm dʒɑːb/",
+   "vi": "việc làm toàn thời gian",
+   "line": 21,
+   "ex": "and I hope to find a full-time job now.",
+   "exvi": "và bây giờ tôi hy vọng tìm được một công việc toàn thời gian."
+  },
+  {
+   "w": "dedicated",
+   "pos": "tính từ",
+   "ipa": "/ˈdedɪkeɪtɪd/",
+   "vi": "tận tâm",
+   "line": 27,
+   "ex": "Well, I'm a dedicated worker and a people person.",
+   "exvi": "À, tôi là người làm việc tận tâm và hòa đồng."
+  },
+  {
+   "w": "people person",
+   "pos": "cụm từ",
+   "ipa": "/ˈpiːpl ˈpɜːrsn/",
+   "vi": "người hòa đồng, giỏi giao tiếp",
+   "line": 27,
+   "ex": "Well, I'm a dedicated worker and a people person.",
+   "exvi": "À, tôi là người làm việc tận tâm và hòa đồng."
+  }
+ ],
+ "043": [
+  {
+   "w": "lost",
+   "pos": "tính từ",
+   "ipa": "/lɔːst/",
+   "vi": "bị lạc",
+   "line": 3,
+   "ex": "I think I'm lost. Can you help me?",
+   "exvi": "Tôi nghĩ tôi bị lạc. Bạn giúp tôi được không?"
+  },
+  {
+   "w": "direct",
+   "pos": "động từ",
+   "ipa": "/dəˈrekt/",
+   "vi": "chỉ đường",
+   "line": 8,
+   "ex": "You'll have to walk back to the center of the city. I could direct you, but it's complicated.",
+   "exvi": "Bạn sẽ phải đi bộ về trung tâm thành phố. Tôi có thể chỉ đường, nhưng hơi phức tạp."
+  },
+  {
+   "w": "complicated",
+   "pos": "tính từ",
+   "ipa": "/ˈkɑːmplɪkeɪtɪd/",
+   "vi": "phức tạp",
+   "line": 8,
+   "ex": "You'll have to walk back to the center of the city. I could direct you, but it's complicated.",
+   "exvi": "Bạn sẽ phải đi bộ về trung tâm thành phố. Tôi có thể chỉ đường, nhưng hơi phức tạp."
+  },
+  {
+   "w": "catch a taxi",
+   "pos": "cụm từ",
+   "ipa": "/kætʃ ə ˈtæksi/",
+   "vi": "bắt taxi",
+   "line": 9,
+   "ex": "Maybe I better catch a taxi.",
+   "exvi": "Có lẽ tôi nên bắt taxi."
+  },
+  {
+   "w": "a long way away",
+   "pos": "cụm từ",
+   "ipa": "/ə lɔːŋ weɪ əˈweɪ/",
+   "vi": "ở rất xa",
+   "line": 6,
+   "ex": "Yes, I do. You're quite a long way away.",
+   "exvi": "Có, tôi biết. Bạn đang ở khá xa đấy."
+  },
+  {
+   "w": "at the end of the road",
+   "pos": "cụm từ",
+   "ipa": "/æt ði end əv ðə roʊd/",
+   "vi": "ở cuối đường",
+   "line": 10,
+   "ex": "I think that might be a good idea. You can get one at the end of the road.",
+   "exvi": "Tôi nghĩ đó có thể là ý hay. Bạn có thể bắt xe ở cuối đường."
+  },
+  {
+   "w": "Welcome back",
+   "pos": "cụm từ",
+   "ipa": "/ˈwelkəm bæk/",
+   "vi": "chào mừng quay lại",
+   "line": 18,
+   "ex": "Good evening, sir. Welcome back.",
+   "exvi": "Chào buổi tối, thưa ông. Chào mừng ông trở lại."
+  },
+  {
+   "w": "get lost",
+   "pos": "cụm từ",
+   "ipa": "/ɡet lɔːst/",
+   "vi": "bị lạc đường",
+   "line": 23,
+   "ex": "I did get lost on my way back though.",
+   "exvi": "Nhưng trên đường về tôi bị lạc."
+  },
+  {
+   "w": "find your bearings",
+   "pos": "thành ngữ",
+   "ipa": "/faɪnd jʊr ˈberɪŋz/",
+   "vi": "định hướng được",
+   "line": 24,
+   "ex": "Oh dear, I'm sure you'll soon find your bearings.",
+   "exvi": "Ôi trời, tôi chắc ông sẽ sớm quen đường thôi."
+  },
+  {
+   "w": "enough for one day",
+   "pos": "cụm từ",
+   "ipa": "/ɪˈnʌf fər wʌn deɪ/",
+   "vi": "thế là đủ cho một ngày",
+   "line": 25,
+   "ex": "Well, I think that's enough for one day.",
+   "exvi": "Thôi, tôi nghĩ thế là đủ cho một ngày rồi."
+  },
+  {
+   "w": "plan to",
+   "pos": "cụm từ",
+   "ipa": "/plæn tuː/",
+   "vi": "dự định",
+   "line": 29,
+   "ex": "I plan to.",
+   "exvi": "Tôi định vậy."
+  },
+  {
+   "w": "good night's sleep",
+   "pos": "cụm từ",
+   "ipa": "/ɡʊd naɪts sliːp/",
+   "vi": "giấc ngủ ngon",
+   "line": 27,
+   "ex": "Okay, have a good night's sleep.",
+   "exvi": "Được rồi, chúc ông ngủ ngon."
+  }
+ ],
+ "044": [
+  {
+   "w": "conference room",
+   "pos": "cụm từ",
+   "ipa": "/ˈkɑːnfərəns ruːm/",
+   "vi": "phòng họp",
+   "line": 5,
+   "ex": "I'm fine, thank you. Please follow me. We'll meet in the conference room.",
+   "exvi": "Tôi khỏe, cảm ơn cô. Mời cô đi theo tôi. Chúng ta sẽ gặp nhau trong phòng họp."
+  },
+  {
+   "w": "Thank you for coming",
+   "pos": "cụm từ",
+   "ipa": "/θæŋk juː fər ˈkʌmɪŋ/",
+   "vi": "cảm ơn bạn đã đến",
+   "line": 10,
+   "ex": "Thank you for coming.",
+   "exvi": "Cảm ơn ông đã đến."
+  },
+  {
+   "w": "before we begin",
+   "pos": "cụm từ",
+   "ipa": "/bɪˈfɔːr wiː bɪˈɡɪn/",
+   "vi": "trước khi chúng ta bắt đầu",
+   "line": 12,
+   "ex": "Would you like a glass of water or a cup of coffee before we begin?",
+   "exvi": "Ông có muốn một ly nước hay một tách cà phê trước khi chúng ta bắt đầu không?"
+  },
+  {
+   "w": "follow me",
+   "pos": "cụm từ",
+   "ipa": "/ˈfɑːloʊ miː/",
+   "vi": "đi theo tôi",
+   "line": 5,
+   "ex": "I'm fine, thank you. Please follow me. We'll meet in the conference room.",
+   "exvi": "Tôi khỏe, cảm ơn cô. Mời cô đi theo tôi. Chúng ta sẽ gặp nhau trong phòng họp."
+  },
+  {
+   "w": "I'll be right with you",
+   "pos": "cụm từ",
+   "ipa": "/aɪl bi raɪt wɪð juː/",
+   "vi": "tôi sẽ có mặt ngay",
+   "line": 64,
+   "ex": "Could you give me one minute? I'll be right with you. Sure. Thanks.",
+   "exvi": "Bà chờ tôi một phút được không? Tôi sẽ có mặt ngay. Được. Cảm ơn."
+  },
+  {
+   "w": "patient",
+   "pos": "tính từ",
+   "ipa": "/ˈpeɪʃnt/",
+   "vi": "kiên nhẫn",
+   "line": 22,
+   "ex": "Thanks for being patient. Things are quite busy here right now.",
+   "exvi": "Cảm ơn bà đã kiên nhẫn. Ở đây đang khá bận."
+  },
+  {
+   "w": "It's no problem",
+   "pos": "cụm từ",
+   "ipa": "/ɪts noʊ ˈprɑːbləm/",
+   "vi": "không có gì",
+   "line": 23,
+   "ex": "It's no problem.",
+   "exvi": "Không sao đâu."
+  },
+  {
+   "w": "accounting",
+   "pos": "danh từ",
+   "ipa": "/əˈkaʊntɪŋ/",
+   "vi": "kế toán",
+   "line": 27,
+   "ex": "Yes, I'm here to see Mr. Davis about the accounting position.",
+   "exvi": "Vâng, tôi đến gặp ông Davis về vị trí kế toán."
+  },
+  {
+   "w": "position",
+   "pos": "danh từ",
+   "ipa": "/pəˈzɪʃn/",
+   "vi": "vị trí tuyển dụng",
+   "line": 27,
+   "ex": "Yes, I'm here to see Mr. Davis about the accounting position.",
+   "exvi": "Vâng, tôi đến gặp ông Davis về vị trí kế toán."
+  },
+  {
+   "w": "fill out",
+   "pos": "cụm động từ",
+   "ipa": "/fɪl aʊt/",
+   "vi": "điền (đơn)",
+   "line": 31,
+   "ex": "Could I have you fill out this application form?",
+   "exvi": "Bạn điền vào mẫu đơn xin việc này được không?"
+  },
+  {
+   "w": "application form",
+   "pos": "cụm từ",
+   "ipa": "/ˌæplɪˈkeɪʃn fɔːrm/",
+   "vi": "đơn xin việc",
+   "line": 31,
+   "ex": "Could I have you fill out this application form?",
+   "exvi": "Bạn điền vào mẫu đơn xin việc này được không?"
+  },
+  {
+   "w": "take your time",
+   "pos": "thành ngữ",
+   "ipa": "/teɪk jɔːr taɪm/",
+   "vi": "cứ thong thả",
+   "line": 33,
+   "ex": "Take your time. Just let me know when you're finished.",
+   "exvi": "Cứ thong thả. Điền xong thì báo cho tôi biết nhé."
+  }
+ ]
+}

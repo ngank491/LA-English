@@ -1,0 +1,16 @@
+# Video gốc và video đã chuyển đổi (bản quyền bộ "English Conversation", dung lượng lớn) — không đưa lên Git
+*.flv
+app/media/
+
+# Bản build / bộ cài (bộ cài .exe được đăng ở mục Releases)
+installer/Output/
+installer/build/
+installer/exe/
+
+# Nhật ký, file tạm
+*.log
+__pycache__/
+*.pyc
+
+# Cấu hình cục bộ của Claude Code
+.claude/

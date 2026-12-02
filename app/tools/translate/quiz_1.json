@@ -1,0 +1,1595 @@
+{
+ "001": [
+  {
+   "type": "fill",
+   "q": "She ___ at the pub last night.",
+   "options": [
+    "drank",
+    "drink",
+    "drinked",
+    "drunk"
+   ],
+   "answer": 0,
+   "explain": "Last night là quá khứ; drink là động từ bất quy tắc: drink – drank.",
+   "point": 1,
+   "line": 10
+  },
+  {
+   "type": "fill",
+   "q": "Did you ___ at the park?",
+   "options": [
+    "swam",
+    "swim",
+    "swum",
+    "swimming"
+   ],
+   "answer": 1,
+   "explain": "Sau Did dùng động từ nguyên mẫu: swim, không dùng dạng quá khứ.",
+   "point": 2,
+   "line": 14
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Did he slept at the hotel?",
+    "Does he slept at the hotel?",
+    "Did he sleep at the hotel?",
+    "Did he sleeps at the hotel?"
+   ],
+   "answer": 2,
+   "explain": "Did + chủ ngữ + động từ nguyên mẫu. Các câu kia dùng sai dạng động từ sau Did/Does.",
+   "point": 2,
+   "line": 16
+  },
+  {
+   "type": "error",
+   "q": "We eated at the restaurant.",
+   "options": [
+    "We",
+    "at the",
+    "restaurant",
+    "eated"
+   ],
+   "answer": 3,
+   "explain": "Eat là động từ bất quy tắc: quá khứ là ate, không phải eated.",
+   "point": 1,
+   "line": 11
+  },
+  {
+   "type": "fill",
+   "q": "___ did you buy a car? – I bought a car yesterday.",
+   "options": [
+    "Where",
+    "Who",
+    "When",
+    "What"
+   ],
+   "answer": 2,
+   "explain": "Câu trả lời nêu thời gian (yesterday) nên dùng When.",
+   "point": 3,
+   "line": 44
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Bạn đã mua gì ở chợ?”",
+   "options": [
+    "What did you buy at the market?",
+    "What do you buy at the market?",
+    "Where did you buy at the market?",
+    "What did you bought at the market?"
+   ],
+   "answer": 0,
+   "explain": "What did + S + V nguyên mẫu hỏi việc đã làm. Các câu khác sai thì, sai từ hỏi hoặc sai dạng động từ.",
+   "point": 3,
+   "line": 52
+  },
+  {
+   "type": "response",
+   "q": "Did you buy food at the mall?",
+   "options": [
+    "No, we didn't. We buy food at the store.",
+    "No, we don't. We bought food at the store.",
+    "No, we didn't bought. We bought food at the store.",
+    "No, we didn't. We bought food at the store."
+   ],
+   "answer": 3,
+   "explain": "Hỏi với Did thì trả lời với didn't; câu giải thích dùng quá khứ bought.",
+   "point": 2,
+   "line": 22
+  },
+  {
+   "type": "error",
+   "q": "Where did he slept last night?",
+   "options": [
+    "Where",
+    "slept",
+    "did",
+    "last night"
+   ],
+   "answer": 1,
+   "explain": "Sau did phải dùng động từ nguyên mẫu: Where did he sleep?",
+   "point": 3,
+   "line": 32
+  }
+ ],
+ "003": [
+  {
+   "type": "fill",
+   "q": "Where ___ she live? – She lives in England.",
+   "options": [
+    "does",
+    "do",
+    "is",
+    "did"
+   ],
+   "answer": 0,
+   "explain": "Chủ ngữ she (ngôi thứ ba số ít) đi với does.",
+   "point": 3,
+   "line": 20
+  },
+  {
+   "type": "fill",
+   "q": "He ___ in Tokyo.",
+   "options": [
+    "live",
+    "lives",
+    "living",
+    "is live"
+   ],
+   "answer": 1,
+   "explain": "Hiện tại đơn với he phải thêm -s: lives.",
+   "point": 2,
+   "line": 19
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Does she lives in Australia?",
+    "Do she live in Australia?",
+    "Does she live in Australia?",
+    "Does she living in Australia?"
+   ],
+   "answer": 2,
+   "explain": "Does + S + V nguyên mẫu; không thêm -s sau does và không dùng do với she.",
+   "point": 1,
+   "line": 28
+  },
+  {
+   "type": "error",
+   "q": "Where do he live?",
+   "options": [
+    "Where",
+    "he",
+    "live",
+    "do"
+   ],
+   "answer": 3,
+   "explain": "Với he phải dùng does: Where does he live?",
+   "point": 3,
+   "line": 18
+  },
+  {
+   "type": "response",
+   "q": "Do they live on Pine Avenue?",
+   "options": [
+    "Yes, they does.",
+    "Yes, they are.",
+    "Yes, they do.",
+    "Yes, they doing."
+   ],
+   "answer": 2,
+   "explain": "Câu hỏi với Do thì trả lời ngắn Yes, they do.",
+   "point": 1,
+   "line": 26
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Cô ấy sống ở Anh.”",
+   "options": [
+    "She lives in England.",
+    "She live in England.",
+    "She is live in England.",
+    "She living in England."
+   ],
+   "answer": 0,
+   "explain": "Hiện tại đơn với she: động từ thêm -s, không cần is.",
+   "point": 2,
+   "line": 21
+  },
+  {
+   "type": "fill",
+   "q": "Does he ___ in Tokyo?",
+   "options": [
+    "lives",
+    "living",
+    "lived",
+    "live"
+   ],
+   "answer": 3,
+   "explain": "Sau Does dùng động từ nguyên mẫu: live.",
+   "point": 1,
+   "line": 30
+  },
+  {
+   "type": "error",
+   "q": "My brother study business at university.",
+   "options": [
+    "My brother",
+    "study",
+    "business",
+    "at university"
+   ],
+   "answer": 1,
+   "explain": "My brother là ngôi thứ ba số ít nên động từ phải là studies.",
+   "point": 2,
+   "line": 4
+  }
+ ],
+ "004": [
+  {
+   "type": "fill",
+   "q": "She ___ swim next week.",
+   "options": [
+    "will",
+    "wills",
+    "is will",
+    "going"
+   ],
+   "answer": 0,
+   "explain": "Will + động từ nguyên mẫu, will không đổi theo ngôi.",
+   "point": 1,
+   "line": 13
+  },
+  {
+   "type": "fill",
+   "q": "What are you ___ to do tomorrow?",
+   "options": [
+    "go",
+    "going",
+    "went",
+    "will"
+   ],
+   "answer": 1,
+   "explain": "Cấu trúc kế hoạch: be + going to + V.",
+   "point": 2,
+   "line": 1
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Will he plays tennis?",
+    "Does he will play tennis?",
+    "Will he play tennis?",
+    "Will he to play tennis?"
+   ],
+   "answer": 2,
+   "explain": "Will + S + V nguyên mẫu (không to, không -s).",
+   "point": 1,
+   "line": 35
+  },
+  {
+   "type": "error",
+   "q": "I'm going to staying home tomorrow.",
+   "options": [
+    "I'm",
+    "going to",
+    "home",
+    "staying"
+   ],
+   "answer": 3,
+   "explain": "Sau going to dùng động từ nguyên mẫu: stay.",
+   "point": 2,
+   "line": 6
+  },
+  {
+   "type": "fill",
+   "q": "What kind of movies ___ she like? – She likes scary movies.",
+   "options": [
+    "do",
+    "is",
+    "does",
+    "will"
+   ],
+   "answer": 2,
+   "explain": "She đi với does trong câu hỏi hiện tại đơn.",
+   "point": 3,
+   "line": 79
+  },
+  {
+   "type": "response",
+   "q": "Will you come to school?",
+   "options": [
+    "No, I won't.",
+    "No, I don't.",
+    "No, I willn't.",
+    "No, I'm not."
+   ],
+   "answer": 0,
+   "explain": "Hỏi với Will thì trả lời với will/won't (won't = will not).",
+   "point": 1,
+   "line": 32
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Anh ấy thích khu rừng.”",
+   "options": [
+    "He like the forest.",
+    "He liking the forest.",
+    "He is like the forest.",
+    "He likes the forest."
+   ],
+   "answer": 3,
+   "explain": "Hiện tại đơn với he: likes.",
+   "point": 3,
+   "line": 66
+  },
+  {
+   "type": "error",
+   "q": "Does he likes the beach?",
+   "options": [
+    "Does",
+    "likes",
+    "he",
+    "the beach"
+   ],
+   "answer": 1,
+   "explain": "Sau Does dùng động từ nguyên mẫu: Does he like the beach?",
+   "point": 3,
+   "line": 73
+  }
+ ],
+ "005": [
+  {
+   "type": "fill",
+   "q": "What did you ___? – I saw Star Wars.",
+   "options": [
+    "see",
+    "saw",
+    "seen",
+    "seeing"
+   ],
+   "answer": 0,
+   "explain": "Sau did dùng động từ nguyên mẫu: see.",
+   "point": 1,
+   "line": 3
+  },
+  {
+   "type": "fill",
+   "q": "I ___ to see a movie yesterday.",
+   "options": [
+    "go",
+    "went",
+    "goed",
+    "gone"
+   ],
+   "answer": 1,
+   "explain": "Yesterday là quá khứ; go – went (bất quy tắc).",
+   "point": 1,
+   "line": 2
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Did the food good?",
+    "Were the food good?",
+    "Was the food good?",
+    "Is the food was good?"
+   ],
+   "answer": 2,
+   "explain": "The food là số ít, quá khứ dùng Was để nhận xét.",
+   "point": 2,
+   "line": 11
+  },
+  {
+   "type": "error",
+   "q": "Where did you went yesterday?",
+   "options": [
+    "Where",
+    "did",
+    "yesterday",
+    "went"
+   ],
+   "answer": 3,
+   "explain": "Sau did dùng nguyên mẫu: Where did you go yesterday?",
+   "point": 1,
+   "line": 9
+  },
+  {
+   "type": "response",
+   "q": "Was it good?",
+   "options": [
+    "Yes, it did very exciting.",
+    "Yes, it were very exciting.",
+    "Yes, it was very exciting.",
+    "Yes, I was very exciting."
+   ],
+   "answer": 2,
+   "explain": "Hỏi với Was it thì trả lời Yes, it was.",
+   "point": 2,
+   "line": 5
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Chúng tôi đã đến Sizzlers.”",
+   "options": [
+    "We went to Sizzlers.",
+    "We go to Sizzlers.",
+    "We goed to Sizzlers.",
+    "We were go to Sizzlers."
+   ],
+   "answer": 0,
+   "explain": "Quá khứ của go là went.",
+   "point": 1,
+   "line": 10
+  },
+  {
+   "type": "response",
+   "q": "What did you do yesterday?",
+   "options": [
+    "I go to eat with my family.",
+    "I was eat with my family.",
+    "I did to eat with my family.",
+    "I went to eat with my family."
+   ],
+   "answer": 3,
+   "explain": "Hỏi quá khứ nên trả lời bằng động từ quá khứ: went.",
+   "point": 1,
+   "line": 1
+  },
+  {
+   "type": "fill",
+   "q": "Yesterday the movie ___ very exciting.",
+   "options": [
+    "were",
+    "was",
+    "did",
+    "do"
+   ],
+   "answer": 1,
+   "explain": "Chủ ngữ số ít, quá khứ của to be là was.",
+   "point": 2,
+   "line": 6
+  }
+ ],
+ "006": [
+  {
+   "type": "fill",
+   "q": "___ he going to swim? – No, he isn't.",
+   "options": [
+    "Is",
+    "Are",
+    "Does",
+    "Will"
+   ],
+   "answer": 0,
+   "explain": "He đi với is: Is he going to swim?",
+   "point": 1,
+   "line": 51
+  },
+  {
+   "type": "fill",
+   "q": "She ___ going to work tomorrow.",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "do"
+   ],
+   "answer": 1,
+   "explain": "She đi với is.",
+   "point": 2,
+   "line": 8
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "What is they going to do Saturday?",
+    "What they are going to do Saturday?",
+    "What are they going to do Saturday?",
+    "What are they going do Saturday?"
+   ],
+   "answer": 2,
+   "explain": "Wh- + are + they + going to + V.",
+   "point": 3,
+   "line": 25
+  },
+  {
+   "type": "error",
+   "q": "When is he going to plays tennis?",
+   "options": [
+    "When",
+    "is",
+    "going to",
+    "plays"
+   ],
+   "answer": 3,
+   "explain": "Sau going to dùng động từ nguyên mẫu: play.",
+   "point": 3,
+   "line": 41
+  },
+  {
+   "type": "response",
+   "q": "Are you going to eat?",
+   "options": [
+    "Yes, I do.",
+    "Yes, I going.",
+    "Yes, I am.",
+    "Yes, I will to."
+   ],
+   "answer": 2,
+   "explain": "Hỏi với Are you thì trả lời Yes, I am.",
+   "point": 1,
+   "line": 49
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Chúng tôi sẽ đi Paris vào tháng tới.”",
+   "options": [
+    "We are going to Paris next month.",
+    "We going to Paris next month.",
+    "We are go to Paris next month.",
+    "We are going Paris next month."
+   ],
+   "answer": 0,
+   "explain": "Going + to + nơi chốn: cần giới từ to.",
+   "point": 2,
+   "line": 14
+  },
+  {
+   "type": "fill",
+   "q": "When ___ Mary going to come? – Mary's going to come next year.",
+   "options": [
+    "are",
+    "do",
+    "does",
+    "is"
+   ],
+   "answer": 3,
+   "explain": "Mary là số ít nên dùng is.",
+   "point": 3,
+   "line": 47
+  },
+  {
+   "type": "error",
+   "q": "They is going to the restaurant on Saturday.",
+   "options": [
+    "They",
+    "is",
+    "going to",
+    "on Saturday"
+   ],
+   "answer": 1,
+   "explain": "They đi với are: They are going to the restaurant.",
+   "point": 2,
+   "line": 18
+  }
+ ],
+ "007": [
+  {
+   "type": "fill",
+   "q": "Where ___ they from? – They're from Japan.",
+   "options": [
+    "are",
+    "is",
+    "do",
+    "does"
+   ],
+   "answer": 0,
+   "explain": "They đi với are.",
+   "point": 1,
+   "line": 19
+  },
+  {
+   "type": "fill",
+   "q": "___ she from America? – Yes, she is.",
+   "options": [
+    "Are",
+    "Is",
+    "Does",
+    "Do"
+   ],
+   "answer": 1,
+   "explain": "She đi với Is trong câu hỏi Yes/No.",
+   "point": 2,
+   "line": 25
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Where he is from?",
+    "Where does he from?",
+    "Where is he from?",
+    "Where is he come from?"
+   ],
+   "answer": 2,
+   "explain": "Where + is + he + from? là trật tự đúng.",
+   "point": 1,
+   "line": 17
+  },
+  {
+   "type": "error",
+   "q": "I used to living in Oxford.",
+   "options": [
+    "I",
+    "used to",
+    "in Oxford",
+    "living"
+   ],
+   "answer": 3,
+   "explain": "Used to + động từ nguyên mẫu: used to live.",
+   "point": 3,
+   "line": 10
+  },
+  {
+   "type": "response",
+   "q": "Are you from England?",
+   "options": [
+    "No, I do from Spain.",
+    "No, I from Spain.",
+    "No, I'm from Spain.",
+    "No, I'm come Spain."
+   ],
+   "answer": 2,
+   "explain": "Trả lời: No, I'm from + nước. Cần I'm (I am).",
+   "point": 2,
+   "line": 23
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Trước đây tôi từng sống ở Oxford.”",
+   "options": [
+    "I used to live in Oxford.",
+    "I use to live in Oxford.",
+    "I used to living in Oxford.",
+    "I was used live in Oxford."
+   ],
+   "answer": 0,
+   "explain": "Thói quen/trạng thái trong quá khứ: used to + V nguyên mẫu.",
+   "point": 3,
+   "line": 10
+  },
+  {
+   "type": "fill",
+   "q": "She ___ from England.",
+   "options": [
+    "are",
+    "am",
+    "does",
+    "is"
+   ],
+   "answer": 3,
+   "explain": "She đi với is (She's).",
+   "point": 1,
+   "line": 12
+  },
+  {
+   "type": "response",
+   "q": "Where are you from?",
+   "options": [
+    "I from New York.",
+    "I'm from New York.",
+    "I do from New York.",
+    "I'm come New York."
+   ],
+   "answer": 1,
+   "explain": "Phải có động từ be: I'm from + nơi.",
+   "point": 1,
+   "line": 15
+  }
+ ],
+ "008": [
+  {
+   "type": "fill",
+   "q": "He ___ play tennis.",
+   "options": [
+    "can",
+    "cans",
+    "can to",
+    "is can"
+   ],
+   "answer": 0,
+   "explain": "Can không đổi theo ngôi và đi thẳng với động từ nguyên mẫu.",
+   "point": 1,
+   "line": 16
+  },
+  {
+   "type": "fill",
+   "q": "Can she ___ Italian food? – No, she can't.",
+   "options": [
+    "cooks",
+    "cook",
+    "cooking",
+    "to cook"
+   ],
+   "answer": 1,
+   "explain": "Sau can dùng động từ nguyên mẫu không to.",
+   "point": 2,
+   "line": 32
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "They can speaks Chinese.",
+    "They cans speak Chinese.",
+    "They can speak Chinese.",
+    "They can to speak Chinese."
+   ],
+   "answer": 2,
+   "explain": "Can + V nguyên mẫu, không thêm -s, không to.",
+   "point": 1,
+   "line": 19
+  },
+  {
+   "type": "error",
+   "q": "Can he plays tennis?",
+   "options": [
+    "Can",
+    "he",
+    "tennis",
+    "plays"
+   ],
+   "answer": 3,
+   "explain": "Sau can dùng nguyên mẫu: Can he play tennis?",
+   "point": 2,
+   "line": 30
+  },
+  {
+   "type": "response",
+   "q": "How are you today?",
+   "options": [
+    "I do fine, thanks.",
+    "I'm from fine, thanks.",
+    "I'm fine, thanks.",
+    "Yes, I am today."
+   ],
+   "answer": 2,
+   "explain": "Đáp lời hỏi thăm: I'm fine, thanks.",
+   "point": 3,
+   "line": 3
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Cô ấy không biết lái xe.”",
+   "options": [
+    "She can't drive.",
+    "She not can drive.",
+    "She can't to drive.",
+    "She doesn't can drive."
+   ],
+   "answer": 0,
+   "explain": "Phủ định: can't + V nguyên mẫu.",
+   "point": 1,
+   "line": 23
+  },
+  {
+   "type": "response",
+   "q": "Can they speak German?",
+   "options": [
+    "No, they don't can.",
+    "No, they can't speaks.",
+    "No, they not.",
+    "No, they can't."
+   ],
+   "answer": 3,
+   "explain": "Hỏi với Can thì trả lời No, they can't.",
+   "point": 2,
+   "line": 28
+  },
+  {
+   "type": "fill",
+   "q": "How ___ you today? – I'm fine, thanks.",
+   "options": [
+    "do",
+    "are",
+    "can",
+    "is"
+   ],
+   "answer": 1,
+   "explain": "Hỏi thăm sức khoẻ: How are you?",
+   "point": 3,
+   "line": 3
+  }
+ ],
+ "010": [
+  {
+   "type": "fill",
+   "q": "How ___ the weather yesterday? – It was sunny.",
+   "options": [
+    "was",
+    "is",
+    "were",
+    "will"
+   ],
+   "answer": 0,
+   "explain": "Yesterday là quá khứ: How was the weather?",
+   "point": 1,
+   "line": 6
+  },
+  {
+   "type": "fill",
+   "q": "___ it warm yesterday? – No, it wasn't.",
+   "options": [
+    "Is",
+    "Was",
+    "Will",
+    "Were"
+   ],
+   "answer": 1,
+   "explain": "Yesterday dùng Was it ...?",
+   "point": 2,
+   "line": 14
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Will it cloudy tomorrow?",
+    "Does it be cloudy tomorrow?",
+    "Will it be cloudy tomorrow?",
+    "Will be it cloudy tomorrow?"
+   ],
+   "answer": 2,
+   "explain": "Will it be + tính từ: cần be sau will.",
+   "point": 2,
+   "line": 16
+  },
+  {
+   "type": "error",
+   "q": "I used to being an actor.",
+   "options": [
+    "I",
+    "used to",
+    "an actor",
+    "being"
+   ],
+   "answer": 3,
+   "explain": "Used to + nguyên mẫu: used to be.",
+   "point": 3,
+   "line": 1
+  },
+  {
+   "type": "response",
+   "q": "Is it going to be windy tomorrow?",
+   "options": [
+    "No, it doesn't.",
+    "No, it wasn't.",
+    "No, it isn't.",
+    "No, it didn't."
+   ],
+   "answer": 2,
+   "explain": "Hỏi với Is it going to thì trả lời với isn't.",
+   "point": 2,
+   "line": 18
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Hôm qua trời nắng.”",
+   "options": [
+    "It was sunny yesterday.",
+    "It is sunny yesterday.",
+    "It were sunny yesterday.",
+    "It will sunny yesterday."
+   ],
+   "answer": 0,
+   "explain": "Quá khứ của to be với it là was.",
+   "point": 1,
+   "line": 7
+  },
+  {
+   "type": "response",
+   "q": "How's the weather today?",
+   "options": [
+    "It rainy.",
+    "It does rainy.",
+    "He's rainy.",
+    "It's rainy."
+   ],
+   "answer": 3,
+   "explain": "Mô tả thời tiết: It's + tính từ.",
+   "point": 1,
+   "line": 4
+  },
+  {
+   "type": "fill",
+   "q": "I ___ live in Los Angeles, but now I live in Chicago.",
+   "options": [
+    "use to",
+    "used to",
+    "am used to",
+    "was used to"
+   ],
+   "answer": 1,
+   "explain": "Chỉ việc từng làm trong quá khứ: used to + V.",
+   "point": 3,
+   "line": 0
+  }
+ ],
+ "011": [
+  {
+   "type": "fill",
+   "q": "He ___ a pencil.",
+   "options": [
+    "wants",
+    "want",
+    "is want",
+    "wanting"
+   ],
+   "answer": 0,
+   "explain": "He là ngôi thứ ba số ít: wants.",
+   "point": 1,
+   "line": 7
+  },
+  {
+   "type": "fill",
+   "q": "They want ___ stay home.",
+   "options": [
+    "for",
+    "to",
+    "at",
+    "that"
+   ],
+   "answer": 1,
+   "explain": "Want to + động từ nguyên mẫu.",
+   "point": 2,
+   "line": 21
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Does she wants to sleep?",
+    "Do she want to sleep?",
+    "Does she want to sleep?",
+    "Does she want sleep?"
+   ],
+   "answer": 2,
+   "explain": "Does + S + want to + V; want không thêm -s sau does.",
+   "point": 3,
+   "line": 30
+  },
+  {
+   "type": "error",
+   "q": "Do you wants an apple?",
+   "options": [
+    "Do",
+    "you",
+    "an apple",
+    "wants"
+   ],
+   "answer": 3,
+   "explain": "Sau Do dùng want, không thêm -s.",
+   "point": 3,
+   "line": 10
+  },
+  {
+   "type": "response",
+   "q": "Does she want some apples?",
+   "options": [
+    "No, she don't.",
+    "No, she isn't.",
+    "No, she doesn't.",
+    "No, she wants not."
+   ],
+   "answer": 2,
+   "explain": "Hỏi với Does thì trả lời she doesn't.",
+   "point": 3,
+   "line": 12
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Anh ấy muốn đi bơi.”",
+   "options": [
+    "He wants to swim.",
+    "He want to swim.",
+    "He wants swim.",
+    "He is want to swim."
+   ],
+   "answer": 0,
+   "explain": "He wants to + V.",
+   "point": 2,
+   "line": 22
+  },
+  {
+   "type": "fill",
+   "q": "___ they want to go out? – No, they don't.",
+   "options": [
+    "Does",
+    "Are",
+    "Will",
+    "Do"
+   ],
+   "answer": 3,
+   "explain": "They đi với Do.",
+   "point": 3,
+   "line": 28
+  },
+  {
+   "type": "error",
+   "q": "I want a apple.",
+   "options": [
+    "I",
+    "a",
+    "want",
+    "apple"
+   ],
+   "answer": 1,
+   "explain": "Apple bắt đầu bằng nguyên âm nên dùng an: an apple.",
+   "point": 1,
+   "line": 4
+  }
+ ],
+ "012": [
+  {
+   "type": "fill",
+   "q": "Would you like ___ do something together today?",
+   "options": [
+    "to",
+    "for",
+    "doing",
+    "that"
+   ],
+   "answer": 0,
+   "explain": "Would you like to + V nguyên mẫu.",
+   "point": 1,
+   "line": 11
+  },
+  {
+   "type": "fill",
+   "q": "Why don't you ___ to my house?",
+   "options": [
+    "comes",
+    "come",
+    "coming",
+    "to come"
+   ],
+   "answer": 1,
+   "explain": "Why don't you + động từ nguyên mẫu.",
+   "point": 2,
+   "line": 24
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Why you don't come to my house?",
+    "Why don't you coming to my house?",
+    "Why don't you come to my house?",
+    "Why doesn't you come to my house?"
+   ],
+   "answer": 2,
+   "explain": "Cấu trúc gợi ý: Why don't you + V.",
+   "point": 2,
+   "line": 24
+  },
+  {
+   "type": "error",
+   "q": "I'll to be there in about an hour.",
+   "options": [
+    "I'll",
+    "in",
+    "about an hour",
+    "to be"
+   ],
+   "answer": 3,
+   "explain": "I'll = I will, sau will dùng nguyên mẫu: I'll be there.",
+   "point": 3,
+   "line": 15
+  },
+  {
+   "type": "response",
+   "q": "Would you like to do something together today?",
+   "options": [
+    "That sound good.",
+    "I'm sounds good.",
+    "That sounds good.",
+    "It sounds goodly."
+   ],
+   "answer": 2,
+   "explain": "Đáp lại lời mời: That sounds good.",
+   "point": 1,
+   "line": 11
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Sao bạn không đến nhà tôi nhỉ?”",
+   "options": [
+    "Why don't you come to my house?",
+    "Why you come to my house?",
+    "Why aren't you come to my house?",
+    "Why don't you to come to my house?"
+   ],
+   "answer": 0,
+   "explain": "Why don't you + V dùng để gợi ý.",
+   "point": 2,
+   "line": 24
+  },
+  {
+   "type": "fill",
+   "q": "Bob, I'm ___. What time is it?",
+   "options": [
+    "sleep",
+    "sleeps",
+    "slept",
+    "sleeping"
+   ],
+   "answer": 3,
+   "explain": "Hiện tại tiếp diễn: am/is/are + V-ing.",
+   "point": 3,
+   "line": 4
+  },
+  {
+   "type": "response",
+   "q": "Hey, are you free today?",
+   "options": [
+    "Yeah, I free.",
+    "Yeah, I'm free.",
+    "Yeah, I do free.",
+    "Yeah, I'm freely."
+   ],
+   "answer": 1,
+   "explain": "Trả lời bằng I'm free (to be + tính từ).",
+   "line": 9
+  }
+ ],
+ "013": [
+  {
+   "type": "fill",
+   "q": "Have you ___ breakfast yet?",
+   "options": [
+    "had",
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": 0,
+   "explain": "Have you + V3 (had).",
+   "point": 1,
+   "line": 15
+  },
+  {
+   "type": "fill",
+   "q": "I haven't had my coffee ___.",
+   "options": [
+    "yesterday",
+    "yet",
+    "ago",
+    "last"
+   ],
+   "answer": 1,
+   "explain": "Yet dùng trong câu phủ định/nghi vấn của hiện tại hoàn thành.",
+   "point": 1,
+   "line": 7
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Do you has any fresh orange juice?",
+    "Does you have any fresh orange juice?",
+    "Do you have any fresh orange juice?",
+    "Do you have fresh any orange juice?"
+   ],
+   "answer": 2,
+   "explain": "Do you have any + danh từ; have không thêm -s sau do.",
+   "point": 2,
+   "line": 10
+  },
+  {
+   "type": "error",
+   "q": "Let's going out and get something to eat.",
+   "options": [
+    "Let's",
+    "get",
+    "something to eat",
+    "going"
+   ],
+   "answer": 3,
+   "explain": "Let's + động từ nguyên mẫu: Let's go.",
+   "point": 3,
+   "line": 18
+  },
+  {
+   "type": "response",
+   "q": "Have you had breakfast yet?",
+   "options": [
+    "No, I hasn't.",
+    "No, I haven't had not.",
+    "No, I haven't.",
+    "No, I'm not."
+   ],
+   "answer": 2,
+   "explain": "Hỏi với Have you thì trả lời No, I haven't.",
+   "point": 1,
+   "line": 15
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Chúng ta hãy ra ngoài kiếm gì đó ăn.”",
+   "options": [
+    "Let's go out and get something to eat.",
+    "Let's going out and get something to eat.",
+    "Let's to go out and get something to eat.",
+    "Let's goes out and get something to eat."
+   ],
+   "answer": 0,
+   "explain": "Let's + V nguyên mẫu.",
+   "point": 3,
+   "line": 18
+  },
+  {
+   "type": "fill",
+   "q": "Would you like ___ grape juice?",
+   "options": [
+    "a few",
+    "many",
+    "several",
+    "some"
+   ],
+   "answer": 3,
+   "explain": "Grape juice là danh từ không đếm được, lời mời dùng some.",
+   "point": 2,
+   "line": 11
+  },
+  {
+   "type": "error",
+   "q": "I haven't have my coffee yet.",
+   "options": [
+    "I",
+    "have",
+    "haven't",
+    "my coffee"
+   ],
+   "answer": 1,
+   "explain": "Haven't + V3: I haven't had my coffee yet.",
+   "point": 1,
+   "line": 7
+  }
+ ],
+ "014": [
+  {
+   "type": "fill",
+   "q": "This ___ Bob. We went to school together.",
+   "options": [
+    "is",
+    "are",
+    "am",
+    "does"
+   ],
+   "answer": 0,
+   "explain": "Giới thiệu một người: This is + tên.",
+   "point": 1,
+   "line": 16
+  },
+  {
+   "type": "fill",
+   "q": "Can I ___ you anything to drink?",
+   "options": [
+    "gets",
+    "get",
+    "getting",
+    "to get"
+   ],
+   "answer": 1,
+   "explain": "Can I + động từ nguyên mẫu.",
+   "point": 2,
+   "line": 19
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "I like black my coffee.",
+    "I likes my coffee black.",
+    "I like my coffee black.",
+    "I am like my coffee black."
+   ],
+   "answer": 2,
+   "explain": "Cấu trúc: I like my coffee + tính từ.",
+   "point": 3,
+   "line": 21
+  },
+  {
+   "type": "error",
+   "q": "We goed to school together.",
+   "options": [
+    "We",
+    "to school",
+    "together",
+    "goed"
+   ],
+   "answer": 3,
+   "explain": "Go là bất quy tắc: quá khứ là went.",
+   "line": 16
+  },
+  {
+   "type": "response",
+   "q": "Would you like sugar and milk?",
+   "options": [
+    "No, thanks. I like black my coffee.",
+    "No, thanks. I likes my coffee black.",
+    "No, thanks. I like my coffee black.",
+    "No, thanks. I like my coffee blackly."
+   ],
+   "answer": 2,
+   "explain": "Tính từ đứng sau coffee: my coffee black.",
+   "point": 3,
+   "line": 20
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Tôi có thể lấy gì uống cho bạn không?”",
+   "options": [
+    "Can I get you anything to drink?",
+    "Can I getting you anything to drink?",
+    "Do I can get you anything to drink?",
+    "Can I get you something to drinking?"
+   ],
+   "answer": 0,
+   "explain": "Can I get you ...? là cách hỏi lịch sự khi phục vụ.",
+   "point": 2,
+   "line": 19
+  },
+  {
+   "type": "fill",
+   "q": "Hi. Nice to meet you, Juanita. – Hi. Nice to meet you ___.",
+   "options": [
+    "either",
+    "neither",
+    "to",
+    "too"
+   ],
+   "answer": 3,
+   "explain": "Đáp lại lời chào: Nice to meet you too.",
+   "point": 1,
+   "line": 18
+  },
+  {
+   "type": "fill",
+   "q": "We ___ have any orange juice.",
+   "options": [
+    "doesn't",
+    "don't",
+    "aren't",
+    "not"
+   ],
+   "answer": 1,
+   "explain": "We đi với don't để phủ định.",
+   "line": 14
+  }
+ ],
+ "015": [
+  {
+   "type": "fill",
+   "q": "What do you like ___ eat for breakfast?",
+   "options": [
+    "to",
+    "for",
+    "at",
+    "in"
+   ],
+   "answer": 0,
+   "explain": "Like to + động từ nguyên mẫu.",
+   "point": 1,
+   "line": 1
+  },
+  {
+   "type": "fill",
+   "q": "You ___ have a cup of coffee and a blueberry muffin.",
+   "options": [
+    "coulds",
+    "could",
+    "are could",
+    "to could"
+   ],
+   "answer": 1,
+   "explain": "Could + V nguyên mẫu để gợi ý.",
+   "point": 2,
+   "line": 11
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Do you know what do you want to get?",
+    "Do you know what you wants to get?",
+    "Do you know what you want to get?",
+    "Do you know what want you to get?"
+   ],
+   "answer": 2,
+   "explain": "Trong câu hỏi lồng, giữ trật tự câu khẳng định: what you want.",
+   "point": 3,
+   "line": 13
+  },
+  {
+   "type": "error",
+   "q": "What do you recommends for breakfast?",
+   "options": [
+    "What",
+    "do",
+    "for breakfast",
+    "recommends"
+   ],
+   "answer": 3,
+   "explain": "Sau do dùng nguyên mẫu: recommend.",
+   "point": 2,
+   "line": 5
+  },
+  {
+   "type": "response",
+   "q": "So, what do you recommend for breakfast?",
+   "options": [
+    "You could to have some scrambled eggs.",
+    "You could having some scrambled eggs.",
+    "You could have some scrambled eggs.",
+    "You coulds have some scrambled eggs."
+   ],
+   "answer": 2,
+   "explain": "Could + V nguyên mẫu không to, không -s.",
+   "point": 2,
+   "line": 5
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Bạn thích ăn gì vào bữa sáng?”",
+   "options": [
+    "What do you like to eat for breakfast?",
+    "What you like to eat for breakfast?",
+    "What does you like to eat for breakfast?",
+    "What do you like eating to breakfast?"
+   ],
+   "answer": 0,
+   "explain": "What do you like to + V...? là câu hỏi chuẩn.",
+   "point": 1,
+   "line": 1
+  },
+  {
+   "type": "fill",
+   "q": "Do you know what you ___ to get?",
+   "options": [
+    "wants",
+    "wanting",
+    "to want",
+    "want"
+   ],
+   "answer": 3,
+   "explain": "Chủ ngữ you nên want không thêm -s.",
+   "point": 3,
+   "line": 14
+  },
+  {
+   "type": "response",
+   "q": "Do you know what you want to get?",
+   "options": [
+    "Yes, I know do.",
+    "Yes, I do.",
+    "Yes, I does.",
+    "Yes, I am."
+   ],
+   "answer": 1,
+   "explain": "Câu hỏi bắt đầu bằng Do you thì trả lời Yes, I do.",
+   "point": 3,
+   "line": 13
+  }
+ ],
+ "016": [
+  {
+   "type": "fill",
+   "q": "I ___ like a hamburger and ice cream, please.",
+   "options": [
+    "would",
+    "am",
+    "can",
+    "is"
+   ],
+   "answer": 0,
+   "explain": "Gọi món lịch sự: I would like ...",
+   "point": 1,
+   "line": 22
+  },
+  {
+   "type": "fill",
+   "q": "How ___ pancakes would you like?",
+   "options": [
+    "much",
+    "many",
+    "kind",
+    "long"
+   ],
+   "answer": 1,
+   "explain": "Pancakes đếm được số nhiều nên dùng How many.",
+   "point": 2,
+   "line": 10
+  },
+  {
+   "type": "fill",
+   "q": "What ___ of ice cream do you want?",
+   "options": [
+    "many",
+    "much",
+    "kind",
+    "how"
+   ],
+   "answer": 2,
+   "explain": "What kind of ... hỏi về loại.",
+   "point": 2,
+   "line": 26
+  },
+  {
+   "type": "correct",
+   "q": "Chọn câu đúng ngữ pháp:",
+   "options": [
+    "Do you has any fresh fruit?",
+    "Does you have any fresh fruit?",
+    "Do you have fresh any fruit?",
+    "Do you have any fresh fruit?"
+   ],
+   "answer": 3,
+   "explain": "Do you have any + danh từ.",
+   "point": 3,
+   "line": 16
+  },
+  {
+   "type": "error",
+   "q": "How much pancakes would you like?",
+   "options": [
+    "pancakes",
+    "would",
+    "How much",
+    "you like"
+   ],
+   "answer": 2,
+   "explain": "Pancakes đếm được nên dùng How many.",
+   "point": 2,
+   "line": 10
+  },
+  {
+   "type": "meaning",
+   "q": "Câu nào có nghĩa: “Bạn có muốn dùng thêm gì không?”",
+   "options": [
+    "Would you like anything else?",
+    "Do you would like anything else?",
+    "Are you like anything else?",
+    "Would you likes anything else?"
+   ],
+   "answer": 0,
+   "explain": "Would you like ...? là lời mời/hỏi lịch sự.",
+   "point": 1,
+   "line": 15
+  },
+  {
+   "type": "response",
+   "q": "What kind of ice cream do you want?",
+   "options": [
+    "Yes, I want.",
+    "Three, please.",
+    "I'm hungry.",
+    "Vanilla, please."
+   ],
+   "answer": 3,
+   "explain": "Hỏi loại kem thì trả lời tên loại.",
+   "point": 2,
+   "line": 26
+  },
+  {
+   "type": "response",
+   "q": "What do you like to have for breakfast?",
+   "options": [
+    "I usually like have an omelet.",
+    "I usually like to have an omelet.",
+    "I like usually to having an omelet.",
+    "I am usually like to have an omelet."
+   ],
+   "answer": 1,
+   "explain": "Usually đứng trước like; like to + V nguyên mẫu.",
+   "point": 3,
+   "line": 5
+  }
+ ]
+}
