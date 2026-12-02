@@ -25,6 +25,23 @@
 
 Nội dung: 84 bài · ~5 giờ video · 3.609 câu thoại.
 
+## 🖼️ Ảnh chụp màn hình
+
+<p align="center"><img src="docs/screenshots/01-xem-nghe.png" alt="Xem & nghe: lời thoại chạy theo video, có nghĩa tiếng Việt từng câu"><br><sub>🎬 Xem &amp; nghe: lời thoại chạy theo video, nghĩa tiếng Việt từng câu</sub></p>
+
+<table>
+<tr>
+<td width="50%"><img src="docs/screenshots/02-ngu-phap.png" alt="Ngữ pháp từng bài"><br><sub>📘 Ngữ pháp từng bài, ví dụ lấy từ chính đoạn hội thoại</sub></td>
+<td width="50%"><img src="docs/screenshots/03-trac-nghiem.png" alt="Trắc nghiệm ngữ pháp"><br><sub>📝 Trắc nghiệm ngữ pháp có giải thích</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="docs/screenshots/04-flashcard.png" alt="Flashcard ôn từ vựng"><br><sub>🃏 Flashcard ôn từ vựng theo lặp lại ngắt quãng</sub></td>
+<td width="50%"><img src="docs/screenshots/05-nghe-chep-toi.png" alt="Nghe chép chính tả, giao diện tối"><br><sub>✍️ Nghe chép chính tả · giao diện tối</sub></td>
+</tr>
+</table>
+
+<p align="center"><img src="docs/screenshots/06-dien-thoai.png" width="300" alt="Giao diện trên điện thoại"><br><sub>📱 Giao diện trên điện thoại</sub></p>
+
 ## 🧑‍💻 Mã nguồn
 
 Repo này chứa mã nguồn và dữ liệu bài học; **không chứa video** (thư mục `app/media/` bị bỏ qua vì dung lượng và bản quyền).
