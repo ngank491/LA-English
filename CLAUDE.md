@@ -74,6 +74,10 @@ cd ..
 ```
 Cài cho người dùng hiện tại (không cần admin) vào `%LOCALAPPDATA%\Programs\LA English`, tạo lối tắt Desktop/Start, gỡ cài đặt sẽ taskkill exe. MP4 dùng `nocompression`. Bộ cài **chưa ký số** → Windows SmartScreen sẽ cảnh báo ("Thông tin thêm" → "Vẫn chạy"). Đã thử: cài im lặng → chạy → gỡ đều OK.
 
+## GitHub
+Repo công khai **https://github.com/ngank491/LA-English** (tài khoản `ngank491`, nhánh `main`). Repo KHÔNG chứa video/FLV/bộ cài (xem `.gitignore`); bộ cài đăng ở **Releases** (`v1.5.0`, link tải trực tiếp: `.../releases/download/v1.5.0/LA-English-Setup-1.5.0.exe`).
+`gh` cài qua winget, ở `%LOCALAPPDATA%\Microsoft\WinGet\Packages\GitHub.cli_*\bin\gh.exe` (Git Bash không có trong PATH). Phiên bản mới: tăng `APP_VERSION` + `AppVersion`, build lại, `gh release create vX.Y.Z <bộ cài>`.
+
 ## Công cụ trên máy
 Python 3.12 (pip: imageio-ffmpeg, faster-whisper, pillow, pyinstaller), Node 24 (chỉ dùng kiểm cú pháp `node -e "new Function(...)"`), Inno Setup 6 (cài user scope qua winget), Git Bash + PowerShell.
 Lưu ý công cụ: lệnh Bash chứa `$$(` (hàm `$$` trong app.js) bị bộ kiểm tra an toàn chặn nhầm → sửa app.js bằng công cụ Edit, không dùng heredoc Python chứa `$$`.
