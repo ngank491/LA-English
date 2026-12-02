@@ -1,7 +1,7 @@
 # Bài đăng giới thiệu LA English
 
 Kèm ảnh: `anh-bia-LA-English.png` (1200×630, đúng tỉ lệ ảnh chia sẻ Facebook/Zalo).
-Trước khi đăng: thay **https://github.com/ngank491/LA-English/releases/download/v1.5.0/LA-English-Setup-1.5.0.exe** bằng đường link file cài đặt (ví dụ Google Drive, chế độ "Bất kỳ ai có đường liên kết").
+Link tải trực tiếp bộ cài (GitHub Releases) đã được điền sẵn. Trang dự án: https://github.com/ngank491/LA-English
 
 ---
 
