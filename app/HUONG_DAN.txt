@@ -17,6 +17,18 @@ MỞ ỨNG DỤNG
   - Bấm "📂 Khôi phục" → chọn file sao lưu → xác nhận. Tiến độ hiện tại sẽ được THAY THẾ.
   - Luôn mở app bằng "Mo ung dung.bat" (cùng địa chỉ localhost:8765) để tiến độ không bị tách rời.
 
+🔄 CẬP NHẬT PHẦN MỀM
+  Nút ℹ có chấm đỏ = đã có bản mới. Bấm ℹ → "Cập nhật phần mềm" → "Cập nhật ngay" (bản Windows).
+  Phần mềm tải ~10 MB, tự cài rồi tải lại trang. Tiến độ học và video được giữ nguyên.
+  Bản Linux: chạy lệnh la-english update. Bản Docker: git pull && docker compose up -d --build
+  Tắt tự kiểm tra: bỏ dấu tích "Tự kiểm tra bản mới mỗi ngày" trong mục đó.
+
+📱 TRÊN ĐIỆN THOẠI
+  Cần cài LA English trên một máy chạy Linux/Docker trong mạng nội bộ (xem README trên GitHub).
+  Chạm vào một câu để nghe; chạm vào từ trong câu đang chọn để tra nghĩa.
+  Khi luyện tập: bấm Lời thoại / Ngữ pháp / Từ vựng ở cuối màn hình để kéo lên xem, ✕ để đóng.
+  Tiến độ lưu riêng trên từng thiết bị. Ghi âm trên điện thoại cần địa chỉ https://
+
 DANH SÁCH BÀI & TIẾN ĐỘ
   Nút « ở góc trên thanh bên (hoặc phím [) thu gọn danh sách: chỉ còn số bài, tên bài và
   thời lượng còn lại ("còn 2:10" = phần video chưa xem; ✓ = đã học xong).
@@ -73,7 +85,7 @@ SỔ TAY & TIẾN ĐỘ
 
 CẤU TRÚC THƯ MỤC
   index.html, app.js, style.css  — giao diện
-  server.py                      — máy chủ cục bộ (cho phép tua video)
+  server.py, updater.py          — máy chủ cục bộ (cho phép tua video), kiểm tra bản mới
   media\   — video MP4 + ảnh thu nhỏ (chuyển từ file FLV gốc)
   data\    — lời thoại có mốc thời gian (NNN.json) và lessons.js (gói chung)
   tools\   — công cụ tạo dữ liệu

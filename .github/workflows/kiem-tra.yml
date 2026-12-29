@@ -1,0 +1,49 @@
+name: Kiểm tra
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      matrix: { os: [ubuntu-latest, windows-latest] }
+    runs-on: ${{ matrix.os }}
+    env: { PYTHONUTF8: "1" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python -m unittest discover tests
+      - run: node --check app/app.js
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: shellcheck -S warning install.sh docker/entrypoint.sh
+      - name: Cài kiểu máy bàn, chạy, gỡ
+        run: |
+          bash install.sh --no-media --port 8790
+          (~/.local/bin/la-english >/tmp/lae.log 2>&1 &) ; sleep 3
+          curl -fsS http://localhost:8790/__update | grep '"mode": "linux"'
+          pkill -f 'server.py 8790'
+          ~/.local/bin/la-english uninstall
+          test ! -e ~/.local/share/la-english
+      - name: Cài kiểu máy chủ (systemd), cập nhật giữ cấu hình, gỡ
+        run: |
+          sudo bash install.sh --no-media --server --lan
+          sleep 3
+          curl -fsS "http://$(hostname -I | awk '{print $1}'):8765/" | grep -q 'LA English'
+          test "$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: evil.com' http://localhost:8765/)" = 403
+          sudo bash install.sh --no-media && sudo grep -q '^LAN=1' /opt/la-english/install.conf
+          sleep 3 && systemctl is-active la-english
+          sudo la-english uninstall && test ! -e /opt/la-english
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: LAE_NO_MEDIA=1 docker compose up -d --build --wait --wait-timeout 90
+      - run: |
+          curl -fsS http://localhost:8765/ | grep -q 'LA English'
+          curl -fsS http://localhost:8765/__update | grep '"mode": "docker"'
+          docker compose logs && docker compose down -v

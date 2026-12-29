@@ -2,10 +2,13 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a202b" media="(prefers-color-scheme: dark)">
 <title>LA English</title>
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/logo-192.png">
 <link rel="stylesheet" href="style.css">
@@ -21,6 +24,7 @@
         <div class="brand-sub" id="overall">0 / 0 bài đã học</div>
       </div>
       <button class="collapse-btn" id="collapseBtn" title="Thu gọn / mở rộng danh sách bài ([)">«</button>
+      <button class="icon-btn mobile-only" id="menuClose" aria-label="Đóng danh sách bài">✕</button>
     </div>
     <div class="progress-bar side-full"><div id="overallBar"></div></div>
     <input id="search" class="search side-full" type="search" placeholder="Tìm câu, nghĩa hoặc chủ đề…">
@@ -31,6 +35,7 @@
     </div>
     <div id="lessonList" class="lesson-list"></div>
     <div id="notebook" class="notebook hidden"></div>
+    <button class="upd-banner side-full hidden" id="updBanner"></button>
     <div class="side-backup side-full">
       <button class="bk-btn" id="backupBtn" title="Tải file sao lưu toàn bộ tiến độ học về máy">💾 Sao lưu</button>
       <button class="bk-btn" id="restoreBtn" title="Khôi phục tiến độ từ file sao lưu">📂 Khôi phục</button>
@@ -38,11 +43,12 @@
     </div>
     <div class="side-credit side-full">Phát triển bởi <a href="https://linhanhdigital.com" target="_blank" rel="noopener noreferrer">Linh Anh Digital</a></div>
   </aside>
+  <div class="backdrop" id="backdrop"></div>
 
   <!-- ===== Khu học ===== -->
   <main class="main">
     <header class="topbar">
-      <button class="icon-btn mobile-only" id="menuBtn" title="Danh sách bài">☰</button>
+      <button class="icon-btn mobile-only" id="menuBtn" title="Danh sách bài" aria-label="Danh sách bài">☰</button>
       <div class="lesson-head">
         <div class="lesson-no" id="lessonNo">Bài 1</div>
         <h1 class="lesson-title" id="lessonTitle"></h1>
@@ -54,8 +60,8 @@
         <button class="mode" data-mode="quiz">📝 <span>Trắc nghiệm</span></button>
       </div>
       <div class="top-actions">
-        <button class="icon-btn" id="themeBtn" title="Đổi giao diện sáng/tối">◐</button>
-        <button class="icon-btn" id="aboutBtn" title="Giới thiệu phần mềm">ℹ</button>
+        <button class="icon-btn" id="themeBtn" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối">◐</button>
+        <button class="icon-btn" id="aboutBtn" title="Giới thiệu, cập nhật phần mềm" aria-label="Giới thiệu, cập nhật phần mềm">ℹ</button>
       </div>
     </header>
 
@@ -65,6 +71,7 @@
           <video id="video" playsinline preload="auto"></video>
           <div id="cover" class="cover hidden"><span>Phụ đề đã được che</span></div>
           <div id="caption" class="caption"></div>
+          <div id="videoErr" class="video-err hidden" role="status"></div>
         </div>
 
         <!-- Thanh thời lượng + tiến độ đã học -->
@@ -119,11 +126,12 @@
         <div class="script-head">
           <div class="col-tabs">
             <button class="col-tab active" data-col="script">Lời thoại <span class="muted" id="lineCount"></span></button>
-            <button class="col-tab" data-col="grammar">📘 Ngữ pháp</button>
-            <button class="col-tab" data-col="vocab">🔤 Từ vựng</button>
+            <button class="col-tab" data-col="grammar"><span class="ic">📘 </span>Ngữ pháp</button>
+            <button class="col-tab" data-col="vocab"><span class="ic">🔤 </span>Từ vựng</button>
           </div>
           <div class="spacer"></div>
           <button class="done-btn" id="markDone" title="Đánh dấu đã học xong bài này"></button>
+          <button class="icon-btn sheet-close" id="sheetClose" aria-label="Đóng ngăn này">✕</button>
         </div>
         <ol id="script" class="script"></ol>
         <div id="grammar" class="grammar hidden"></div>
@@ -163,6 +171,23 @@
       </div>
     </div>
     <div class="about-stats" id="aboutStats"></div>
+
+    <h3>Cập nhật phần mềm</h3>
+    <div class="about-data" id="updBox">
+      <div id="updStatus" class="upd-status" role="status"></div>
+      <div id="updBar" class="progress-bar upd-bar hidden"><div></div></div>
+      <div id="updNotes" class="upd-notes hidden"></div>
+      <div id="updCmdBox" class="upd-cmd hidden">
+        <div class="muted small">Chạy lệnh này trên máy đang cài LA English (với Docker: trong thư mục LA-English):</div>
+        <div class="row"><code id="updCmd"></code><button class="btn" id="updCopy">Chép lệnh</button></div>
+      </div>
+      <div class="row">
+        <button class="btn primary hidden" id="updInstall">⬇ Cập nhật ngay</button>
+        <a class="btn hidden" id="updPage" href="https://github.com/ngank491/LA-English/releases/latest" target="_blank" rel="noopener noreferrer">Mở trang tải về</a>
+        <button class="btn" id="updCheck">↻ Kiểm tra bản mới</button>
+      </div>
+      <label class="chk small"><input type="checkbox" id="updAuto"> Tự kiểm tra bản mới mỗi ngày (chỉ hỏi số phiên bản trên GitHub, không gửi dữ liệu học)</label>
+    </div>
 
     <h3>Giới thiệu</h3>
     <p>LA English giúp người Việt học tiếng Anh giao tiếp từ các video hội thoại ngắn theo tình huống thực tế:

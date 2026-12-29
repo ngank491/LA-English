@@ -1,17 +1,63 @@
 <p align="center"><img src="app/assets/logo-192.png" width="120" alt="LA English"></p>
 
 <h1 align="center">LA English</h1>
-<p align="center"><b>Học tiếng Anh giao tiếp qua 84 video hội thoại</b> · song ngữ Anh – Việt · chạy trên máy tính Windows</p>
+<p align="center"><b>Học tiếng Anh giao tiếp qua 84 video hội thoại</b> · song ngữ Anh – Việt · Windows, Linux, Docker · dùng được trên điện thoại</p>
 
 <p align="center"><img src="marketing/anh-bia-LA-English.png" width="720" alt="LA English"></p>
 
-## ⬇️ Tải về
+## ⬇️ Cài đặt
 
-👉 Vào mục **[Releases](../../releases/latest)** và tải **`LA-English-Setup-1.5.0.exe`** (~1 GB, đã gồm video).
+### Windows
+
+👉 Vào mục **[Releases](../../releases/latest)** và tải **`LA-English-Setup-….exe`** (~1 GB, đã gồm video). File `LA-English-Update-….exe` (~10 MB) chỉ dùng để nâng cấp máy đã cài.
 
 1. Nhấp đúp file vừa tải. Nếu Windows báo *"Windows đã bảo vệ PC của bạn"*: bấm **Thông tin bổ sung → Vẫn chạy** (bộ cài chưa ký số).
 2. Bấm **Tiếp → Cài đặt → Hoàn tất** (không cần quyền Administrator).
 3. Mở **LA English** bằng biểu tượng trên Desktop — ứng dụng mở trong trình duyệt (nên dùng Chrome hoặc Edge).
+
+### Linux
+
+Cần Python 3.7 trở lên. Video (~940 MB) được tải tự động ở lần cài đầu.
+
+```bash
+# Máy bàn: có biểu tượng trong menu ứng dụng, hoặc gõ la-english
+curl -fsSL https://raw.githubusercontent.com/ngank491/LA-English/main/install.sh | bash
+
+# Máy chủ: chạy nền, tự khởi động, điện thoại trong nhà dùng chung (thêm sudo trước bash nếu muốn cài cho cả máy)
+curl -fsSL https://raw.githubusercontent.com/ngank491/LA-English/main/install.sh | bash -s -- --server --lan
+```
+
+Lệnh sau khi cài: `la-english`, `la-english update`, `la-english status`, `la-english uninstall`. Các tuỳ chọn khác (`--port`, `--hosts`, `--media`…): `bash install.sh --help`.
+
+### Docker
+
+```bash
+git clone https://github.com/ngank491/LA-English.git && cd LA-English
+docker compose up -d --build
+```
+
+Mở http://localhost:8765. Lần đầu video được tải ở nền vào volume `media`, xem tiến độ bằng `docker compose logs -f`. Đã có sẵn thư mục video thì sửa dòng `volumes` trong [docker-compose.yml](docker-compose.yml). Biến tuỳ chọn (đặt trong file `.env`): `LAE_PORT`, `LAE_BIND=127.0.0.1` (chỉ máy này), `LAE_HOSTS=hoc.example.com`, `LAE_NO_UPDATE=1`.
+
+### 📱 Điện thoại
+
+Chạy LA English bằng Docker hoặc `--server --lan`, rồi trên điện thoại cùng Wi-Fi mở `http://ĐỊA-CHỈ-IP-MÁY-CHỦ:8765`. Có thể chọn "Thêm vào màn hình chính" trong menu trình duyệt.
+
+- **Tiến độ lưu riêng trên từng thiết bị.** Muốn chuyển sang máy khác, dùng 💾 Sao lưu và 📂 Khôi phục.
+- **Ghi âm (🎤 Luyện nói) cần địa chỉ `https://`**, trình duyệt chặn micro ở địa chỉ `http://192.168…`. Có thể đặt sau Caddy/Nginx hoặc `tailscale serve`, và khai báo tên miền trong `LAE_HOSTS`.
+- **Phần mềm không có mật khẩu**: chỉ dùng trong mạng nội bộ, đừng mở cổng 8765 thẳng ra Internet.
+
+## 🔄 Cập nhật
+
+Khi có bản mới, nút ℹ hiện chấm đỏ. Vào **ℹ → Cập nhật phần mềm**:
+
+| Bản cài | Cách cập nhật |
+|---|---|
+| Windows (từ 1.6.0) | Bấm **Cập nhật ngay**: tải ~10 MB, kiểm mã SHA-256, tự cài và mở lại |
+| Windows 1.5.0 trở về trước | Tải và chạy `LA-English-Update-….exe` ở [Releases](../../releases/latest) một lần |
+| Linux | `la-english update` |
+| Docker | `git pull && docker compose up -d --build` |
+
+Tiến độ học và video được giữ nguyên. Phần mềm chỉ hỏi số phiên bản trên GitHub mỗi ngày, có thể tắt ngay trong mục này.
 
 ## ✨ Tính năng
 
@@ -50,7 +96,9 @@ Repo này chứa mã nguồn và dữ liệu bài học; **không chứa video**
 app/            ứng dụng web chạy cục bộ (index.html, app.js, style.css, server.py)
 app/data/       lời thoại, bản dịch, ngữ pháp, trắc nghiệm, từ vựng → gộp thành data/lessons.js
 app/tools/      pipeline: FLV → MP4 (convert.py), Whisper (transcribe.py), build_data.py
-installer/      kịch bản Inno Setup tạo bộ cài Windows
+installer/      bộ cài Windows: build.ps1 (exe + bộ cài + gói cập nhật), build-media.py (gói video cho Linux/Docker)
+install.sh      cài trên Linux · Dockerfile, docker-compose.yml, docker/  chạy bằng Docker
+tests/          kiểm thử máy chủ và cập nhật: python -m unittest discover tests
 marketing/      bài giới thiệu, ảnh bìa
 ```
 

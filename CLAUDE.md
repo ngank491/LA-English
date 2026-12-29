@@ -1,7 +1,7 @@
 # LA English — ghi nhớ dự án (đọc trước khi làm việc)
 
 Ứng dụng web chạy cục bộ giúp người Việt học tiếng Anh giao tiếp qua **84 video hội thoại** (bộ "English Conversation", file FLV gốc năm 2009 nằm ở thư mục gốc này).
-Tên phần mềm: **LA English** · Ý tưởng & phát triển: **Linh Anh Digital** (linhanhdigital.com) · Phiên bản hiện tại: **1.5.0** (`APP_VERSION` trong `app/app.js`, `AppVersion` trong `installer/LA-English.iss`).
+Tên phần mềm: **LA English** · Ý tưởng & phát triển: **Linh Anh Digital** (linhanhdigital.com) · Phiên bản hiện tại: **1.6.0** (`APP_VERSION` trong `app/app.js` là nơi DUY NHẤT cần sửa; server, install.sh và `installer/build.ps1` đều đọc từ đó).
 
 - Người dùng giao tiếp **bằng tiếng Việt**; toàn bộ giao diện, chú thích code, hướng dẫn viết **tiếng Việt**.
 - Mỗi lần sửa giao diện: kiểm tra trên trình duyệt ở cả **máy tính (1366×800)** và **điện thoại (375×812)**, chế độ sáng/tối.
@@ -52,11 +52,14 @@ Số liệu: 84 bài · 5,0 giờ · 3.609 câu (3.600 có nghĩa tiếng Việt
 - **Cột phải**: tab Lời thoại / 📘 Ngữ pháp / 🔤 Từ vựng. Câu đang phát được cuộn lên **đầu** khung lời thoại bằng `scrollLineTop()` (chỉ cuộn trong khung, `.script{position:relative}`), không dùng `scrollIntoView` (kéo cả trang).
 - **Flashcard**: SRS kiểu Leitner, `INTERVALS=[0,1,2,4,8,16,32,64]` ngày; bộ thẻ lesson/due/learned/notebook/all; phím Space lật, 1–4 chấm.
 - **Sao lưu/Khôi phục**: file `LA-English-sao-luu-YYYY-MM-DD.json` `{app:"LA English", format:1, data:{…}}`; khôi phục = thay thế, `store.frozen=true` rồi reload ngay.
-- **Giao diện điện thoại** (≤760px): thanh trên 1 hàng (☰ · tên bài · ◐ ℹ), video `sticky` cố định, điều khiển 1 hàng nhỏ (⏮ ▶ ⏭ ↺ tốc độ ⚙), ngăn ⚙ chứa lặp câu + các chip tuỳ chọn, ẩn dòng phím tắt, lời thoại chiếm phần còn lại.
+- **Giao diện điện thoại**: điều kiện `(max-width:760px), (max-height:500px) and (orientation:landscape)` — **phải giống nhau** giữa `small` trong app.js và mọi `@media` trong style.css. Xem & nghe: video trên, lời thoại dưới. Luyện tập (`body.practicing`): video nhỏ, bảng luyện tập cuộn riêng, `.script-col` thu thành thanh dưới đáy và kéo lên bằng `.sheet-open`. Xoay ngang: 2 cột. Kiểm thêm 320×568, 812×375 và lúc bàn phím mở (375×470).
+- **Cảm ứng** (`touch`): chạm câu khác = nghe, chạm từ trong câu đang chọn = tra từ; nút của câu hiện dưới câu đang chọn; gợi ý phím tắt bọc trong `.kb` để ẩn.
+- **renderPractice**: nghe lại cùng câu phải giữ chữ đang gõ / bản ghi âm (`renderPractice.key`).
+- Không dùng regex lookbehind (`(?<=`): Safari trên iOS < 16.4 không đọc được cả file.
 - **Thanh bên**: thu gọn (`[` hoặc «) còn 196px: ô [số bài/thời lượng] + tên bài 2 dòng; mở rộng: ảnh thu nhỏ có nhãn thời lượng ⏱ (cam = còn lại, xanh = xong).
 
 ## Bảo mật (đã rà soát độc lập, v1.4–1.5)
-- `server.py`: chỉ bind `127.0.0.1`; kiểm Host ∈ {localhost,127.0.0.1} (chống DNS rebinding); **danh sách cho phép** file (`ALLOWED_FILES` + `ALLOWED_DIRS` media/assets, đã unquote + lowercase, chặn `.`/`..`/`:`) — **thêm file tĩnh mới ⇒ thêm vào allow-list**; không liệt kê thư mục; chỉ GET/HEAD; Range sai → 416; header CSP/nosniff/X-Frame-Options/Referrer-Policy; `/__ping` → 204.
+- `server.py`: mặc định chỉ bind `127.0.0.1` (`--lan`/`LAE_LAN=1` → 0.0.0.0, Host nhận thêm IP, tên máy nội bộ, `LAE_HOSTS`); kiểm Host ∈ {localhost,127.0.0.1} (chống DNS rebinding); **danh sách cho phép** file (`ALLOWED_FILES` + `ALLOWED_DIRS` media/assets, đã unquote + lowercase, chặn `.`/`..`/`:`) — **thêm file tĩnh mới ⇒ thêm vào allow-list**; không liệt kê thư mục; chỉ GET/HEAD (POST duy nhất `/__update/install`: cần header `X-LA-English`, đúng Origin, từ 127.0.0.1); Range sai → 416; header CSP/nosniff/X-Frame-Options/Referrer-Policy; `/__ping` → 204.
 - CSP cũng đặt bằng `<meta>` trong index.html (cho trường hợp mở file://). Link ngoài `rel="noopener noreferrer"`.
 - Bản .exe (`FROZEN`): không console, tự tắt sau `IDLE_LIMIT`=180s không có `/__ping` (trang ping mỗi 30s; biến môi trường `LAE_IDLE` chỉ để thử); lỗi → hộp thoại Windows.
 - Khởi động (sự cố 404 ngày 2026-11-27: người dùng mở nhầm `installer\exe\LA English.exe` — không có dữ liệu cạnh nó — nó chiếm cổng 8765 và trả 404; bản đã cài thấy cổng bận nên chỉ mở trình duyệt vào bản hỏng):
@@ -65,7 +68,21 @@ Số liệu: 84 bài · 5,0 giờ · 3.609 câu (3.600 có nghĩa tiếng Việt
   - Khi build lại: tắt mọi "LA English.exe" đang chạy trước (file bị khoá → PyInstaller lỗi WinError 5 và bộ cài sẽ đóng gói nhầm exe cũ).
 - Hạn chế đã biết: mở app ở 2 tab cùng lúc có thể ghi đè tiến độ của nhau.
 
-## Đóng gói Windows
+## Cập nhật phần mềm (v1.6)
+- `app/updater.py`: máy chủ hỏi GitHub `releases/latest` (nhớ 12 giờ), trang gọi `/__update`, `/__update/job`. Trang không bao giờ gọi thẳng GitHub.
+- Windows .exe: tải `LA-English-Update-X.Y.Z.exe` (Inno `/DUpdateOnly`, không kèm video), kiểm SHA-256 theo `digest` của GitHub API, chạy `/SILENT /LAEUPDATE=1`; [Run] mở lại exe, trang tự tải lại khi thấy phiên bản mới. **Tên file phải đúng**, thiếu file này thì chỉ hiện link trang tải.
+- Linux / Docker / mã nguồn (`LAE_MODE`): chỉ hiện lệnh cập nhật.
+- Code cập nhật chạy là code của bản ĐANG CÀI → sửa lỗi ở đây không cứu được bản cũ; thử kỹ trước khi phát hành.
+
+## Linux và Docker (v1.6)
+- `install.sh`: tải mã nguồn của tag mới nhất, cài vào `~/.local/share/la-english` (root: `/opt/la-english`), giữ lựa chọn trong `install.conf`. **Thêm file chạy mới vào app/ ⇒ thêm vào install.sh, Dockerfile, .dockerignore và LA-English.iss.**
+- Video: `app/tools/get_media.py` tải `LA-English-media.tar` từ release **`media-v1`** (pre-release, để `releases/latest` không trỏ vào nó), tạo bằng `installer/build-media.py`.
+- CI `.github/workflows/kiem-tra.yml`: test Python, cài/gỡ thật trên Ubuntu (systemd), build và chạy Docker.
+
+## Phát hành phiên bản mới
+1. Tăng `APP_VERSION` trong app.js → commit, push. 2. `installer\build.ps1` (cần `app\media`). 3. `gh release create vX.Y.Z` kèm **cả hai** file `LA-English-Setup-X.Y.Z.exe` và `LA-English-Update-X.Y.Z.exe`.
+
+## Đóng gói Windows (chi tiết, build.ps1 đã làm sẵn)
 ```
 cd installer\build
 python -m PyInstaller --noconfirm --onefile --noconsole --name "LA English" --icon "D:/100 English Conversation VIDEO/app/assets/logo.ico" --distpath ../exe --workpath ./work --specpath ./spec "D:/100 English Conversation VIDEO/app/server.py"
@@ -76,7 +93,7 @@ Cài cho người dùng hiện tại (không cần admin) vào `%LOCALAPPDATA%\P
 
 ## GitHub
 Repo công khai **https://github.com/ngank491/LA-English** (tài khoản `ngank491`, nhánh `main`). Repo KHÔNG chứa video/FLV/bộ cài (xem `.gitignore`); bộ cài đăng ở **Releases** (`v1.5.0`, link tải trực tiếp: `.../releases/download/v1.5.0/LA-English-Setup-1.5.0.exe`).
-`gh` cài qua winget, ở `%LOCALAPPDATA%\Microsoft\WinGet\Packages\GitHub.cli_*\bin\gh.exe` (Git Bash không có trong PATH). Phiên bản mới: tăng `APP_VERSION` + `AppVersion`, build lại, `gh release create vX.Y.Z <bộ cài>`.
+`gh` cài qua winget, ở `%LOCALAPPDATA%\Microsoft\WinGet\Packages\GitHub.cli_*\bin\gh.exe` (Git Bash không có trong PATH). Phiên bản mới: xem mục "Phát hành phiên bản mới".
 
 ## Công cụ trên máy
 Python 3.12 (pip: imageio-ffmpeg, faster-whisper, pillow, pyinstaller), Node 24 (chỉ dùng kiểm cú pháp `node -e "new Function(...)"`), Inno Setup 6 (cài user scope qua winget), Git Bash + PowerShell.

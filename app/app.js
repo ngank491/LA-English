@@ -67,7 +67,7 @@
     dictStats: loadValid("dictStats", {}),  // {lessonId: {lineIdx: score}}
     cov: loadValid("cov", {}),              // {lessonId: "0101…"} — giây nào của video đã được xem
     srs: loadValid("srs", {}),              // {cardKey: {box, due, seen, lapses}} — lịch ôn flashcard
-    settings: loadSettings({ speed: 1, loopN: 0, autoPause: false, showCap: false, showVi: true, blurText: false, coverSub: false, autoRec: false, theme: null,
+    settings: loadSettings({ speed: 1, loopN: 0, autoPause: false, showCap: false, showVi: true, blurText: false, coverSub: false, autoRec: false, theme: null, autoUpd: true,
                              collapsed: false, flDeck: "lesson", flDir: "en" }),
     lesson: null, lines: [], cur: -1, mode: "watch", seg: null,
   };
@@ -76,13 +76,17 @@
   // ---------- Phần tử ----------
   const video = $("#video"), script = $("#script"), caption = $("#caption"), practice = $("#practice");
 
+  // Màn hình nhỏ (điện thoại dọc hoặc ngang) — phải trùng điều kiện @media trong style.css
+  const small = matchMedia("(max-width: 760px), (max-height: 500px) and (orientation: landscape)");
+  const touch = matchMedia("(hover: none), (pointer: coarse)");
+
   // ---------- Tiện ích ----------
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmt = t => { t = Math.max(0, Math.floor(t)); return Math.floor(t / 60) + ":" + String(t % 60).padStart(2, "0"); };
   const norm = w => w.toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9']/g, "").replace(/^'+|'+$/g, "");
   const tokenize = s => s.split(/\s+/).map(norm).filter(Boolean);
   let toastTimer;
-  function toast(msg) { const el = $("#toast"); el.textContent = msg; el.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove("show"), 1800); }
+  function toast(msg) { const el = $("#toast"); el.textContent = msg; el.classList.add("show"); clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove("show"), Math.max(1800, msg.length * 55)); }
 
   /** So khớp từ (LCS). Trả về danh sách {w, type: ok|miss|extra} theo thứ tự câu mẫu, kèm điểm 0..100 */
   function diffWords(target, said) {
@@ -145,13 +149,27 @@
     $("#overall").textContent = `${n} / ${LESSONS.length} bài đã học`;
     $("#overallBar").style.width = (LESSONS.length ? n / LESSONS.length * 100 : 0) + "%";
   }
+  /** Đang phát: chỉ cập nhật nhãn thời lượng của bài hiện tại, không dựng lại cả 84 bài (gây giật, nháy ảnh). */
+  function refreshLessonTime() {
+    const L = state.lesson, el = L && $(`.lesson[data-id="${L.id}"]`);
+    if (!el || state.done[L.id]) return;
+    const pct = covPct(L); if (pct <= 0.02) return;
+    const remT = fmt(L.duration * (1 - pct)), thumb = el.querySelector(".thumb"), chip = el.querySelector(".cnum");
+    const dur = thumb.querySelector(".dur"); dur.className = "dur part"; dur.title = "Thời lượng còn lại chưa xem"; dur.innerHTML = `${CLOCK}còn ${remT}`;
+    let bar = thumb.querySelector(".thumb-bar");
+    if (!bar) { bar = document.createElement("i"); bar.className = "thumb-bar"; thumb.appendChild(bar); }
+    bar.style.width = Math.round(pct * 100) + "%";
+    chip.classList.add("part"); chip.querySelector("small").textContent = remT;
+  }
+  const closeMenu = () => $("#sidebar").classList.remove("open");
   $("#lessonList").addEventListener("click", e => {
     const el = e.target.closest(".lesson"); if (!el) return;
     const m = e.target.closest(".match") || el.querySelector(".match");
     openLesson(el.dataset.id, m && $("#search").value.trim() ? +m.dataset.line : null);
-    $("#sidebar").classList.remove("open");
+    closeMenu();
   });
-  $("#search").addEventListener("input", renderLessonList);
+  let searchTimer;
+  $("#search").addEventListener("input", () => { clearTimeout(searchTimer); searchTimer = setTimeout(renderLessonList, 150); });
 
   // ---------- Sổ tay ----------
   function renderNotebook() {
@@ -178,10 +196,10 @@
     }
     if (it.dataset.kind === "w") speak(item.w);
     openLesson(item.id, item.i);
-    $("#sidebar").classList.remove("open");
+    closeMenu();
   });
-  $$(".side-tab").forEach(b => b.addEventListener("click", () => {
-    $$(".side-tab").forEach(x => x.classList.toggle("active", x === b));
+  $$(".side-tab[data-side]").forEach(b => b.addEventListener("click", () => {     // nút "Ôn từ" không phải tab
+    $$(".side-tab[data-side]").forEach(x => x.classList.toggle("active", x === b));
     $("#lessonList").classList.toggle("hidden", b.dataset.side !== "lessons");
     $("#search").classList.toggle("hidden", b.dataset.side !== "lessons");
     $("#notebook").classList.toggle("hidden", b.dataset.side !== "notebook");
@@ -212,7 +230,7 @@
     $("#lessonTitle").title = lessonName(L) + (L.titleVi ? " — " + L.titleVi : "");
     $("#lineCount").textContent = state.lines.length;
     updateDoneBtn();
-    state.cur = -1; state.seg = null;
+    state.cur = -1; state.seg = null; state.hold = null;
     renderScript(); renderGrammar(); renderVocab(); renderLessonList(); drawTimeline(true);
     const start = () => {
       pendingStart = null;
@@ -258,7 +276,9 @@
     if (act === "tr") return window.open("https://translate.google.com/?sl=en&tl=vi&op=translate&text=" + encodeURIComponent(line.t), "_blank", "noopener,noreferrer");
     if (act === "edit") return editLine(li, i);
     const w = e.target.closest(".w");
-    if (w && state.mode === "watch") { showWordPop(w, i); return; }
+    // cảm ứng: chạm câu khác → nghe câu đó; chạm từ trong câu ĐANG chọn → tra từ (ngón tay khó tránh trúng chữ)
+    if (w && state.mode === "watch" && !(touch.matches && i !== state.cur)) { showWordPop(w, i); return; }
+    closeSheet();
     playLine(i);
   });
   function toggleSentence(i) {
@@ -300,8 +320,13 @@
     script.classList.toggle("hidden", b.dataset.col !== "script");
     grammarEl.classList.toggle("hidden", b.dataset.col !== "grammar");
     $("#vocab").classList.toggle("hidden", b.dataset.col !== "vocab");
+    $(".script-col").classList.add("sheet-open");      // chỉ có tác dụng trên điện thoại khi đang luyện tập
     if (b.dataset.col === "script") highlight(state.cur);
   }));
+  // Điện thoại, chế độ luyện tập: Lời thoại / Ngữ pháp / Từ vựng là ngăn kéo từ dưới lên
+  const closeSheet = () => $(".script-col").classList.remove("sheet-open");
+  $("#sheetClose").onclick = closeSheet;
+  $(".player-col").addEventListener("click", e => { if (!e.target.closest('[data-q="grammar"]')) closeSheet(); });
   const normLine = t => tokenize(t).join(" ");
   function renderGrammar() {
     const g = state.lesson && state.lesson.grammar;
@@ -342,7 +367,7 @@
   grammarEl.addEventListener("click", e => {
     if (e.target.closest("[data-goquiz]")) { setMode("quiz"); practice.scrollIntoView({ block: "nearest", behavior: "smooth" }); return; }
     const el = e.target.closest("[data-line],[data-say]"); if (!el) return;
-    if (el.dataset.line != null) playLine(+el.dataset.line); else speak(el.dataset.say, 0.85);
+    if (el.dataset.line != null) { closeSheet(); playLine(+el.dataset.line); } else speak(el.dataset.say, 0.85);
   });
 
   // ---------- Tra từ ----------
@@ -371,7 +396,7 @@
     };
     speak(word, 0.8);
   }
-  document.addEventListener("mousedown", e => { if (!pop.contains(e.target) && !e.target.closest(".w")) pop.classList.add("hidden"); });
+  document.addEventListener("pointerdown", e => { if (!pop.contains(e.target) && !e.target.closest(".w")) pop.classList.add("hidden"); });
 
   // ---------- Phát theo câu ----------
   function segEnd(i) {
@@ -444,10 +469,22 @@
     const cl = state.lines[i];
     caption.innerHTML = showCap && cl ? `<span>${esc(cl.t)}</span>${state.settings.showVi && cl.vi ? `<br><span class="cap-vi">${esc(cl.vi)}</span>` : ""}` : "";
   }
-  (function loop() {
-    if (state.lesson && !video.paused) { update(); tickCov(); drawTimeline(); }
-    requestAnimationFrame(loop);
-  })();
+  let raf = 0;
+  function loop() {                              // chỉ chạy khi video đang phát → đỡ tốn pin lúc dừng
+    raf = 0;
+    if (video.paused) return;
+    if (state.lesson) { update(); tickCov(); drawTimeline(); }
+    if (!raf) raf = requestAnimationFrame(loop);
+  }
+  video.addEventListener("play", () => { $("#videoErr").classList.add("hidden"); if (!raf) raf = requestAnimationFrame(loop); });
+  video.addEventListener("loadedmetadata", () => $("#videoErr").classList.add("hidden"));
+  video.addEventListener("error", () => {
+    if (!video.getAttribute("src")) return;
+    $("#videoErr").classList.remove("hidden");
+    $("#videoErr").innerHTML = navigator.onLine === false || !video.error || video.error.code === 2
+      ? "<b>Mất kết nối tới LA English</b><span>Hãy mở lại phần mềm rồi tải lại trang.</span>"
+      : "<b>Chưa có video của bài này</b><span>Nếu vừa cài đặt, video có thể đang được tải về. Hãy thử lại sau ít phút.</span>";
+  });
   video.addEventListener("seeked", () => { update(); drawTimeline(); });
   video.addEventListener("play", () => $("#playBtn").textContent = "❚❚");
   video.addEventListener("pause", () => {
@@ -481,11 +518,17 @@
     const k = Math.floor(video.currentTime);
     if (k >= 0 && k < cov.length && !cov[k]) {
       cov[k] = 1; covCount++; covDirty = true; drawTimeline(true);
-      if (Date.now() - covSavedAt > 5000) { saveCov(); renderLessonList(); }
+      if (Date.now() - covSavedAt > 5000) { saveCov(); refreshLessonTime(); }
       if (covCount / cov.length >= 0.9 && !state.done[state.lesson.id]) setDone(state.lesson.id, true);
     }
   }
-  window.addEventListener("beforeunload", saveCov);
+  // Điện thoại không bắn "beforeunload" khi vuốt tắt trình duyệt → lưu ngay lúc trang bị ẩn
+  function saveProgress() {
+    saveCov();
+    if (state.lesson && !pendingStart) { state.pos[state.lesson.id] = video.currentTime || 0; store.set("pos", state.pos); }
+  }
+  window.addEventListener("pagehide", saveProgress);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") saveProgress(); });
 
   // ---------- Thanh thời lượng ----------
   const tlTrack = $("#tlTrack"), tlCanvas = $("#tlCanvas");
@@ -524,8 +567,8 @@
     if (!state.lesson) return;
     tlTrack.setPointerCapture(e.pointerId); tlTrack.classList.add("drag"); seekFromEvent(e);
     const move = ev => seekFromEvent(ev);
-    const up = () => { tlTrack.classList.remove("drag"); tlTrack.removeEventListener("pointermove", move); tlTrack.removeEventListener("pointerup", up); };
-    tlTrack.addEventListener("pointermove", move); tlTrack.addEventListener("pointerup", up);
+    const up = () => { tlTrack.classList.remove("drag"); tlTrack.removeEventListener("pointermove", move); tlTrack.removeEventListener("pointerup", up); tlTrack.removeEventListener("pointercancel", up); };
+    tlTrack.addEventListener("pointermove", move); tlTrack.addEventListener("pointerup", up); tlTrack.addEventListener("pointercancel", up);
   });
   window.addEventListener("resize", () => drawTimeline(true));
   video.addEventListener("ended", () => {
@@ -601,14 +644,16 @@
     $("#optsBtn").classList.toggle("on", open);
     $("#optsBtn").setAttribute("aria-expanded", open);
   };
-  $("#menuBtn").onclick = e => { e.stopPropagation(); $("#sidebar").classList.toggle("open"); };
-  // điện thoại: chạm ra ngoài danh sách bài thì đóng lại
-  $(".main").addEventListener("click", () => $("#sidebar").classList.remove("open"), true);
+  $("#menuBtn").onclick = () => $("#sidebar").classList.toggle("open");
+  $("#menuClose").onclick = closeMenu;
+  $("#backdrop").onclick = closeMenu;            // điện thoại: chạm ra ngoài danh sách bài thì đóng lại
 
   // ---------- Chế độ luyện tập ----------
   $$(".mode").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
   function setMode(m) {
     state.mode = m;
+    document.body.classList.toggle("practicing", m !== "watch");
+    closeSheet();
     $$(".mode").forEach(b => b.classList.toggle("active", b.dataset.mode === m));
     video.pause(); stopRecording(true);
     applyBlur(); highlight(state.cur, true);
@@ -626,6 +671,9 @@
     stopRecording(); heard = "";
     const token = ++recToken;                    // bỏ qua kết quả trễ nếu người dùng bấm lại / đổi chế độ
     let stream;
+    // trình duyệt chỉ cho dùng micro ở https:// hoặc localhost (điện thoại vào bằng http://192.168… sẽ bị chặn)
+    if (!navigator.mediaDevices || !window.MediaRecorder)
+      return toast(window.isSecureContext ? "Trình duyệt này không hỗ trợ ghi âm" : "Muốn ghi âm trên điện thoại cần mở LA English bằng địa chỉ https:// (xem mục Điện thoại trong README)");
     try {
       stream = await navigator.mediaDevices.getUserMedia({ audio: true });
     } catch (err) { toast("Không mở được micro: " + err.message); return; }
@@ -664,7 +712,10 @@
   }
 
   function renderPractice(keepRec) {
-    if (!keepRec && !rec) { if (recUrl) URL.revokeObjectURL(recUrl); recUrl = null; heard = ""; }
+    // chỉ bỏ bản ghi âm khi đã sang câu/bài/chế độ khác; "Nghe mẫu" và "So sánh" phát lại cùng câu nên phải giữ
+    const recFor = state.lesson ? `${state.mode}|${state.lesson.id}|${Math.max(0, state.cur)}` : "", sameLine = recFor === renderPractice.key;
+    renderPractice.key = recFor;
+    if (!keepRec && !rec && !sameLine) { if (recUrl) URL.revokeObjectURL(recUrl); recUrl = null; heard = ""; }
     onSegDone = null;
     if (state.mode === "watch" || !state.lesson) { practice.classList.add("hidden"); return; }
     practice.classList.remove("hidden");
@@ -697,12 +748,13 @@
     } else {
       const st = (state.dictStats[state.lesson.id] || {});
       const doneCount = Object.keys(st).length;
+      const old = sameLine && $("#dictIn"), draft = old ? old.value : "", oldRes = old ? $("#dictRes").innerHTML : "", oldSolved = old ? dictSolved : null;
       practice.innerHTML = `<h3>✍️ Nghe chép chính tả — câu ${i + 1}/${state.lines.length}</h3>
-        <div class="sub">Nghe rồi gõ lại câu bạn nghe được, nhấn Enter để kiểm tra. Ctrl+Space hoặc nút ↺ để nghe lại. Đã làm ${doneCount}/${state.lines.length} câu.</div>
+        <div class="sub">Nghe rồi gõ lại câu bạn nghe được, nhấn Enter để kiểm tra.<span class="kb"> Ctrl+Space hoặc nút ↺ để nghe lại.</span> Đã làm ${doneCount}/${state.lines.length} câu.</div>
         ${S.showVi && l.vi ? `<div class="target-vi">Nghĩa: ${esc(l.vi)}</div>` : ""}
-        <input class="dict-input" id="dictIn" autocomplete="off" spellcheck="false" placeholder="Gõ câu bạn nghe được…">
+        <input class="dict-input" id="dictIn" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="Gõ câu bạn nghe được…">
         <div class="row">
-          <button class="btn primary" data-p="check">Kiểm tra (Enter)</button>
+          <button class="btn primary" data-p="check">Kiểm tra<span class="kb"> (Enter)</span></button>
           <button class="btn" data-p="model">↺ Nghe lại</button>
           <button class="btn" data-p="slow">🐢 Nghe chậm</button>
           <button class="btn" data-p="hint">💡 Gợi ý</button>
@@ -711,8 +763,9 @@
         </div>
         <div class="result" id="dictRes"></div>`;
       const inp = $("#dictIn");
-      dictLine = i; dictSolved = null;
-      setTimeout(() => inp.focus(), 50);
+      dictLine = i; dictSolved = oldSolved;
+      inp.value = draft; $("#dictRes").innerHTML = oldRes;      // nghe lại cùng câu: giữ chữ đang gõ
+      if (!touch.matches) setTimeout(() => inp.focus(), 50);    // cảm ứng: không tự bật bàn phím che màn hình
       inp.addEventListener("keydown", e => {
         e.stopPropagation();
         if (e.key === "Enter") {
@@ -809,13 +862,13 @@
         <div class="row" style="margin-top:10px">
           ${line ? `<button class="btn" data-q="line">▶ Nghe câu trong bài</button>` : ""}
           ${it.point ? `<button class="btn" data-q="grammar">📘 Xem ngữ pháp</button>` : ""}
-          <span class="spacer"></span><button class="btn primary" data-q="next">${quiz.idx + 1 < n ? "Câu tiếp →" : "Xem kết quả"} (Enter)</button></div>`
-      : `<div class="sub" style="margin:8px 0 0">Bấm đáp án hoặc nhấn phím A–D / 1–4.</div>`}`;
+          <span class="spacer"></span><button class="btn primary" data-q="next">${quiz.idx + 1 < n ? "Câu tiếp →" : "Xem kết quả"}<span class="kb"> (Enter)</span></button></div>`
+      : `<div class="sub kb" style="margin:8px 0 0">Bấm đáp án hoặc nhấn phím A–D / 1–4.</div>`}`;
   }
   function pickQuiz(k) {
     const it = quiz && quiz.items[quiz.idx]; if (!it || it.picked != null || !it.opts[k]) return;
     it.picked = k;
-    if (!it.opts[k].ok) setTimeout(() => {                                      // sai → mở phần ngữ pháp liên quan
+    if (!it.opts[k].ok && !small.matches) setTimeout(() => {                                      // sai → mở phần ngữ pháp liên quan
       showGrammar(it.point, true);
       setTimeout(revealNext, 450);   // cuộn lại tới nút "Câu tiếp" (trình duyệt có thể hủy lượt cuộn trước)
     }, 350);
@@ -837,7 +890,7 @@
   }
   function nextQuiz() { if (quiz && quiz.items[quiz.idx] && quiz.items[quiz.idx].picked != null) { quiz.idx++; renderQuiz(); } }
   function showGrammar(point, fromWrong) {
-    $('.col-tab[data-col="grammar"]').click();
+    $('.col-tab[data-col="grammar"]').click();                 // trên điện thoại: mở luôn ngăn Ngữ pháp
     const col = $(".script-col");
     // không có điểm cụ thể → làm nổi tiêu đề chủ đề
     const card = (point && $$(".g-card")[point - 1]) || $(".g-topic");
@@ -919,7 +972,7 @@
   $("#vocab").addEventListener("click", e => {
     if (e.target.closest("[data-flash]")) return openFlash("lesson");
     const el = e.target.closest("[data-line],[data-say]"); if (!el) return;
-    if (el.dataset.line != null) playLine(+el.dataset.line); else speak(el.dataset.say, 0.85);
+    if (el.dataset.line != null) { closeSheet(); playLine(+el.dataset.line); } else speak(el.dataset.say, 0.85);
   });
 
   // Cửa sổ flashcard
@@ -960,7 +1013,7 @@
     flash.classList.remove("hidden");
     renderFlash();
   }
-  function closeFlash() { flash.classList.add("hidden"); fl = null; speechSynthesis.cancel(); updateDueBadge(); renderVocab(); }
+  function closeFlash() { flash.classList.add("hidden"); fl = null; if ("speechSynthesis" in window) speechSynthesis.cancel(); updateDueBadge(); renderVocab(); }
   function flStatsLine() {
     const cs = deckCards(S.flDeck);
     const n = { new: 0, learning: 0, known: 0 }; cs.forEach(c => n[cardStatus(c.key).cls]++);
@@ -994,15 +1047,15 @@
       <button class="btn fc-say" data-fl="say">🔊 Nghe</button>`;
     const viSide = `<div class="fc-vi">${c.vi ? esc(c.vi) : `<span class="muted">(chưa có nghĩa)</span> <a target="_blank" rel="noopener noreferrer" href="https://translate.google.com/?sl=en&tl=vi&op=translate&text=${encodeURIComponent(c.w)}">Tra Google Dịch</a>`}</div>
       ${vi2en && c.pos ? `<div class="fc-ipa"><span class="v-pos">${esc(c.pos)}</span></div>` : ""}`;
-    const ex = c.ex ? `<div class="fc-ex"><div>${esc(c.ex).replace(new RegExp("\\b(" + c.w.split(/\s+/)[0].replace(/(?<=\w\w\w)(e|y)$/i, "").replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\w*)", "i"), "<mark>$1</mark>")}</div>${c.exvi ? `<div class="vi">${esc(c.exvi)}</div>` : ""}
+    const ex = c.ex ? `<div class="fc-ex"><div>${esc(c.ex).replace(new RegExp("\\b(" + c.w.split(/\s+/)[0].replace(/(\w{3})[ey]$/i, "$1").replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\w*)", "i"), "<mark>$1</mark>")}</div>${c.exvi ? `<div class="vi">${esc(c.exvi)}</div>` : ""}
       <div class="row" style="justify-content:center;margin-top:8px"><button class="btn" data-fl="sayex">🔊 Nghe câu</button>${c.line != null && c.line >= 0 ? `<button class="btn" data-fl="open">🎬 Xem trong bài ${(LESSONS.find(l => l.id === c.id) || {}).no || ""}</button>` : ""}</div></div>` : "";
     const recap = vi2en ? "" : `<div class="fc-recap">${esc(c.w)} <span>${esc(c.ipa || "")}</span></div>`;
     const front = vi2en ? viSide : enSide, back = recap + (vi2en ? enSide : viSide) + ex;
     const rate = [1, 2, 3, 4].map(r => { const nb = nextBox(s, r); return `<button class="fr fr${r}" data-rate="${r}"><b>${["", "Quên", "Khó", "Nhớ", "Dễ"][r]}</b><small>${ivLabel(nb.days)}</small><kbd>${r}</kbd></button>`; }).join("");
     flBody.innerHTML = `<div class="fc ${fl.flipped ? "flipped" : ""}" data-fl="flip" title="Bấm để lật thẻ (Space)">
-        <div class="fc-inner"><div class="fc-face fc-front">${front}<div class="fc-hint">Bấm hoặc nhấn Space để lật</div></div>
+        <div class="fc-inner"><div class="fc-face fc-front">${front}<div class="fc-hint">Bấm<span class="kb"> hoặc nhấn Space</span> để lật</div></div>
         <div class="fc-face fc-back">${back}</div></div></div>
-      <div class="fl-rate">${fl.flipped ? rate : `<button class="btn primary fl-flip" data-fl="flip">Lật thẻ (Space)</button>`}</div>`;
+      <div class="fl-rate">${fl.flipped ? rate : `<button class="btn primary fl-flip" data-fl="flip">Lật thẻ<span class="kb"> (Space)</span></button>`}</div>`;
     if (!fl.flipped && !vi2en) speak(c.w, 0.85);
   }
   function flip() { if (!fl || fl.i >= fl.queue.length || !fl.queue.length) return; fl.flipped = !fl.flipped; renderFlash(); if (fl.flipped && S.flDir === "vi") speak(fl.queue[fl.i].w, 0.85); }
@@ -1032,10 +1085,10 @@
   $("#flClose").onclick = closeFlash;
   $("#flDeck").onchange = e => openFlash(e.target.value);
   $("#flDir").onchange = e => { S.flDir = e.target.value; saveSettings(); if (fl) { fl.flipped = false; renderFlash(); } };
-  $("#openFlash").onclick = () => openFlash(dueCount() ? "due" : S.flDeck);
+  $("#openFlash").onclick = () => { closeMenu(); openFlash(dueCount() ? "due" : S.flDeck); };
 
   // ---------- Giới thiệu phần mềm ----------
-  const APP_VERSION = "1.5.0";
+  const APP_VERSION = "1.6.0";
   const about = $("#about");
   function openAbout() {
     video.pause();
@@ -1052,8 +1105,83 @@
       stat(lines.toLocaleString("vi-VN"), "câu song ngữ") + stat(vocab, "thẻ từ vựng") + stat(quizN, "câu trắc nghiệm") +
       stat(`${done}/${LESSONS.length}`, "bài bạn đã học") + stat(known, "từ bạn đã thuộc");
     about.classList.remove("hidden");
-    $("#aboutClose").focus();
+    renderUpdate();
+    about.firstElementChild.scrollTop = 0;
+    $("#aboutClose").focus({ preventScroll: true });
   }
+  // ---------- Cập nhật phần mềm ----------
+  // Máy chủ cục bộ hỏi GitHub Releases giúp (/__update); trang không kết nối ra ngoài.
+  const upd = { info: null, busy: false };
+  const plainNotes = s => String(s).replace(/\r/g, "").replace(/^#+\s*/gm, "").replace(/\*\*|`/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").trim();
+  function renderUpdate() {
+    const i = upd.info, has = !!(i && i.hasUpdate), job = (i && i.job) || {}, busy = job.state === "downloading" || job.state === "installing";
+    $("#updBanner").classList.toggle("hidden", !has);
+    $("#aboutBtn").classList.toggle("has-update", has);
+    if (has) $("#updBanner").textContent = `⬆ Có bản mới ${i.latest} — xem và cập nhật`;
+    $("#updStatus").textContent = upd.busy ? "Đang kiểm tra…"
+      : job.state === "downloading" ? `Đang tải bản ${i.latest}… ${Number(job.percent)}%`
+      : job.state === "installing" ? "Đang cài đặt, ứng dụng sẽ tự mở lại sau ít giây…"
+      : job.state === "error" ? job.error
+      : !i ? `Bạn đang dùng bản ${APP_VERSION}.`
+      : i.disabled ? "Kiểm tra cập nhật đã được tắt trên máy chủ này."
+      : has ? `Đã có bản ${i.latest}. Bạn đang dùng bản ${i.current}.`
+      : i.error ? i.error
+      : `Bạn đang dùng bản mới nhất (${i.current}).`;
+    $("#updStatus").classList.toggle("new", has && !busy && job.state !== "error");
+    $("#updBar").classList.toggle("hidden", !busy); $("#updBar > div").style.width = (busy ? Number(job.percent) : 0) + "%";
+    $("#updNotes").classList.toggle("hidden", !has || !i.notes); $("#updNotes").textContent = has ? plainNotes(i.notes) : "";
+    $("#updInstall").classList.toggle("hidden", !has || !i.canInstall || busy);
+    $("#updPage").classList.toggle("hidden", !has || busy || !!i.command);
+    const cmd = has && i.command;
+    $("#updCmdBox").classList.toggle("hidden", !cmd); $("#updCmd").textContent = cmd || "";
+    $("#updCheck").classList.toggle("hidden", busy || !!(i && i.disabled)); $("#updCheck").disabled = upd.busy;
+  }
+  async function checkUpdate(force) {
+    if (upd.busy) return;
+    if (location.protocol === "file:") { $("#updStatus").textContent = "Mở bằng LA English (không phải mở thẳng file) để kiểm tra bản mới."; return; }
+    upd.busy = true; renderUpdate();
+    try {
+      const r = await fetch("__update" + (force ? "?force=1" : ""), { cache: "no-store" });
+      if (!r.ok) throw new Error();
+      upd.info = await r.json();
+    } catch { upd.info = { current: APP_VERSION, error: "Không kiểm tra được bản mới. Hãy xem kết nối mạng rồi thử lại." }; }
+    upd.busy = false; renderUpdate();
+    if (["downloading", "installing"].includes((upd.info.job || {}).state)) watchInstall();
+  }
+  let installTimer;
+  function watchInstall() {                      // theo dõi tới khi máy chủ mới lên thì tải lại trang
+    clearInterval(installTimer);
+    const until = Date.now() + 15 * 60000, target = upd.info.latest;
+    installTimer = setInterval(async () => {
+      if (Date.now() > until) { clearInterval(installTimer); upd.info.job = { state: "error", error: "Cập nhật quá lâu chưa xong. Hãy mở lại LA English rồi thử lại." }; return renderUpdate(); }
+      try {
+        if (upd.info.job.state === "installing") {
+          const s = await (await fetch("__update", { cache: "no-store" })).json();
+          if (s.current === target) { clearInterval(installTimer); location.reload(); }
+        } else { upd.info.job = await (await fetch("__update/job", { cache: "no-store" })).json(); renderUpdate(); }
+      } catch { /* máy chủ đang được thay thế — chờ lượt sau */ upd.info.job = { state: "installing", percent: 100 }; renderUpdate(); }
+      if (upd.info.job.state === "error") clearInterval(installTimer);
+    }, 1000);
+  }
+  $("#updInstall").onclick = async () => {
+    video.pause(); saveProgress();
+    try {
+      const r = await fetch("__update/install", { method: "POST", headers: { "X-LA-English": "1" } });
+      const j = await r.json();
+      if (!j.ok) throw new Error();
+      upd.info.job = j.job; renderUpdate(); watchInstall();
+    } catch { upd.info.job = { state: "error", error: "Không bắt đầu cập nhật được. Hãy thử lại." }; renderUpdate(); }
+  };
+  $("#updCheck").onclick = () => checkUpdate(true);
+  $("#updBanner").onclick = () => { closeMenu(); openAbout(); $("#updBox").scrollIntoView({ block: "center" }); };
+  $("#updCopy").onclick = async () => {
+    const text = $("#updCmd").textContent;
+    try { await navigator.clipboard.writeText(text); toast("Đã chép lệnh"); }
+    catch { getSelection().selectAllChildren($("#updCmd")); toast("Hãy nhấn giữ để chép lệnh"); }
+  };
+  $("#updAuto").checked = S.autoUpd;
+  $("#updAuto").onchange = e => { S.autoUpd = e.target.checked; saveSettings(); if (S.autoUpd) checkUpdate(); };
+
   const closeAbout = () => about.classList.add("hidden");
   $("#aboutBtn").onclick = openAbout;
   $("#logoBtn").onclick = openAbout;
@@ -1128,7 +1256,6 @@
       for (const k of Object.keys(BACKUP_KEYS)) { try { localStorage.removeItem("hta." + k); } catch {} }
       for (const [k, v] of Object.entries(b.data)) store.set(k, v);
       store.frozen = true;                        // từ giờ tới lúc tải lại: không ghi gì nữa (tránh ghi đè bằng dữ liệu cũ)
-      window.removeEventListener("beforeunload", saveCov);
       location.reload();
     };
     r.onerror = () => toast("Không đọc được file");
@@ -1149,12 +1276,13 @@
 
   // ---------- Thu gọn thanh bên ----------
   function applyCollapsed() {
-    $("#app").classList.toggle("collapsed", !!S.collapsed);
+    $("#app").classList.toggle("collapsed", !!S.collapsed && !small.matches);
     $("#collapseBtn").textContent = S.collapsed ? "»" : "«";
     $("#collapseBtn").title = S.collapsed ? "Mở rộng danh sách bài ([)" : "Thu gọn danh sách bài ([)";
     setTimeout(() => drawTimeline(true), 260);
   }
   $("#collapseBtn").onclick = () => { S.collapsed = !S.collapsed; saveSettings(); applyCollapsed(); };
+  if (small.addEventListener) small.addEventListener("change", applyCollapsed);
 
   // ---------- Phím tắt ----------
   document.addEventListener("keydown", e => {
@@ -1169,6 +1297,7 @@
       else if ("1234".includes(e.key) && e.key.length === 1) { e.preventDefault(); rateCard(+e.key); }
       return;
     }
+    if (e.key === "Escape") { closeMenu(); closeSheet(); }
     if (e.key.toLowerCase() === "f") { e.preventDefault(); return $("#openFlash").click(); }
     if (e.key === "[") { e.preventDefault(); return $("#collapseBtn").click(); }
     if (state.mode === "quiz") {
@@ -1190,6 +1319,8 @@
   if (location.protocol === "http:") {
     const ping = () => fetch("__ping", { cache: "no-store" }).catch(() => {});
     ping(); setInterval(ping, 30000);
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") ping(); });
+    if (S.autoUpd) { setTimeout(checkUpdate, 3000); setInterval(() => S.autoUpd && checkUpdate(), 86400000); }
   }
   if (!LESSONS.length) {
     $("#lessonTitle").textContent = "Chưa có dữ liệu bài học";

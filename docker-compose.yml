@@ -1,0 +1,26 @@
+# Chạy:      docker compose up -d --build      → http://localhost:8765 (điện thoại: http://IP-máy-này:8765)
+# Cập nhật:  git pull && docker compose up -d --build
+services:
+  la-english:
+    build: .
+    image: la-english
+    container_name: la-english
+    init: true
+    restart: unless-stopped
+    ports:
+      # Chỉ cho chính máy này: LAE_BIND=127.0.0.1. Phần mềm không có mật khẩu, đừng mở cổng này ra Internet.
+      - "${LAE_BIND:-0.0.0.0}:${LAE_PORT:-8765}:8765"
+    environment:
+      # Tên miền riêng (qua Caddy, Nginx, Tailscale…), cách nhau bằng dấu phẩy
+      LAE_HOSTS: "${LAE_HOSTS:-}"
+      LAE_NO_UPDATE: "${LAE_NO_UPDATE:-0}"
+      LAE_NO_MEDIA: "${LAE_NO_MEDIA:-0}"
+    volumes:
+      # Đã có sẵn video? Đổi thành: - /đường/dẫn/media:/app/media:ro
+      - media:/app/media
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+volumes:
+  media:

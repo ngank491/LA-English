@@ -1,0 +1,11 @@
+*
+!app/index.html
+!app/app.js
+!app/style.css
+!app/manifest.webmanifest
+!app/server.py
+!app/updater.py
+!app/assets
+!app/data/lessons.js
+!app/tools/get_media.py
+!docker/entrypoint.sh

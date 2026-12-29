@@ -2,17 +2,27 @@
 ;  LA English — kịch bản tạo bộ cài Windows (Inno Setup 6)
 ;  Biên dịch:  "%LOCALAPPDATA%\Programs\Inno Setup 6\ISCC.exe" LA-English.iss
 ;  Cần có trước: installer\exe\LA English.exe (build bằng PyInstaller từ app\server.py)
+;  Nên dùng build.ps1: tự build exe, bộ cài đầy đủ và gói cập nhật nhỏ (/DUpdateOnly, không kèm video)
 ;  Ý tưởng & phát triển: Linh Anh Digital — linhanhdigital.com
 ; ============================================================
-#define AppName "LA English"
-#define AppVersion "1.5.0"
+#ifndef AppName
+  #define AppName "LA English"
+#endif
+#ifndef AppVersion
+  #define AppVersion "1.6.0"
+#endif
+#ifndef AppGuid
+  #define AppGuid "77E0ABA4-7548-56D5-BBF9-E002C73A4E1B"
+#endif
 #define AppPublisher "Linh Anh Digital"
 #define AppURL "https://linhanhdigital.com"
-#define AppExe "LA English.exe"
+#ifndef AppExe
+  #define AppExe "LA English.exe"
+#endif
 #define Src "..\app"
 
 [Setup]
-AppId={{77E0ABA4-7548-56D5-BBF9-E002C73A4E1B}
+AppId={{{#AppGuid}}
 AppName={#AppName}
 AppVersion={#AppVersion}
 AppVerName={#AppName} {#AppVersion}
@@ -35,7 +45,11 @@ WizardStyle=modern
 WizardImageFile=wizard-large.bmp,wizard-large@2x.bmp
 WizardSmallImageFile=wizard-small.bmp,wizard-small@2x.bmp
 OutputDir=Output
+#ifdef UpdateOnly
+OutputBaseFilename=LA-English-Update-{#AppVersion}
+#else
 OutputBaseFilename=LA-English-Setup-{#AppVersion}
+#endif
 ; Video MP4 đã nén sẵn → không nén lại cho nhanh
 Compression=lzma2/fast
 SolidCompression=no
@@ -115,11 +129,14 @@ Source: "exe\{#AppExe}"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#Src}\index.html"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#Src}\app.js"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#Src}\style.css"; DestDir: "{app}"; Flags: ignoreversion
+Source: "{#Src}\manifest.webmanifest"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#Src}\HUONG_DAN.txt"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#Src}\data\lessons.js"; DestDir: "{app}\data"; Flags: ignoreversion
 Source: "{#Src}\assets\*"; DestDir: "{app}\assets"; Flags: ignoreversion
+#ifndef UpdateOnly
 Source: "{#Src}\media\*.jpg"; DestDir: "{app}\media"; Flags: ignoreversion
 Source: "{#Src}\media\*.mp4"; DestDir: "{app}\media"; Flags: ignoreversion nocompression
+#endif
 
 [Icons]
 Name: "{group}\{#AppName}"; Filename: "{app}\{#AppExe}"; IconFilename: "{app}\assets\logo.ico"; Comment: "Học tiếng Anh giao tiếp qua video hội thoại"
@@ -130,7 +147,36 @@ Name: "{autodesktop}\{#AppName}"; Filename: "{app}\{#AppExe}"; IconFilename: "{a
 
 [Run]
 Filename: "{app}\{#AppExe}"; Description: "{cm:LaunchProgram,{#AppName}}"; Flags: nowait postinstall skipifsilent
+; cập nhật từ trong ứng dụng: chạy lại máy chủ, trang đang mở tự tải lại
+Filename: "{app}\{#AppExe}"; Parameters: "--no-browser"; Flags: nowait; Check: IsAppUpdate
 
 [UninstallRun]
 ; tắt máy chủ LA English nếu đang chạy, để gỡ được tệp
 Filename: "{sys}\taskkill.exe"; Parameters: "/F /IM ""{#AppExe}"""; Flags: runhidden; RunOnceId: "StopLAEnglish"
+
+[Code]
+function IsAppUpdate: Boolean;
+begin
+  Result := ExpandConstant('{param:LAEUPDATE|0}') = '1';
+end;
+
+#ifdef UpdateOnly
+function InitializeSetup: Boolean;
+begin
+  { gói cập nhật không kèm video → chỉ dùng khi máy đã cài LA English }
+  Result := RegKeyExists(HKEY_CURRENT_USER, 'Software\Microsoft\Windows\CurrentVersion\Uninstall\{' + '{#AppGuid}' + '}_is1');
+  if not Result then
+    MsgBox('Đây là gói cập nhật, chỉ dùng khi máy đã cài LA English.' + #13#10#13#10 +
+      'Hãy tải bộ cài đầy đủ LA-English-Setup tại github.com/ngank491/LA-English/releases', mbInformation, MB_OK);
+end;
+#endif
+
+function PrepareToInstall(var NeedsRestart: Boolean): String;
+var
+  Code: Integer;
+begin
+  { tắt máy chủ đang chạy để thay được file .exe }
+  Exec(ExpandConstant('{sys}\taskkill.exe'), '/F /IM "{#AppExe}"', '', SW_HIDE, ewWaitUntilTerminated, Code);
+  Sleep(500);
+  Result := '';
+end;
